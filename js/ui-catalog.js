@@ -1,18 +1,22 @@
 /* ==========================================================================
    RaketPusula — masatenisi.com Uyumlu Tam Ekipman Kataloğu
-   5 Kategori: Tahtalar, Düz Lastikler, Kısa Tırtıllar, Uzun Tırtıllar, Anti-Spin
+   5 Kategori + Sayfalama (48'erli) + Detaylı İnceleme / Canlı Mağaza Ayrımı
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.UICatalog = (function () {
+  var PAGE_STEP = 48;
+
   var state = {
     category: 'blades', // 'blades' | 'smooth' | 'short_pips' | 'long_pips' | 'anti'
     search: '',
     brand: 'all',
     level: 'all',
     subFilter: 'all',
-    sort: 'price_asc',
+    sort: 'curated_first',
+    onlyCurated: false,
+    visibleLimit: PAGE_STEP,
     compareIds: [],
     compareType: 'blades'
   };
@@ -43,6 +47,7 @@ window.RaketPusula.UICatalog = (function () {
   function filterAndSort(items) {
     var q = state.search.trim().toLowerCase();
     var filtered = items.filter(function (item) {
+      if (state.onlyCurated && item.isNewlySynced) return false;
       if (q) {
         var hay = (item.name + ' ' + item.brand + ' ' + item.summary).toLowerCase();
         if (hay.indexOf(q) === -1) return false;
@@ -58,10 +63,14 @@ window.RaketPusula.UICatalog = (function () {
     });
 
     filtered.sort(function (a, b) {
-      if (state.sort === 'price_asc') return a.priceTry - b.priceTry;
-      if (state.sort === 'price_desc') return b.priceTry - a.priceTry;
-      if (state.sort === 'control_desc') return b.control - a.control;
-      if (state.sort === 'speed_desc') return b.speed - a.speed;
+      if (state.sort === 'curated_first') {
+        if (!!a.isNewlySynced !== !!b.isNewlySynced) return a.isNewlySynced ? 1 : -1;
+        return (a.priceTry || 0) - (b.priceTry || 0);
+      }
+      if (state.sort === 'price_asc') return (a.priceTry || 0) - (b.priceTry || 0);
+      if (state.sort === 'price_desc') return (b.priceTry || 0) - (a.priceTry || 0);
+      if (state.sort === 'control_desc') return (b.control || 0) - (a.control || 0);
+      if (state.sort === 'speed_desc') return (b.speed || 0) - (a.speed || 0);
       return 0;
     });
 
@@ -75,6 +84,7 @@ window.RaketPusula.UICatalog = (function () {
 
     var catPool = getCategoryItems(state.category);
     var items = filterAndSort(catPool);
+    var visibleItems = items.slice(0, state.visibleLimit);
     var brands = Store.getAllBrands('all');
 
     var brandOptions = '<option value="all">Tüm Markalar (' + brands.length + ')</option>' +
@@ -100,11 +110,15 @@ window.RaketPusula.UICatalog = (function () {
 
     var curCompareType = isBladeCat(state.category) ? 'blades' : 'rubbers';
 
-    var cardsHtml = items.length
-      ? items.map(function (item) {
+    var cardsHtml = visibleItems.length
+      ? visibleItems.map(function (item) {
           var isCompared = state.compareType === curCompareType && state.compareIds.indexOf(item.id) !== -1;
           var primaryTag = isBladeCat(state.category) ? item.speedClass : item.typeLabel;
           var secondaryTag = isBladeCat(state.category) ? item.compositionLabel : item.hardnessLabel;
+          var sourceBadge = item.isNewlySynced
+            ? '<span class="badge badge-sky">masatenisi.com</span>'
+            : '<span class="badge badge-emerald">★ 3 Katman</span>';
+          var stockTag = item.inStock === false ? ' <span class="badge badge-crimson">Tükendi</span>' : '';
           var metricsObj = isBladeCat(state.category)
             ? { speed: item.speed, control: item.control, feel: item.feel }
             : { speed: item.speed, spin: item.spin, control: item.control };
@@ -113,19 +127,20 @@ window.RaketPusula.UICatalog = (function () {
             '<article class="equip-card' + (isCompared ? ' compared' : '') + '">' +
               '<div class="equip-card-top">' +
                 '<div>' +
-                  '<div class="equip-brand">' + V.escapeHtml(item.brand) + (item.isNewlySynced ? ' • YENİ' : '') + '</div>' +
+                  '<div class="equip-brand">' + V.escapeHtml(item.brand) + '</div>' +
                   '<h3 class="equip-name">' + V.escapeHtml(item.name) + '</h3>' +
                 '</div>' +
-                '<span class="equip-price">~' + V.formatTry(item.priceTry) + '</span>' +
+                '<span class="equip-price">' + (item.priceTry > 0 ? '~' + V.formatTry(item.priceTry) : 'Mağazada Gör') + '</span>' +
               '</div>' +
               '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
                 '<span class="badge badge-navy">' + V.escapeHtml(primaryTag) + '</span>' +
                 '<span class="badge badge-slate">' + V.escapeHtml(secondaryTag) + '</span>' +
+                sourceBadge + stockTag +
               '</div>' +
               '<p class="equip-summary">' + V.escapeHtml(item.summary) + '</p>' +
               V.renderMetricBars(metricsObj) +
               '<div class="equip-actions">' +
-                '<button type="button" class="btn btn-secondary btn-sm" data-detail-id="' + V.escapeHtml(item.id) + '">3 Katman İncele</button>' +
+                '<button type="button" class="btn btn-secondary btn-sm" data-detail-id="' + V.escapeHtml(item.id) + '">İncele</button>' +
                 '<button type="button" class="btn ' + (isCompared ? 'btn-primary' : 'btn-ghost') + ' btn-sm" data-compare-id="' + V.escapeHtml(item.id) + '">' +
                   (isCompared ? '✓ VS Seçili' : '+ VS’ye Ekle') +
                 '</button>' +
@@ -135,22 +150,30 @@ window.RaketPusula.UICatalog = (function () {
         }).join('')
       : '<div class="card" style="grid-column:1/-1;text-align:center;"><h3>Eşleşen ekipman bulunamadı</h3><p style="margin-top:6px;color:var(--color-slate-muted);">Filtreleri temizleyip tekrar deneyebilirsin.</p></div>';
 
+    var remaining = items.length - visibleItems.length;
+    var paginationHtml = remaining > 0
+      ? '<div style="margin-top:28px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">' +
+          '<button type="button" class="btn btn-primary" id="cat-load-more">Daha Fazla Göster (+' + Math.min(PAGE_STEP, remaining) + ')</button>' +
+          '<button type="button" class="btn btn-secondary" id="cat-show-all">Tümünü Göster (' + items.length + ')</button>' +
+        '</div>'
+      : '';
+
     var syncText = syncStatus.lastUpdated
-      ? 'Son masatenisi.com senkronizasyonu: <strong>' + V.escapeHtml(syncStatus.lastUpdated) + '</strong> (' + syncStatus.totalSynced + ' ürün tarandı)'
-      : 'masatenisi.com tam marka kataloğu yüklü (' + syncStatus.bladeCount + ' tahta, ' + syncStatus.rubberCount + ' lastik) • GitHub Actions günlük senkronizasyona hazır';
+      ? 'Canlı masatenisi.com senkronizasyonu aktif (<strong>' + V.escapeHtml(syncStatus.lastUpdated) + '</strong>) • Toplam <strong>' + syncStatus.bladeCount + ' tahta</strong> ve <strong>' + syncStatus.rubberCount + ' lastik</strong>'
+      : 'Toplam <strong>' + syncStatus.bladeCount + ' tahta</strong> ve <strong>' + syncStatus.rubberCount + ' lastik</strong> listeleniyor';
 
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Ekipman Kataloğu (masatenisi.com Uyumlu)</h1>' +
-          '<p>Türkiye piyasasında yaygın bulunan 5 ana kategorideki tahta ve lastikleri incele; ürün kartlarından 3 katmanlı değerlendirmeleri aç veya VS Arenasına gönder.</p>' +
+          '<h1>Ekipman Kataloğu (masatenisi.com Tam Liste)</h1>' +
+          '<p>masatenisi.com’daki tüm tahta ve lastikleri 5 kategoride incele; derin 3 katman incelemeli modelleri veya mağazadaki tüm modelleri filtreleyip VS Arenasında kıyasla.</p>' +
         '</div>' +
       '</div>' +
 
       '<div class="container">' +
         '<div class="sync-banner">' +
           '<span>🔄 ' + syncText + '</span>' +
-          '<a class="btn-store" href="https://www.masatenisi.com" target="_blank" rel="noopener">masatenisi.com’u Ziyaret Et ↗</a>' +
+          '<a class="btn-store" href="https://www.masatenisi.com" target="_blank" rel="noopener">masatenisi.com’a Git ↗</a>' +
         '</div>' +
 
         '<div class="catalog-tabs" role="tablist" style="flex-wrap:wrap;">' +
@@ -173,6 +196,7 @@ window.RaketPusula.UICatalog = (function () {
           '</select>' +
           '<select class="select-control" id="cat-sub">' + subOptions + '</select>' +
           '<select class="select-control" id="cat-sort">' +
+            '<option value="curated_first"' + (state.sort === 'curated_first' ? ' selected' : '') + '>Önce Detaylı İncelemeler</option>' +
             '<option value="price_asc"' + (state.sort === 'price_asc' ? ' selected' : '') + '>Fiyat: Artan</option>' +
             '<option value="price_desc"' + (state.sort === 'price_desc' ? ' selected' : '') + '>Fiyat: Azalan</option>' +
             '<option value="control_desc"' + (state.sort === 'control_desc' ? ' selected' : '') + '>Kontrol: En Yüksek</option>' +
@@ -180,23 +204,28 @@ window.RaketPusula.UICatalog = (function () {
           '</select>' +
         '</div>' +
 
-        '<div class="catalog-meta-row">' +
-          '<span>Toplam <strong>' + items.length + '</strong> ürün listeleniyor</span>' +
-          '<button type="button" class="btn btn-ghost btn-sm" id="cat-reset">Filtreleri Sıfırla</button>' +
+        '<div class="catalog-meta-row" style="flex-wrap:wrap;gap:10px;">' +
+          '<span><strong>' + items.length + '</strong> üründen <strong>' + visibleItems.length + '</strong> tanesi gösteriliyor</span>' +
+          '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">' +
+            '<button type="button" class="goal-chip' + (state.onlyCurated ? ' active' : '') + '" id="cat-curated-toggle">★ Sadece 3 Katman İncelemeliler</button>' +
+            '<button type="button" class="btn btn-ghost btn-sm" id="cat-reset">Filtreleri Sıfırla</button>' +
+          '</div>' +
         '</div>' +
 
         '<div class="catalog-grid">' + cardsHtml + '</div>' +
+        paginationHtml +
       '</div>';
 
-    bindEvents(container);
+    bindEvents(container, items.length);
     renderCompareTray();
   }
 
-  function bindEvents(container) {
+  function bindEvents(container, totalCount) {
     container.querySelectorAll('[data-cat-tab]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         state.category = btn.getAttribute('data-cat-tab');
         state.subFilter = 'all';
+        state.visibleLimit = PAGE_STEP;
         render(container);
       });
     });
@@ -205,6 +234,7 @@ window.RaketPusula.UICatalog = (function () {
     if (searchEl) {
       searchEl.addEventListener('input', function () {
         state.search = searchEl.value;
+        state.visibleLimit = PAGE_STEP;
         render(container);
         var nextInput = container.querySelector('#cat-search');
         if (nextInput) {
@@ -215,16 +245,25 @@ window.RaketPusula.UICatalog = (function () {
     }
 
     var brandEl = container.querySelector('#cat-brand');
-    if (brandEl) brandEl.addEventListener('change', function () { state.brand = brandEl.value; render(container); });
+    if (brandEl) brandEl.addEventListener('change', function () { state.brand = brandEl.value; state.visibleLimit = PAGE_STEP; render(container); });
 
     var levelEl = container.querySelector('#cat-level');
-    if (levelEl) levelEl.addEventListener('change', function () { state.level = levelEl.value; render(container); });
+    if (levelEl) levelEl.addEventListener('change', function () { state.level = levelEl.value; state.visibleLimit = PAGE_STEP; render(container); });
 
     var subEl = container.querySelector('#cat-sub');
-    if (subEl) subEl.addEventListener('change', function () { state.subFilter = subEl.value; render(container); });
+    if (subEl) subEl.addEventListener('change', function () { state.subFilter = subEl.value; state.visibleLimit = PAGE_STEP; render(container); });
 
     var sortEl = container.querySelector('#cat-sort');
-    if (sortEl) sortEl.addEventListener('change', function () { state.sort = sortEl.value; render(container); });
+    if (sortEl) sortEl.addEventListener('change', function () { state.sort = sortEl.value; state.visibleLimit = PAGE_STEP; render(container); });
+
+    var curToggle = container.querySelector('#cat-curated-toggle');
+    if (curToggle) {
+      curToggle.addEventListener('click', function () {
+        state.onlyCurated = !state.onlyCurated;
+        state.visibleLimit = PAGE_STEP;
+        render(container);
+      });
+    }
 
     var resetEl = container.querySelector('#cat-reset');
     if (resetEl) {
@@ -233,7 +272,25 @@ window.RaketPusula.UICatalog = (function () {
         state.brand = 'all';
         state.level = 'all';
         state.subFilter = 'all';
-        state.sort = 'price_asc';
+        state.sort = 'curated_first';
+        state.onlyCurated = false;
+        state.visibleLimit = PAGE_STEP;
+        render(container);
+      });
+    }
+
+    var moreBtn = container.querySelector('#cat-load-more');
+    if (moreBtn) {
+      moreBtn.addEventListener('click', function () {
+        state.visibleLimit += PAGE_STEP;
+        render(container);
+      });
+    }
+
+    var allBtn = container.querySelector('#cat-show-all');
+    if (allBtn) {
+      allBtn.addEventListener('click', function () {
+        state.visibleLimit = totalCount;
         render(container);
       });
     }
@@ -382,14 +439,14 @@ window.RaketPusula.UICatalog = (function () {
 
       '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:16px;">' +
         '<div class="card" style="padding:16px;">' +
-          '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><strong>1. Resmi Üretici Verileri</strong><span class="mono" style="font-weight:800;color:var(--color-navy);">~' + V.formatTry(item.priceTry) + '</span></div>' +
+          '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><strong>1. Resmi Üretici Verileri</strong><span class="mono" style="font-weight:800;color:var(--color-navy);">' + (item.priceTry > 0 ? '~' + V.formatTry(item.priceTry) : 'Mağazada Gör') + '</span></div>' +
           '<div class="recipe-list">' + specsRows + '</div>' +
         '</div>' +
         '<div class="card" style="padding:16px;">' +
           '<strong style="display:block;margin-bottom:10px;">2. Performans &amp; Revspin/Forum Özeti</strong>' +
           V.renderMetricBars(metricsObj) +
           '<p style="margin-top:12px;font-size:0.86rem;color:var(--color-slate-deep);background:var(--color-bg-canvas);padding:10px;border-radius:8px;border:1px solid var(--color-border);">' +
-            '<strong>Topluluk Konsensüsü (' + (comm.reviewVolume || 0) + '+ yorum):</strong> ' + V.escapeHtml(comm.forumConsensus || item.bestFor) +
+            '<strong>Topluluk Özeti (' + (comm.reviewVolume || 0) + '+ yorum):</strong> ' + V.escapeHtml(comm.forumConsensus || item.bestFor) +
           '</p>' +
         '</div>' +
       '</div>' +
