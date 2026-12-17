@@ -1,5 +1,6 @@
 /* ==========================================================================
    RaketPusula — Türkiye Masa Tenisi Mağazaları, Topluluklar & Resmi Kaynaklar
+   Tüm mağaza ve forum bağlantıları doğrudan kendi arama sayfalarını açar.
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -21,6 +22,34 @@ window.RaketPusula.Stores = (function () {
       }
     },
     {
+      id: 'masatenisci',
+      name: 'Masatenisci.com',
+      shortName: 'Masatenisci',
+      domain: 'masatenisci.com',
+      url: 'https://www.masatenisci.com',
+      city: 'Türkiye Geneli',
+      badge: 'Çoklu Marka',
+      desc: 'Butterfly, Tibhar, Xiom, Stiga, Andro ve Joola markalarında dönemsel kampanyalar ve taksit/ödeme kolaylıkları sunan e-ticaret sitesi.',
+      highlights: ['Popüler Avrupa & Japon markaları', 'Kampanyalı setler', 'Online sipariş'],
+      searchBuilder: function (q) {
+        return 'https://www.masatenisci.com/Arama?1&kelime=' + encodeURIComponent(q);
+      }
+    },
+    {
+      id: 'masatenisi_market',
+      name: 'Masatenisi-Market.com',
+      shortName: 'Masatenisi-Market',
+      domain: 'masatenisi-market.com',
+      url: 'https://www.masatenisi-market.com',
+      city: 'Türkiye Geneli',
+      badge: 'Geniş Stok',
+      desc: 'Başlangıçtan profesyonel seviyeye geniş tahta, lastik, kombin raket ve salon malzemesi çeşitliliği sunan masa tenisi mağazası.',
+      highlights: ['Zengin tahta & lastik kataloğu', 'Kombin raket seçenekleri', 'Hızlı kargo'],
+      searchBuilder: function (q) {
+        return 'https://www.masatenisi-market.com/arama?q=' + encodeURIComponent(q);
+      }
+    },
+    {
       id: 'spinspor',
       name: 'Spin Spor',
       shortName: 'Spin Spor',
@@ -31,7 +60,7 @@ window.RaketPusula.Stores = (function () {
       desc: 'Eski millî sporcu Gürhan Yaldız tarafından kurulan Türkiye’nin ilk masa tenisi mağazalarından; Butterfly Türkiye yetkili satıcısı.',
       highlights: ['Orijinal Butterfly güvencesi', 'Çoklu marka yelpazesi', 'Kadıköy merkez'],
       searchBuilder: function (q) {
-        return 'https://www.google.com/search?q=' + encodeURIComponent('site:spinspor.com.tr ' + q);
+        return 'https://spinspor.com.tr/Arama?1&kelime=' + encodeURIComponent(q);
       }
     },
     {
@@ -45,21 +74,7 @@ window.RaketPusula.Stores = (function () {
       desc: 'Adil Spor güvencesiyle Gewo, Sanwei, Nittaku, Donic ve Stiga ürünlerini sunan, ücretsiz yapıştırma desteği veren ihtisas mağazası.',
       highlights: ['Gewo & Sanwei distribütörü', 'Ücretsiz montaj desteği', 'Ataşehir merkez'],
       searchBuilder: function (q) {
-        return 'https://www.google.com/search?q=' + encodeURIComponent('site:masatenisim.com ' + q);
-      }
-    },
-    {
-      id: 'masatenisci',
-      name: 'Masatenisci.com',
-      shortName: 'Masatenisci',
-      domain: 'masatenisci.com',
-      url: 'https://www.masatenisci.com',
-      city: 'Türkiye Geneli',
-      badge: 'Çoklu Marka',
-      desc: 'Butterfly, Tibhar, Xiom, Stiga, Andro ve Joola markalarında dönemsel kampanyalar ve taksit/ödeme kolaylıkları sunan e-ticaret sitesi.',
-      highlights: ['Popüler Avrupa & Japon markaları', 'Kampanyalı setler', 'Online sipariş'],
-      searchBuilder: function (q) {
-        return 'https://www.google.com/search?q=' + encodeURIComponent('site:masatenisci.com ' + q);
+        return 'https://www.masatenisim.com/arama?q=' + encodeURIComponent(q);
       }
     },
     {
@@ -73,7 +88,7 @@ window.RaketPusula.Stores = (function () {
       desc: 'Millî sporcu Davit Kumru tarafından kurulan, Yasaka ve Hanno başta olmak üzere birçok markayı hızlı kargo ile sunan mağaza.',
       highlights: ['Yasaka & Hanno odak', 'Hızlı kargo', 'Şişli merkez'],
       searchBuilder: function (q) {
-        return 'https://www.google.com/search?q=' + encodeURIComponent('site:masatenisionline.com ' + q);
+        return 'https://www.masatenisionline.com/arama?q=' + encodeURIComponent(q);
       }
     },
     {
@@ -87,7 +102,7 @@ window.RaketPusula.Stores = (function () {
       desc: 'Ankara merkezli masa tenisi kulübü ve ekipman tedarikçisi; tahta ve lastiklerin yanında masa, top ve kulüp malzemeleri sunar.',
       highlights: ['Ankara merkezli tedarik', 'Masa & salon ekipmanları', 'Turnuva merkezi'],
       searchBuilder: function (q) {
-        return 'https://www.google.com/search?q=' + encodeURIComponent('site:hazerspor.com ' + q);
+        return 'https://www.hazerspor.com/arama?q=' + encodeURIComponent(q);
       }
     }
   ];
@@ -100,7 +115,7 @@ window.RaketPusula.Stores = (function () {
       url: 'https://www.masatenisi.org',
       desc: 'Türkiye’nin en köklü masa tenisi forumu. Gerçek Türk oyuncu yorumları, ekipman tartışmaları ve ikinci el ilan bölümü.',
       searchBuilder: function (q) {
-        return 'https://www.google.com/search?q=' + encodeURIComponent('site:masatenisi.org ' + q);
+        return 'https://www.masatenisi.org/forums/search/?q=' + encodeURIComponent(q);
       }
     },
     {
@@ -110,7 +125,7 @@ window.RaketPusula.Stores = (function () {
       url: 'https://revspin.net',
       desc: 'Dünyanın en büyük ekipman inceleme veritabanı. Binlerce oyuncunun Hız, Spin, Kontrol ve Sertlik puan ortalamaları.',
       searchBuilder: function (q) {
-        return 'https://www.google.com/search?q=' + encodeURIComponent('site:revspin.net ' + q);
+        return 'https://revspin.net/search/?q=' + encodeURIComponent(q);
       }
     },
     {
@@ -181,12 +196,12 @@ window.RaketPusula.Stores = (function () {
       {
         id: 'revspin',
         name: 'Revspin Yorumları',
-        url: 'https://www.google.com/search?q=' + encodeURIComponent('site:revspin.net ' + name)
+        url: 'https://revspin.net/search/?q=' + encodeURIComponent(name)
       },
       {
         id: 'forum',
         name: 'masatenisi.org Forum',
-        url: 'https://www.google.com/search?q=' + encodeURIComponent('site:masatenisi.org ' + name)
+        url: 'https://www.masatenisi.org/forums/search/?q=' + encodeURIComponent(name)
       },
       {
         id: 'youtube',
@@ -205,7 +220,7 @@ window.RaketPusula.Stores = (function () {
       return (
         '<div style="display:grid;gap:10px;width:100%;">' +
           '<div>' +
-            '<div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--color-slate-muted);margin-bottom:6px;">Türkiye Mağazalarında Fiyat / Stok Ara</div>' +
+            '<div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--color-slate-muted);margin-bottom:6px;">Türkiye Mağazalarında Fiyat / Stok Ara (Doğrudan Site)</div>' +
             '<div class="store-links-row">' +
               stores.map(function (s) {
                 return '<a class="store-pill" href="' + V.escapeHtml(s.url) + '" target="_blank" rel="noopener">' + V.escapeHtml(s.name) + ' ↗</a>';
@@ -224,8 +239,7 @@ window.RaketPusula.Stores = (function () {
       );
     }
 
-    // Compact mode for Wizard, Upgrade, VS Arena cards
-    var compactStores = stores.slice(0, 4);
+    var compactStores = stores.slice(0, 5);
     var compactReviews = [reviews[0], reviews[2]];
     return (
       '<div class="store-links-row compact">' +

@@ -100,7 +100,7 @@ window.RaketPusula.UIHome = (function () {
             '<a href="#kaynaklar" class="module-card">' +
               '<span class="module-icon">05</span>' +
               '<h3>Türkiye Mağazaları &amp; Kaynaklar</h3>' +
-              '<p>masatenisi.com, Spin Spor, Masatenisim, Masatenisci, Loop ve Hazer Spor’da tek tıkla ürün ara; forumlar, Revspin, ITTF ve marka sitelerine ulaş.</p>' +
+              '<p>masatenisi.com, Masatenisci, Masatenisi-Market, Spin Spor, Masatenisim, Loop ve Hazer Spor’da doğrudan ürün ara; forumlar ve marka sitelerine ulaş.</p>' +
               '<span class="badge badge-emerald">Mağazalar &amp; Linkler →</span>' +
             '</a>' +
             '<a href="#rehber" class="module-card">' +

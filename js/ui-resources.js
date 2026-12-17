@@ -104,7 +104,7 @@ window.RaketPusula.UIResources = (function () {
           '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">' +
             '<div>' +
               '<span class="badge badge-emerald">Çoklu Mağaza Arama</span>' +
-              '<h2 style="margin-top:6px;font-size:1.25rem;">Bir Ürünü 6 Mağazada ve İncelemelerde Tek Tıkla Ara</h2>' +
+              '<h2 style="margin-top:6px;font-size:1.25rem;">Bir Ürünü 7 Mağazada ve İncelemelerde Doğrudan Ara</h2>' +
             '</div>' +
           '</div>' +
           '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
