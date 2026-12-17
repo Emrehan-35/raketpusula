@@ -131,6 +131,8 @@ window.RaketPusula.UIUpgrade = (function () {
           V.renderMetricBars(rec.metrics) +
           '<p style="margin-top:12px;font-size:0.9rem;color:var(--color-slate-deep);">' + V.escapeHtml(rec.why) + '</p>' +
           '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">' +
+            '<button type="button" class="btn btn-primary btn-sm" data-upg-save="' + idx + '">💾 Bu Planı Kaydet</button>' +
+            '<button type="button" class="btn btn-secondary btn-sm" data-upg-combo="' + idx + '">🧩 Kombin Kur’da Aç</button>' +
             (fhChanged && cur.fh.id !== 'premade-rubber'
               ? '<button type="button" class="btn btn-ghost btn-sm" data-vs-kind="rubbers" data-vs-ids="' + V.escapeHtml(cur.fh.id + ',' + rec.fh.id) + '">⚖️ Eski vs Yeni FH Kıyasla</button>'
               : '') +
@@ -262,6 +264,40 @@ window.RaketPusula.UIUpgrade = (function () {
         var kind = btn.getAttribute('data-vs-kind');
         var ids = btn.getAttribute('data-vs-ids').split(',');
         if (window.RaketPusula.UICompare) window.RaketPusula.UICompare.openWith(kind, ids);
+      });
+    });
+
+    container.querySelectorAll('[data-upg-save]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var rec = result.recommendations[Number(btn.getAttribute('data-upg-save'))];
+        if (rec && window.RaketPusula.Storage) {
+          window.RaketPusula.Storage.saveRacket({
+            source: 'Yükseltme',
+            bladeId: rec.blade.id,
+            fhId: rec.fh.id,
+            bhId: rec.bh.id,
+            fhThickness: rec.fhThickness,
+            bhThickness: rec.bhThickness,
+            handle: 'FL',
+            totalPriceTry: rec.blade.priceTry + rec.fh.priceTry + rec.bh.priceTry
+          });
+        }
+      });
+    });
+
+    container.querySelectorAll('[data-upg-combo]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var rec = result.recommendations[Number(btn.getAttribute('data-upg-combo'))];
+        if (rec && window.RaketPusula.UICombo) {
+          window.RaketPusula.UICombo.loadCombo({
+            bladeId: rec.blade.id,
+            fhId: rec.fh.id,
+            bhId: rec.bh.id,
+            fhThickness: rec.fhThickness,
+            bhThickness: rec.bhThickness,
+            handle: 'FL'
+          });
+        }
       });
     });
 

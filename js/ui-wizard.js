@@ -229,6 +229,19 @@ window.RaketPusula.UIWizard = (function () {
     var result = Engine.recommendSetup(state.answers);
     var p = result.primary;
 
+    if (window.RaketPusula.Storage) {
+      window.RaketPusula.Storage.recordRecent({
+        source: 'İlk Raket',
+        bladeId: p.blade.id,
+        fhId: p.fh.id,
+        bhId: p.bh.id,
+        fhThickness: p.fhThickness,
+        bhThickness: p.bhThickness,
+        handle: state.answers.handle || 'FL',
+        totalPriceTry: p.totalPriceTry
+      });
+    }
+
     var guardrailHtml = result.guardrail
       ? '<div class="guardrail-banner"><h3>' + V.escapeHtml(result.guardrail.title) + '</h3><p>' + V.escapeHtml(result.guardrail.body) + '</p></div>'
       : '';
@@ -354,9 +367,11 @@ window.RaketPusula.UIWizard = (function () {
 
           '<div class="action-toolbar no-print">' +
             '<div style="display:flex;flex-wrap:wrap;gap:10px;">' +
-              '<button type="button" class="btn btn-primary" id="wiz-copy">📋 Reçeteyi Kopyala</button>' +
+              '<button type="button" class="btn btn-primary" id="wiz-save">💾 Öneriyi Kaydet</button>' +
+              '<button type="button" class="btn btn-secondary" id="wiz-open-combo">🧩 Kombin Kur’da Aç</button>' +
+              '<button type="button" class="btn btn-secondary" id="wiz-copy">📋 Reçeteyi Kopyala</button>' +
               '<button type="button" class="btn btn-secondary" id="wiz-print">🖨️ PDF / Yazdır</button>' +
-              '<button type="button" class="btn btn-navy" id="wiz-compare-blades">⚖️ Ana ve Alternatif Tahtaları VS’de Kıyasla</button>' +
+              '<button type="button" class="btn btn-navy" id="wiz-compare-blades">⚖️ Tahtaları VS’de Kıyasla</button>' +
             '</div>' +
             '<button type="button" class="btn btn-ghost" id="wiz-restart">↺ Soruları Yeniden Yanıtla</button>' +
           '</div>' +
@@ -387,6 +402,36 @@ window.RaketPusula.UIWizard = (function () {
           .filter(function (v, idx, arr) { return arr.indexOf(v) === idx; });
         if (ids.length < 2) ids.push('yasaka-sweden-extra');
         window.RaketPusula.UICompare.openWith('blades', ids.slice(0, 3));
+      });
+    }
+
+    var saveBtn = container.querySelector('#wiz-save');
+    if (saveBtn && window.RaketPusula.Storage) {
+      saveBtn.addEventListener('click', function () {
+        window.RaketPusula.Storage.saveRacket({
+          source: 'İlk Raket',
+          bladeId: p.blade.id,
+          fhId: p.fh.id,
+          bhId: p.bh.id,
+          fhThickness: p.fhThickness,
+          bhThickness: p.bhThickness,
+          handle: state.answers.handle || 'FL',
+          totalPriceTry: p.totalPriceTry
+        });
+      });
+    }
+
+    var comboBtn = container.querySelector('#wiz-open-combo');
+    if (comboBtn && window.RaketPusula.UICombo) {
+      comboBtn.addEventListener('click', function () {
+        window.RaketPusula.UICombo.loadCombo({
+          bladeId: p.blade.id,
+          fhId: p.fh.id,
+          bhId: p.bh.id,
+          fhThickness: p.fhThickness,
+          bhThickness: p.bhThickness,
+          handle: state.answers.handle || 'FL'
+        });
       });
     }
 

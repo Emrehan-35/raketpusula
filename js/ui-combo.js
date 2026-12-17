@@ -1,7 +1,6 @@
 /* ==========================================================================
    RaketPusula — Özel Kombinasyon Kurucu & Uyum Analizi (#kombin)
-   Kullanıcı 1 tahta + 2 lastik + sünger kalınlıkları + sap seçer;
-   uyum puanı, oyun tarzı uygunluğu, artılar/eksiler ve mağaza linklerini görür.
+   Geri Al (Undo), Sıfırla, Kaydet, Paylaşılabilir Link ve Mağaza Bağlantıları
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -17,16 +16,73 @@ window.RaketPusula.UICombo = (function () {
 
   var THICKNESS_OPTIONS = ['OX (Süngersiz)', '0.5 mm', '1.0 mm', '1.5 mm', '1.8 mm', '2.0 mm', '2.1 mm', '2.15 mm', 'Max'];
 
-  var state = {
+  var DEFAULT_SETUP = {
     bladeId: 'yasaka-sweden-extra',
     fhId: 'xiom-vega-europe',
     bhId: 'yasaka-rakza-7-soft',
     fhThickness: '2.0 mm',
     bhThickness: '2.0 mm',
-    handle: 'FL',
-    bladeFilter: '',
-    rubberFilter: ''
+    handle: 'FL'
   };
+
+  var state = Object.assign({}, DEFAULT_SETUP, {
+    bladeFilter: '',
+    rubberFilter: '',
+    undoStack: []
+  });
+
+  function snapshotSetup() {
+    return {
+      bladeId: state.bladeId,
+      fhId: state.fhId,
+      bhId: state.bhId,
+      fhThickness: state.fhThickness,
+      bhThickness: state.bhThickness,
+      handle: state.handle
+    };
+  }
+
+  function pushUndo() {
+    state.undoStack.push(snapshotSetup());
+    if (state.undoStack.length > 25) state.undoStack.shift();
+  }
+
+  function undoLastChange(container) {
+    if (!state.undoStack.length) return;
+    var prev = state.undoStack.pop();
+    Object.assign(state, prev);
+    render(container);
+    if (window.RaketPusula.App) {
+      window.RaketPusula.App.showToast('Önceki seçimine geri dönüldü.');
+    }
+  }
+
+  function applyQueryParams(params) {
+    if (!params) return;
+    if (params.b) state.bladeId = params.b;
+    if (params.fh) state.fhId = params.fh;
+    if (params.bh) state.bhId = params.bh;
+    if (params.ft) state.fhThickness = params.ft;
+    if (params.bt) state.bhThickness = params.bt;
+    if (params.h) state.handle = params.h;
+  }
+
+  function loadCombo(entry) {
+    if (!entry) return;
+    pushUndo();
+    state.bladeId = entry.bladeId || DEFAULT_SETUP.bladeId;
+    state.fhId = entry.fhId || DEFAULT_SETUP.fhId;
+    state.bhId = entry.bhId || DEFAULT_SETUP.bhId;
+    state.fhThickness = entry.fhThickness || '2.0 mm';
+    state.bhThickness = entry.bhThickness || '2.0 mm';
+    state.handle = entry.handle || 'FL';
+    if (window.location.hash.split('?')[0] === '#kombin') {
+      var root = document.getElementById('app-root');
+      if (root) render(root);
+    } else {
+      window.location.hash = '#kombin';
+    }
+  }
 
   function renderGroupedOptions(items, selectedId, filterText) {
     var V = window.RaketPusula.Visuals;
@@ -42,7 +98,6 @@ window.RaketPusula.UICombo = (function () {
       byBrand[it.brand].push(it);
     });
 
-    // Seçili öğe filtrelenmişse kaybolmaması için kontrol
     var hasSelected = list.some(function (x) { return x.id === selectedId; });
     var html = '';
     if (!hasSelected) {
@@ -76,16 +131,29 @@ window.RaketPusula.UICombo = (function () {
     var Store = window.RaketPusula.CatalogStore;
     var Engine = window.RaketPusula.Engine;
     var Stores = window.RaketPusula.Stores;
+    var Storage = window.RaketPusula.Storage;
 
     var blades = Store.getBlades();
     var rubbers = Store.getRubbers();
 
-    // Geçerli seçim güvencesi
     if (!blades.some(function (b) { return b.id === state.bladeId; }) && blades[0]) state.bladeId = blades[0].id;
     if (!rubbers.some(function (r) { return r.id === state.fhId; }) && rubbers[0]) state.fhId = rubbers[0].id;
     if (!rubbers.some(function (r) { return r.id === state.bhId; }) && rubbers[1]) state.bhId = rubbers[1].id;
 
     var a = Engine.analyzeCustomCombo(state);
+
+    if (Storage) {
+      Storage.recordRecent({
+        source: 'Kombin Kur',
+        bladeId: a.blade.id,
+        fhId: a.fh.id,
+        bhId: a.bh.id,
+        fhThickness: a.fhThickness,
+        bhThickness: a.bhThickness,
+        handle: a.handle,
+        totalPriceTry: a.totalPriceTry
+      });
+    }
 
     var presetsHtml = PRESET_COMBOS.map(function (pr, idx) {
       return '<button type="button" class="preset-pill" data-combo-preset="' + idx + '">' + V.escapeHtml(pr.label) + '</button>';
@@ -95,7 +163,7 @@ window.RaketPusula.UICombo = (function () {
       '<div class="page-banner">' +
         '<div class="container">' +
           '<h1>Kendi Kombinasyonunu Kur &amp; Test Et</h1>' +
-          '<p>Aklındaki 1 tahta ve 2 lastiği seç; uyum puanını, hangi oyun tarzlarına uygun olduğunu, artı/eksilerini ve satıldığı mağazaları anında gör.</p>' +
+          '<p>Aklındaki 1 tahta ve 2 lastiği seç; uyum puanını, hangi oyun tarzlarına uygun olduğunu, artı/eksilerini gör. Beğendiğin raketi kaydedebilir veya tek adımlık geri al ile önceki parçana dönebilirsin.</p>' +
         '</div>' +
       '</div>' +
 
@@ -107,7 +175,14 @@ window.RaketPusula.UICombo = (function () {
 
         '<div class="upgrade-layout">' +
           '<aside class="upgrade-form-card">' +
-            '<h3>Parçalarını Seç</h3>' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">' +
+              '<h3>Parçalarını Seç</h3>' +
+              '<div style="display:flex;gap:6px;">' +
+                '<button type="button" class="btn btn-secondary btn-sm" id="cmb-undo"' + (state.undoStack.length ? '' : ' disabled') + '>↶ Geri Al' + (state.undoStack.length ? ' (' + state.undoStack.length + ')' : '') + '</button>' +
+                '<button type="button" class="btn btn-ghost btn-sm" id="cmb-reset">↺ Sıfırla</button>' +
+              '</div>' +
+            '</div>' +
+
             '<div class="form-group">' +
               '<label class="form-label" for="cmb-blade-filter">Tahta Ara (İsteğe Bağlı)</label>' +
               '<input type="search" class="input-control" id="cmb-blade-filter" placeholder="Tahta adı veya marka..." value="' + V.escapeHtml(state.bladeFilter) + '">' +
@@ -150,8 +225,10 @@ window.RaketPusula.UICombo = (function () {
               '</select>' +
             '</div>' +
 
-            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-              '<button type="button" class="btn btn-primary btn-sm" id="cmb-copy" style="flex:1;">📋 Kombini Kopyala</button>' +
+            '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">' +
+              '<button type="button" class="btn btn-primary btn-sm" id="cmb-save">💾 Raketi Kaydet</button>' +
+              '<button type="button" class="btn btn-navy btn-sm" id="cmb-share-link">🔗 Linki Kopyala</button>' +
+              '<button type="button" class="btn btn-secondary btn-sm" id="cmb-copy">📋 Özeti Kopyala</button>' +
               '<button type="button" class="btn btn-secondary btn-sm" id="cmb-print">🖨️ Yazdır</button>' +
             '</div>' +
           '</aside>' +
@@ -235,11 +312,13 @@ window.RaketPusula.UICombo = (function () {
 
   function bindEvents(container, analysis) {
     var Engine = window.RaketPusula.Engine;
+    var Storage = window.RaketPusula.Storage;
 
     container.querySelectorAll('[data-combo-preset]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var pr = PRESET_COMBOS[Number(btn.getAttribute('data-combo-preset'))];
         if (!pr) return;
+        pushUndo();
         state.bladeId = pr.bladeId;
         state.fhId = pr.fhId;
         state.bhId = pr.bhId;
@@ -249,6 +328,20 @@ window.RaketPusula.UICombo = (function () {
         render(container);
       });
     });
+
+    var undoBtn = container.querySelector('#cmb-undo');
+    if (undoBtn) undoBtn.addEventListener('click', function () { undoLastChange(container); });
+
+    var resetBtn = container.querySelector('#cmb-reset');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        pushUndo();
+        Object.assign(state, DEFAULT_SETUP);
+        state.bladeFilter = '';
+        state.rubberFilter = '';
+        render(container);
+      });
+    }
 
     var bFilter = container.querySelector('#cmb-blade-filter');
     if (bFilter) {
@@ -271,22 +364,52 @@ window.RaketPusula.UICombo = (function () {
     }
 
     var bSel = container.querySelector('#cmb-blade');
-    if (bSel) bSel.addEventListener('change', function () { state.bladeId = bSel.value; render(container); });
+    if (bSel) bSel.addEventListener('change', function () { pushUndo(); state.bladeId = bSel.value; render(container); });
 
     var fSel = container.querySelector('#cmb-fh');
-    if (fSel) fSel.addEventListener('change', function () { state.fhId = fSel.value; render(container); });
+    if (fSel) fSel.addEventListener('change', function () { pushUndo(); state.fhId = fSel.value; render(container); });
 
     var bhSel = container.querySelector('#cmb-bh');
-    if (bhSel) bhSel.addEventListener('change', function () { state.bhId = bhSel.value; render(container); });
+    if (bhSel) bhSel.addEventListener('change', function () { pushUndo(); state.bhId = bhSel.value; render(container); });
 
     var ftSel = container.querySelector('#cmb-fh-t');
-    if (ftSel) ftSel.addEventListener('change', function () { state.fhThickness = ftSel.value; render(container); });
+    if (ftSel) ftSel.addEventListener('change', function () { pushUndo(); state.fhThickness = ftSel.value; render(container); });
 
     var btSel = container.querySelector('#cmb-bh-t');
-    if (btSel) btSel.addEventListener('change', function () { state.bhThickness = btSel.value; render(container); });
+    if (btSel) btSel.addEventListener('change', function () { pushUndo(); state.bhThickness = btSel.value; render(container); });
 
     var hSel = container.querySelector('#cmb-handle');
-    if (hSel) hSel.addEventListener('change', function () { state.handle = hSel.value; render(container); });
+    if (hSel) hSel.addEventListener('change', function () { pushUndo(); state.handle = hSel.value; render(container); });
+
+    var saveBtn = container.querySelector('#cmb-save');
+    if (saveBtn && Storage) {
+      saveBtn.addEventListener('click', function () {
+        Storage.saveRacket({
+          source: 'Kombin Kur',
+          bladeId: analysis.blade.id,
+          fhId: analysis.fh.id,
+          bhId: analysis.bh.id,
+          fhThickness: analysis.fhThickness,
+          bhThickness: analysis.bhThickness,
+          handle: analysis.handle,
+          totalPriceTry: analysis.totalPriceTry
+        });
+      });
+    }
+
+    var shareLinkBtn = container.querySelector('#cmb-share-link');
+    if (shareLinkBtn && Storage) {
+      shareLinkBtn.addEventListener('click', function () {
+        window.RaketPusula.App.copyText(Storage.buildShareUrl({
+          bladeId: analysis.blade.id,
+          fhId: analysis.fh.id,
+          bhId: analysis.bh.id,
+          fhThickness: analysis.fhThickness,
+          bhThickness: analysis.bhThickness,
+          handle: analysis.handle
+        }));
+      });
+    }
 
     var copyBtn = container.querySelector('#cmb-copy');
     if (copyBtn) copyBtn.addEventListener('click', function () {
@@ -297,5 +420,9 @@ window.RaketPusula.UICombo = (function () {
     if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
   }
 
-  return { render: render };
+  return {
+    render: render,
+    loadCombo: loadCombo,
+    applyQueryParams: applyQueryParams
+  };
 })();

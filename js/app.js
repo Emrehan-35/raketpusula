@@ -19,7 +19,8 @@ window.RaketPusula.App = (function () {
   };
 
   function getRoute() {
-    var h = window.location.hash || '#anasayfa';
+    var raw = window.location.hash || '#anasayfa';
+    var h = raw.split('?')[0];
     return ROUTES[h] ? h : '#anasayfa';
   }
 
@@ -117,6 +118,27 @@ window.RaketPusula.App = (function () {
     document.body.removeChild(ta);
   }
 
+  function isPageReload() {
+    try {
+      if (window.performance && window.performance.getEntriesByType) {
+        var navEntries = window.performance.getEntriesByType('navigation');
+        if (navEntries && navEntries.length && navEntries[0].type === 'reload') return true;
+      }
+      if (window.performance && window.performance.navigation && window.performance.navigation.type === 1) {
+        return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function applySharedHashIfAny() {
+    var h = window.location.hash || '';
+    if (h.indexOf('#kombin?') === 0 && window.RaketPusula.Storage && window.RaketPusula.UICombo) {
+      var params = window.RaketPusula.Storage.parseHashParams(h);
+      if (params) window.RaketPusula.UICombo.applyQueryParams(params);
+    }
+  }
+
   function init() {
     var logoContainer = document.getElementById('brand-logo-slot');
     if (logoContainer && window.RaketPusula.Visuals) {
@@ -131,18 +153,48 @@ window.RaketPusula.App = (function () {
       });
     }
 
+    var racketsBtn = document.getElementById('nav-rackets-btn');
+    if (racketsBtn && window.RaketPusula.Storage) {
+      racketsBtn.addEventListener('click', function () {
+        window.RaketPusula.Storage.openRacketsModal('saved');
+      });
+    }
+
+    var mobileRacketsBtn = document.getElementById('mobile-rackets-btn');
+    if (mobileRacketsBtn && window.RaketPusula.Storage) {
+      mobileRacketsBtn.addEventListener('click', function () {
+        if (drawer) drawer.classList.remove('open');
+        window.RaketPusula.Storage.openRacketsModal('saved');
+      });
+    }
+
+    if (window.RaketPusula.Storage) {
+      window.RaketPusula.Storage.updateNavBadge();
+    }
+
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') closeModal();
     });
 
     window.addEventListener('hashchange', function () {
+      applySharedHashIfAny();
       renderCurrentRoute();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
-    if (!window.location.hash) {
+    // Sayfa yenilendiğinde (F5) paylaşımlı bir raket linki değilse temiz şekilde ana sayfadan başla
+    var rawHash = window.location.hash || '';
+    if (isPageReload() && rawHash.indexOf('?b=') === -1) {
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', window.location.pathname + window.location.search + '#anasayfa');
+      } else {
+        window.location.hash = '#anasayfa';
+      }
+    } else if (!rawHash) {
       window.location.hash = '#anasayfa';
     }
+
+    applySharedHashIfAny();
     renderCurrentRoute();
   }
 

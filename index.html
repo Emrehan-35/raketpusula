@@ -22,6 +22,7 @@
   <script defer src="data/stores.js"></script>
   <script defer src="data/masatenisi-synced.js"></script>
   <script defer src="js/catalog-store.js"></script>
+  <script defer src="js/storage.js"></script>
   <script defer src="js/svg-visuals.js"></script>
   <script defer src="js/engine.js"></script>
   <script defer src="js/ui-home.js"></script>
@@ -58,6 +59,7 @@
       </nav>
 
       <div class="nav-actions">
+        <button type="button" class="btn btn-secondary btn-sm" id="nav-rackets-btn">💾 Raketlerim <span class="nav-count-pill" id="nav-rackets-count">0</span></button>
         <a href="#ilk-raket" class="btn btn-primary btn-sm">Raketini Seç</a>
         <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-label="Menüyü aç">☰</button>
       </div>
@@ -73,6 +75,7 @@
         <a href="#katalog" class="nav-link" data-nav-route="#katalog">Ekipman Kataloğu</a>
         <a href="#kaynaklar" class="nav-link" data-nav-route="#kaynaklar">Mağazalar &amp; Kaynaklar</a>
         <a href="#rehber" class="nav-link" data-nav-route="#rehber">Rehber &amp; Sözlük</a>
+        <button type="button" class="btn btn-secondary btn-sm" id="mobile-rackets-btn" style="margin-top:6px;">💾 Kayıtlı Raketlerim (<span id="mobile-rackets-count">0</span>)</button>
       </nav>
     </div>
   </header>
