@@ -2172,6 +2172,79 @@ main#app-root {
 .combo-score-banner.tone-amber { border-color: var(--color-amber); background: var(--color-amber-soft); }
 .combo-score-banner.tone-crimson { border-color: var(--color-crimson); background: var(--color-crimson-soft); }
 
+.combo-part-hint {
+  font-size: 0.78rem;
+  color: var(--color-slate-muted);
+  margin-top: 2px;
+}
+
+.combo-empty-state {
+  background: var(--color-surface);
+  border: 2px dashed var(--color-border-strong);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8) var(--space-6);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-slate-muted);
+}
+
+.combo-empty-state h2 {
+  font-size: 1.35rem;
+  color: var(--color-navy);
+}
+
+.combo-empty-state p {
+  max-width: 58ch;
+  font-size: 0.94rem;
+}
+
+.combo-checklist {
+  width: min(520px, 100%);
+  display: grid;
+  gap: 10px;
+  margin-top: var(--space-2);
+}
+
+.combo-check-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--color-bg-canvas);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.combo-check-row.ready {
+  background: var(--color-emerald-soft);
+  border-color: var(--color-emerald-border);
+}
+
+.combo-check-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-slate-muted);
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.combo-check-row.ready .combo-check-icon {
+  background: var(--color-emerald);
+  border-color: var(--color-emerald);
+  color: #FFFFFF;
+}
+
 /* Raketlerim Sayacı & Kayıtlı Kartlar */
 .nav-count-pill {
   display: inline-flex;

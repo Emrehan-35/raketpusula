@@ -18,9 +18,10 @@ window.RaketPusula.UIPremade = (function () {
   function render(container) {
     var V = window.RaketPusula.Visuals;
     var Engine = window.RaketPusula.Engine;
+    var Store = window.RaketPusula.CatalogStore;
     var premades = window.RaketPusula.PREMADE || [];
-    var blades = window.RaketPusula.BLADES || [];
-    var rubbers = window.RaketPusula.RUBBERS || [];
+    var blades = Store ? Store.getBlades() : (window.RaketPusula.BLADES || []);
+    var rubbers = Store ? Store.getRubbers() : (window.RaketPusula.RUBBERS || []);
 
     var activePreset = findById(premades, state.selectedPresetId) || premades[0];
 

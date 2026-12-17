@@ -1,6 +1,8 @@
 /* ==========================================================================
    RaketPusula — Birleşik Ekipman Deposu (Küratörlü Modeller + Çoklu Mağaza Teklifleri)
    Her ürün için yalnızca gerçekten listelendiği mağazaların doğrudan ürün linki tutulur.
+   Türkçe karakter uyumlu eşleştirme, doğru katman/karbon sınıflandırması ve
+   üreticiye özel gerçek sünger kalınlıkları içerir.
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -18,6 +20,7 @@ window.RaketPusula.CatalogStore = (function () {
     'donic': 'Donic',
     'dr. neubauer': 'Dr. Neubauer',
     'dr neubauer': 'Dr. Neubauer',
+    'dr.neubauer': 'Dr. Neubauer',
     'friendship': 'Friendship',
     'friendship / lkt': 'Friendship',
     'lkt': 'Friendship',
@@ -28,6 +31,8 @@ window.RaketPusula.CatalogStore = (function () {
     'nittaku': 'Nittaku',
     'palio': 'Palio',
     'sanwei': 'Sanwei',
+    'sauer & troger': 'Sauer & Troger',
+    'sauer&troger': 'Sauer & Troger',
     'spinlord': 'Spinlord',
     'stiga': 'Stiga',
     'tibhar': 'Tibhar',
@@ -40,22 +45,44 @@ window.RaketPusula.CatalogStore = (function () {
     'yinhe': 'Yinhe'
   };
 
+  function toAsciiLower(str) {
+    return String(str || '')
+      .replace(/İ/g, 'i')
+      .replace(/I/g, 'i')
+      .replace(/ı/g, 'i')
+      .replace(/[Şş]/g, 's')
+      .replace(/[Ğğ]/g, 'g')
+      .replace(/[Üü]/g, 'u')
+      .replace(/[Öö]/g, 'o')
+      .replace(/[Çç]/g, 'c')
+      .toLowerCase()
+      .replace(/\u0307/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
   function cleanBrand(brand) {
-    var k = String(brand || '').trim().toLowerCase();
-    return BRAND_NORMALIZE[k] || brand || 'Diğer';
+    var k = toAsciiLower(brand);
+    if (!k) return 'Diğer';
+    if (BRAND_NORMALIZE[k]) return BRAND_NORMALIZE[k];
+    var compact = k.replace(/\s+/g, '');
+    if (BRAND_NORMALIZE[compact]) return BRAND_NORMALIZE[compact];
+    return String(brand || '').trim() || 'Diğer';
   }
 
   function normalizeKey(brand, name) {
-    var bClean = String(brand || '').trim().toLowerCase().replace(/[^a-z0-9]/g, '');
-    var nRaw = String(name || '')
-      .toLowerCase()
-      .replace(/[ıİ]/g, 'i')
-      .replace(/[şŞ]/g, 's')
-      .replace(/[ğĞ]/g, 'g')
-      .replace(/[üÜ]/g, 'u')
-      .replace(/[öÖ]/g, 'o')
-      .replace(/[çÇ]/g, 'c')
-      .replace(/\b(masa\s*tenisi|tahtasi|tahta|lastigi|lastik|raket|raketi|blade|rubber|duz|tirtik|tirtil|putur|puturlu|fl|st|an)\b/g, ' ')
+    var bClean = toAsciiLower(brand).replace(/[^a-z0-9]/g, '');
+    var nRaw = toAsciiLower(name)
+      .replace(/\borijinal\b/g, 'original')
+      .replace(/\bsuper\b/g, 'super')
+      .replace(/\binnerforce\s+layer\b/g, 'innerforce')
+      .replace(/\bbalsa\s+carbon\s+x5\b/g, 'balsa carbo x5')
+      .replace(/\bzoran\s+primorac(\s+off-?)?\b/g, 'primorac')
+      .replace(/\bprimorac\s+off-?$/g, 'primorac')
+      .replace(/\bsamsonov\s+stratus\s+power\s+wood\b/g, 'stratus power wood')
+      .replace(/\bhugo\s+calderano\s+hal\b/g, 'hugo hal')
+      .replace(/\bma\s+lin\s+extra\s+off\b(?!ensive)/g, 'ma lin extra offensive')
+      .replace(/\b(masa\s*tenisi|tahtasi|tahta|lastigi|lastik|raket|raketi|blade|rubber|duz|tirtik|tirtil|putur|puturlu|dolu\s*sap|yeni)\b/g, ' ')
       .replace(/[^a-z0-9]/g, '');
     if (bClean && nRaw.indexOf(bClean) === 0) return nRaw;
     return bClean + nRaw;
@@ -69,40 +96,95 @@ window.RaketPusula.CatalogStore = (function () {
   }
 
   function inferBladeProfile(name) {
-    var n = String(name || '').toLowerCase();
-    var isDef = /\bdef\b|defensive|matsushita|chop|defense|guardian/.test(n);
-    var isAllPlus = /\ball\+|allplay|allround\s*extra|sweden\s*extra/.test(n);
-    var isAll = !isAllPlus && /\ball\b|allround|classic/.test(n);
-    var isOffPlus = /off\+|super\s*alc|super\s*zlc|hyper\s*carbon|garaydia|sardius|primorac\s*carbon|schlager/.test(n);
+    var n = toAsciiLower(name);
+    var isDef = /\bdef\b|defensive|defansive|matsushita|chop|defense|defence|guardian|barricade|innershield|diode|defplay|aigis|dominate|joo\s*see\s*hyuk|hadrawsield/.test(n);
+    var isAllPlus = /\ball\+|allplay|allround\s*extra|sweden\s*extra|balsa\s*allround/.test(n);
+    var isAll = !isAllPlus && !isDef && /\ball\b|allround|classic(?!.*carbon)|evolu|grubb|dotec\s*all/.test(n);
+    var isOffPlus = /off\+|super\s*alc|super\s*zlc|hyper\s*carbon|garaydia|sardius|primorac\s*carbon|schlager|triple\s*carbon|carbospeed|t\s*10\s*s|t\s*11\s*s|mazunov/.test(n);
     var isOffMinus = /off-|soft\s*carbon|emotion|primorac(?!\s*carbon)/.test(n);
-    var isInner = /inner|innerforce|\bci\b|b2x|long\s*5|301|cybershape/.test(n);
-    var isCarbon = /carbon|alc|zlc|szlc|hal|fiber|fibre|kevlar|arylate|aramid|karbon|tex|balsa\s*carbo/.test(n);
-    var isSeven = /\b7\b|seven|clipper|fextra|pg7|force\s*pro|matador/.test(n);
 
+    var isAllWoodException = /falcima|falck\s*w7|drinkhall\s*(allround|offensive)/.test(n);
+
+    var isOnePly = /h\s*-\s*1\s*-\s*9|cypress(?!.*carbon)|1\s*ply|senkoh\s*1/.test(n);
+    var isThreePly = /h\s*-\s*3\s*-\s*9|co-s\s*3|3\s*ply/.test(n);
+    var isThreePlusTwoCarbon = /primorac\s*carbon|sardius|schlager|garaydia|balsa.*carbo|balsa.*fib|carbo\s*speed|carbospeed|black\s*devil|kanter\s*(co|fo)|timo\s*boll\s*caf|sk\s*carbon|ignito|strato(?!s)|axelo|\bt\s*10\s*s\b|\bt\s*11\s*s\b|high\s*tech\s*cypress\s*carbon/.test(n);
+    var isInnerCarbon = /inner|innerforce|innershield|\bci\b|\bfi\b|alxi|zlxi|tmxi|xaxi|\bb2x\b|fang\s*bo\s*carbon|long\s*5|\b301\b|cybershape\s*carbon|ovtcharov\s*no\.?\s*1|waldner\s*senso\s*carbon|ma\s*lin\s*soft\s*carbon|soft\s*carbon|whiper\s*inner|acoustic\s*carbon\s*inner|shang\s*kun|zx-gear\s*in|rosskopf\s*emotion|harimoto\s*(innerforce|alc|zlc)|franziska|apolonia/.test(n);
+    var isSevenPlusCarbon = /clipper\s*cc/.test(n);
+    var isOuterCarbon = !isAllWoodException && (
+      /\b(carbon|karbon|carbo|alc|zlc|szlc|zlf|t5000|tamca|ulc|cnf|caf|hal|alx|zlx|tmx|arx|axl|zxl|klc|pbo|cc|7c|jc|co|fo)\b/.test(n) ||
+      /viscaria|jun\s*mizutani|freitas|zhang\s*jike|fan\s*zhendong|lin\s*gaoyuan|lin\s*yun|stradivarius|hayabusa\s*(arx|hx|zl|zlx)|baum\s*esp|waldner\s*diablo|waldner\s*legend|waldner\s*ultra\s*senso|carbonado|dynasty\s*carbon|intensity\s*carbon|krypto\s*carbon|triple\s*carbon|black\s*carbon|mk\s*carbon|carbon\s*shot|balat\s*cc|balat\s*pro|hitit\s*7c|texa|kevlar|arylate|aramid|fiber|fibre|sirocco\s*sr-a|cw-c|dipper\s*s80|alnade|falck\s*carbon|max\s*carbon|sweden\s*ek\s*carbon|revoldia/.test(n)
+    );
+    var isNinePly = /avalox\s*p900|hybrid\s*wood|\bpg9\b|9\s*ply/.test(n);
+    var isSevenPly = /\b7\b|seven|clipper|fextra|\bpg7\b|\bsk7\b|\bp700\b|force\s*pro|matador|hadraw\s*(sk|sr)|gauzy\s*(bl7|sl)|extreme\s*s|xiom\s*solo|persson\s*powerplay|dynamic\s*j7|alexis\s*lebrun\s*off$|ma\s*lin\s*extra\s*special|max\s*wood|falck\s*w7|ebenholz.*vii|rosewood.*vii|pd\s*437|pd\s*537|\bu2\b|mazunov/.test(n);
+
+    var composition = '5_wood';
+    var compositionLabel = '5 Katman Doğal Ağaç';
+    var plies = 5;
+
+    if (isOnePly) {
+      composition = '1_wood';
+      compositionLabel = '1 Katman Tek Parça Hinoki';
+      plies = 1;
+    } else if (isThreePly) {
+      composition = '3_wood';
+      compositionLabel = '3 Katman Doğal Ağaç';
+      plies = 3;
+    } else if (isThreePlusTwoCarbon) {
+      composition = 'outer_carbon';
+      compositionLabel = '3 Ağaç + 2 Karbon/Fiber (5 Katman)';
+      plies = 5;
+    } else if (isInnerCarbon) {
+      composition = 'inner_carbon';
+      plies = 7;
+      if (/alxi|\balc\b|long\s*5|\b301\b|\bb2x\b|fang\s*bo|harimoto|ovtcharov\s*no/.test(n)) compositionLabel = '5 Ağaç + 2 İç ALC Karbon';
+      else if (/zlxi|\bzlc\b|franziska|apolonia/.test(n)) compositionLabel = '5 Ağaç + 2 İç ZLC Karbon';
+      else if (/zlf|innershield/.test(n)) compositionLabel = '5 Ağaç + 2 İç ZL-Fiber';
+      else if (/t5000|tamca/.test(n)) compositionLabel = '5 Ağaç + 2 İç Tamca Karbon';
+      else if (/tmxi/.test(n)) compositionLabel = '5 Ağaç + 2 İç TMX Karbon';
+      else if (/\bci\b|kvl/.test(n)) compositionLabel = '5 Ağaç + 2 İç KVL Karbon';
+      else compositionLabel = '5 Ağaç + 2 İç Karbon/Fiber';
+    } else if (isSevenPlusCarbon) {
+      composition = 'outer_carbon';
+      compositionLabel = '7 Katman Ağaç + Karbon Kristal';
+      plies = 7;
+    } else if (isOuterCarbon) {
+      composition = 'outer_carbon';
+      plies = 7;
+      if (/super\s*alc/.test(n)) compositionLabel = '5 Ağaç + 2 Dış Super ALC';
+      else if (/super\s*zlc/.test(n)) compositionLabel = '5 Ağaç + 2 Dış Super ZLC';
+      else if (/\balc\b|viscaria|zhang\s*jike|fan\s*zhendong|lin\s*gaoyuan|freitas|timo\s*boll\s*alc|klc/.test(n)) compositionLabel = '5 Ağaç + 2 Dış ALC Karbon';
+      else if (/\bzlc\b|jun\s*mizutani|lin\s*yun/.test(n)) compositionLabel = '5 Ağaç + 2 Dış ZLC Karbon';
+      else if (/\bcnf\b|revoldia/.test(n)) compositionLabel = '5 Ağaç + 2 Dış CNF Fiber';
+      else if (/t5000|tamca/.test(n)) compositionLabel = '5 Ağaç + 2 Dış Tamca Karbon';
+      else if (/\bhal\b/.test(n)) compositionLabel = '5 Ağaç + 2 Dış Hyper Axylium Fiber';
+      else if (/aramid|kevlar|stradivarius|baum\s*esp|true\s*carbon/.test(n)) compositionLabel = '5 Ağaç + 2 Dış Aramid-Karbon';
+      else if (/alx|zlx|tmx|arx|axl|zxl/.test(n)) compositionLabel = '5 Ağaç + 2 Dış Hibrit Fiber-Karbon';
+      else compositionLabel = '5 Ağaç + 2 Dış Karbon/Fiber';
+    } else if (isNinePly) {
+      composition = '9_wood';
+      compositionLabel = '9 Katman Doğal Ağaç';
+      plies = 9;
+    } else if (isSevenPly) {
+      composition = '7_wood';
+      compositionLabel = '7 Katman Doğal Ağaç';
+      plies = 7;
+    }
+
+    var isAnyCarbon = composition === 'inner_carbon' || composition === 'outer_carbon';
     var speedClass = 'OFF';
     if (isDef) speedClass = 'DEF';
     else if (isAllPlus) speedClass = 'ALL+';
     else if (isAll) speedClass = 'ALL';
     else if (isOffPlus) speedClass = 'OFF+';
     else if (isOffMinus) speedClass = 'OFF-';
-    else if (!/off|carbon|alc|zlc/.test(n)) speedClass = 'ALL+';
-
-    var composition = '5_wood';
-    var compositionLabel = '5 Katman Doğal Ağaç';
-    if (isCarbon) {
-      composition = isInner ? 'inner_carbon' : 'outer_carbon';
-      compositionLabel = isInner ? '5 Ağaç + 2 İç Karbon/Fiber' : '5 Ağaç + 2 Dış Karbon/Fiber';
-    } else if (isSeven) {
-      composition = '7_wood';
-      compositionLabel = '7 Katman Doğal Ağaç';
-    }
+    else if (!isAnyCarbon && !isSevenPly && !isNinePly && !/\boff\b/.test(n)) speedClass = 'ALL+';
 
     var speed = 76, control = 82, feel = 83;
     var level = ['developing', 'intermediate'];
     var styles = ['allround', 'off_spin'];
 
     if (speedClass === 'DEF') {
-      speed = 48; control = 94; feel = 90;
+      speed = isAnyCarbon ? 56 : 48; control = 93; feel = 90;
       level = ['beginner', 'developing', 'intermediate'];
       styles = ['defensive', 'control_block'];
     } else if (speedClass === 'ALL') {
@@ -114,7 +196,7 @@ window.RaketPusula.CatalogStore = (function () {
       level = ['beginner', 'developing', 'intermediate'];
       styles = ['allround', 'off_spin'];
     } else if (speedClass === 'OFF-') {
-      speed = 78; control = 85; feel = 87;
+      speed = isAnyCarbon ? 81 : 78; control = 85; feel = 87;
       level = ['developing', 'intermediate'];
       styles = ['off_spin', 'allround'];
     } else if (speedClass === 'OFF+') {
@@ -122,37 +204,46 @@ window.RaketPusula.CatalogStore = (function () {
       level = ['advanced'];
       styles = ['off_speed', 'off_spin'];
     } else {
-      speed = isCarbon ? 89 : 84;
-      control = isCarbon ? 77 : 81;
-      feel = isInner ? 86 : (isCarbon ? 79 : 85);
-      level = isCarbon ? ['intermediate', 'advanced'] : ['developing', 'intermediate', 'advanced'];
+      speed = isAnyCarbon ? (isInnerCarbon ? 88 : 91) : (isSevenPly ? 85 : 83);
+      control = isAnyCarbon ? (isInnerCarbon ? 81 : 76) : 81;
+      feel = isInnerCarbon ? 86 : (isAnyCarbon ? 79 : 85);
+      level = isAnyCarbon ? ['intermediate', 'advanced'] : ['developing', 'intermediate', 'advanced'];
       styles = ['off_spin', 'off_speed'];
     }
+
+    var isPen = /penhold|ch\.?\s*pen|\bcp\b/.test(n);
 
     return {
       speedClass: speedClass,
       composition: composition,
       compositionLabel: compositionLabel,
-      plies: composition === '5_wood' ? 5 : 7,
-      hardness: isCarbon && !isInner ? 'Sert' : (speedClass === 'DEF' || speedClass === 'ALL' ? 'Yumuşak' : 'Orta'),
+      plies: plies,
+      hardness: isAnyCarbon && !isInnerCarbon ? 'Sert' : (speedClass === 'DEF' || speedClass === 'ALL' ? 'Yumuşak' : 'Orta'),
       speed: speed,
       control: control,
       feel: feel,
       level: level,
-      styles: styles
+      styles: styles,
+      handles: isPen ? ['PEN'] : ['FL', 'ST']
     };
   }
 
   function inferRubberProfile(name, category) {
-    var n = String(name || '').toLowerCase();
+    var n = toAsciiLower(name);
     var rType = category === 'short_pips' ? 'short_pips'
       : category === 'long_pips' ? 'long_pips'
       : category === 'anti' ? 'anti' : 'esn';
 
-    if (rType === 'smooth' || rType === 'esn') {
-      if (/hurricane|skyline|battle|729|mercury|pf4|friendship|tacky|sticky|09c|hybrid|k3|mk|bluegrip|rakza\s*z|big\s*dipper|jupiter/.test(n)) {
-        rType = /09c|k3|mk|bluegrip|rakza\s*z|dipper|jupiter|sticky|hybrid/.test(n) ? 'hybrid' : 'chinese_tacky';
-      } else if (/sriver|mark\s*v|rapid|classic|vari\s*spin|super\s*soft|cj8000/.test(n)) {
+    if (rType === 'esn') {
+      if (/feint\s*long|curl\s*p|grass\s*d\.?tecs|\b837\b|\b388d\b|\b755\b|neptune|cloud.*fog|hellfire|dornenglanz|kamikaze|octopus|vega\s*lpo|uzun\s*putur|uzun\s*tirtil/.test(n)) {
+        rType = 'long_pips';
+      } else if (/flarestorm|challenger\s*attack|raystorm|speedy\s*soft|\bkiller\b|aggressor|\b802\b|\b563\b|spectol|impartial|waran|rakza\s*po|blowfish|hexer\s*pips|degu|keiler|gipfelsturm|moristo\s*sp|spinpips|kisa\s*putur|kisa\s*tirtil/.test(n)) {
+        rType = 'short_pips';
+      } else if (/super\s*anti|\banti\b|gorilla|scandal|transformer|reflection|vortex|\babs\s*[23]\b/.test(n)) {
+        rType = 'anti';
+      } else if (/hurricane|skyline|battle|729|mercury|pf4|tacky|sticky|09c|hybrid|k3|\bmk\b|bluegrip|rakza\s*z|big\s*dipper|jupiter/.test(n)) {
+        rType = /09c|k3|\bmk\b|bluegrip|rakza\s*z|dipper|jupiter|sticky|hybrid/.test(n) ? 'hybrid' : 'chinese_tacky';
+      } else if (/sriver|mark\s*v|rapid|classic|vari\s*spin|super\s*soft|cj8000|flextra/.test(n)) {
         rType = 'classic';
       }
     }
@@ -164,8 +255,8 @@ window.RaketPusula.CatalogStore = (function () {
       : rType === 'chinese_tacky' ? 'Çin Yapışkan'
       : rType === 'classic' ? 'Klasik Kontrol' : 'Modern ESN / Tensiyonlu';
 
-    var isSoft = /soft|fx|euro|europe|sound|light|s3|z3|r42|c42|35|37|40|42|intro/.test(n);
-    var isHard = /hard|pro|max|asia|50|52|53|55|c53|r50|r53|z1|h\b|tenergy\s*05(?!\s*fx)|dignics/.test(n);
+    var isSoft = /soft|\bfx\b|euro|europe|sound|light|s3|z3|r42|c42|35|37|40|42|intro/.test(n);
+    var isHard = /hard|pro|\bmax\b|asia|50|52|53|55|c53|r50|r53|z1|\bh\b|tenergy\s*05(?!\s*fx)|dignics/.test(n);
 
     var speed = 84, spin = 87, control = 82, hardnessDeg = 45, hardnessLabel = 'Orta';
     var level = ['developing', 'intermediate'];
@@ -210,6 +301,196 @@ window.RaketPusula.CatalogStore = (function () {
       level: level,
       styles: styles
     };
+  }
+
+  function getAvailableThicknesses(rubber) {
+    if (!rubber) return ['2.0 mm'];
+    if (Array.isArray(rubber.availableThicknesses) && rubber.availableThicknesses.length) {
+      return rubber.availableThicknesses.slice();
+    }
+
+    var n = toAsciiLower(rubber.name || '');
+    var b = toAsciiLower(rubber.brand || '');
+    var rType = rubber.type || 'esn';
+
+    // Model & Seri Bazlı Gerçek Üretici Sünger Kalınlıkları
+    if (n.indexOf('dignics') !== -1 || n.indexOf('glayzer') !== -1 || n.indexOf('zyre') !== -1) {
+      return ['1.9 mm', '2.1 mm'];
+    }
+    if (n.indexOf('tenergy') !== -1 || n.indexOf('rozena') !== -1 || n.indexOf('impartial') !== -1 || /flarestorm|challenger|raystorm/.test(n)) {
+      return ['1.7 mm', '1.9 mm', '2.1 mm'];
+    }
+    if (n.indexOf('sriver') !== -1) {
+      return ['1.5 mm', '1.7 mm', '1.9 mm', '2.1 mm', 'Max'];
+    }
+    if (n.indexOf('feint') !== -1) {
+      if (n.indexOf('iii') !== -1 || n.indexOf('long 3') !== -1) return ['0.5 mm', '1.1 mm', '1.3 mm'];
+      return ['OX (Süngersiz)', '0.5 mm', '1.1 mm', '1.3 mm'];
+    }
+    if (n.indexOf('super anti') !== -1) {
+      return ['1.5 mm', '1.9 mm'];
+    }
+
+    if (n.indexOf('evolution') !== -1 || /\b(mx-p|mxp|el-p|elp|fx-p|fxp|mx-s|mxs|el-s|els|fx-s|mx-d)\b/.test(n)) {
+      return ['1.7–1.8 mm', '1.9–2.0 mm', '2.1–2.2 mm'];
+    }
+    if (n.indexOf('hybrid k3') !== -1) {
+      return ['2.0 mm', 'Max'];
+    }
+    if (n.indexOf('hybrid mk') !== -1) {
+      return ['1.8 mm', '2.0 mm', 'Max'];
+    }
+    if (n.indexOf('aurus') !== -1) {
+      return ['1.7 mm', '1.9 mm', '2.1 mm'];
+    }
+    if (n.indexOf('grass d') !== -1 || n.indexOf('grass dtecs') !== -1) {
+      return ['OX (Süngersiz)', '0.5 mm', '0.9 mm', '1.2 mm', '1.6 mm'];
+    }
+    if (n.indexOf('speedy soft') !== -1) {
+      return ['1.5 mm', '2.0 mm'];
+    }
+
+    if (n.indexOf('vega lpo') !== -1) {
+      return ['OX (Süngersiz)', '0.6 mm', '1.0 mm'];
+    }
+    if (n.indexOf('vega') !== -1) {
+      return ['1.8 mm', '2.0 mm', 'Max'];
+    }
+    if (n.indexOf('omega vii') !== -1 || n.indexOf('omega 7') !== -1 || n.indexOf('omega viii') !== -1) {
+      if (n.indexOf('euro') !== -1) return ['1.8 mm', '2.0 mm', 'Max'];
+      return ['2.0 mm', 'Max'];
+    }
+    if (n.indexOf('jekyll') !== -1) {
+      if (n.indexOf('v47') !== -1 || n.indexOf('47') !== -1) return ['1.9 mm', '2.1 mm'];
+      return ['2.1 mm'];
+    }
+
+    if (n.indexOf('hurricane') !== -1 || n.indexOf('skyline') !== -1) {
+      return ['2.1 mm', '2.15 mm', '2.2 mm'];
+    }
+    if (n.indexOf('gold arc') !== -1) {
+      return ['2.0 mm', 'Max'];
+    }
+    if (n.indexOf('cloud') !== -1) {
+      return ['OX (Süngersiz)', '1.0 mm'];
+    }
+
+    if (n.indexOf('rakza z') !== -1) {
+      return ['2.0 mm', 'Max'];
+    }
+    if (n.indexOf('rakza') !== -1) {
+      return ['1.8 mm', '2.0 mm', 'Max'];
+    }
+    if (n.indexOf('mark v') !== -1) {
+      return ['1.5 mm', '1.8 mm', '2.0 mm', 'Max'];
+    }
+
+    if (n.indexOf('bluestorm') !== -1) {
+      return ['1.9 mm', '2.1 mm', 'Max+'];
+    }
+    if (n.indexOf('bluegrip c') !== -1) {
+      return ['2.0 mm', 'Max'];
+    }
+    if (n.indexOf('bluegrip') !== -1 || n.indexOf('bluefire') !== -1 || n.indexOf('baracuda') !== -1 || n.indexOf('acuda') !== -1) {
+      return ['1.8 mm', '2.0 mm', 'Max'];
+    }
+
+    if (n.indexOf('dna platinum') !== -1) {
+      if (/\bh\b|xh/.test(n)) return ['2.1 mm', '2.3 mm'];
+      return ['1.9 mm', '2.1 mm', '2.3 mm'];
+    }
+    if (n.indexOf('dna pro') !== -1) {
+      return ['1.7 mm', '1.9 mm', '2.1 mm'];
+    }
+    if (n.indexOf('mantra') !== -1) {
+      return ['1.9 mm', '2.1 mm'];
+    }
+
+    if (n.indexOf('fastarc') !== -1 || n.indexOf('hammond z2') !== -1) {
+      return ['1.8 mm', '2.0 mm', 'Max'];
+    }
+
+    if (n.indexOf('rasanter') !== -1) {
+      if (/50|53/.test(n)) return ['2.0 mm', 'Ultramax'];
+      return ['1.7 mm', '2.0 mm', 'Ultramax'];
+    }
+    if (n.indexOf('hexer') !== -1) {
+      return ['1.7 mm', '1.9 mm', '2.1 mm'];
+    }
+
+    if (n.indexOf('nexxus') !== -1) {
+      return ['1.9 mm', '2.1 mm', 'Maxx'];
+    }
+    if (n.indexOf('hype') !== -1) {
+      return ['1.7 mm', '1.9 mm', '2.1 mm'];
+    }
+
+    if (n.indexOf('dynaryz') !== -1) {
+      return ['2.0 mm', 'Max+'];
+    }
+    if (n.indexOf('rhyzen') !== -1) {
+      return ['1.8 mm', '2.0 mm', 'Max'];
+    }
+
+    if (n.indexOf('v>15') !== -1 || n.indexOf('v15') !== -1) {
+      return ['2.0 mm', 'Max'];
+    }
+    if (n.indexOf('spectol') !== -1) {
+      return ['1.6 mm', '1.8 mm', '2.0 mm', 'Max'];
+    }
+    if (n.indexOf('curl p') !== -1) {
+      return ['OX (Süngersiz)', '0.5 mm', '1.0 mm', '1.5 mm'];
+    }
+
+    if (n.indexOf('ak47') !== -1 || n.indexOf('ak 47') !== -1) {
+      return ['2.2 mm'];
+    }
+    if (n.indexOf('mercury') !== -1 || n.indexOf('rapid soft') !== -1) {
+      return ['1.8 mm', '2.0 mm', '2.2 mm'];
+    }
+    if (n.indexOf('729 fx') !== -1) {
+      return ['1.5 mm', '1.8 mm', '2.0 mm', '2.2 mm'];
+    }
+    if (n.indexOf('battle') !== -1) {
+      return ['2.1 mm'];
+    }
+    if (n.indexOf('big dipper') !== -1 || n.indexOf('moon speed') !== -1 || n.indexOf('jupiter') !== -1) {
+      return ['2.1 mm', '2.2 mm'];
+    }
+    if (n.indexOf('neptune') !== -1) {
+      return ['OX (Süngersiz)', '0.7 mm'];
+    }
+    if (/\babs\b|a\.b\.s/.test(n)) {
+      return ['2.1 mm', '2.3 mm', '2.5 mm'];
+    }
+    if (n.indexOf('killer') !== -1 || n.indexOf('aggressor') !== -1) {
+      return ['1.3 mm', '1.5 mm', '1.8 mm', '2.0 mm'];
+    }
+    if (n.indexOf('waran') !== -1) {
+      return ['1.5 mm', '1.8 mm', '2.0 mm'];
+    }
+
+    // Genel Tür Bazlı Gerçekçi Yedekler
+    if (rType === 'long_pips') return ['OX (Süngersiz)', '0.5 mm', '1.0 mm'];
+    if (rType === 'short_pips') return ['1.5 mm', '1.8 mm', '2.0 mm'];
+    if (rType === 'anti') return ['1.5 mm', '1.9 mm', '2.1 mm'];
+    if (rType === 'chinese_tacky') return ['2.1 mm', '2.15 mm', '2.2 mm'];
+    if (rType === 'hybrid') return ['2.0 mm', '2.1 mm', 'Max'];
+    if (rType === 'classic') return ['1.5 mm', '1.8 mm', '2.0 mm'];
+    if (b === 'butterfly') return ['1.7 mm', '1.9 mm', '2.1 mm'];
+    return ['1.8 mm', '2.0 mm', 'Max'];
+  }
+
+  function getDefaultThickness(rubber, level) {
+    var list = getAvailableThicknesses(rubber);
+    if (!list.length) return '2.0 mm';
+    if (rubber && rubber.recommendedThickness && rubber.recommendedThickness[level || 'intermediate']) {
+      var pref = rubber.recommendedThickness[level || 'intermediate'];
+      if (list.indexOf(pref) !== -1) return pref;
+    }
+    if (level === 'beginner') return list[0];
+    if (level === 'advanced') return list[list.length - 1];
+    return list[Math.min(list.length - 1, Math.floor(list.length / 2))];
   }
 
   function addOfferToProduct(target, item, storeName) {
@@ -258,13 +539,15 @@ window.RaketPusula.CatalogStore = (function () {
       });
     });
     var baseRubbers = (window.RaketPusula.RUBBERS || []).map(function (r) {
-      return Object.assign({}, r, {
+      var copy = Object.assign({}, r, {
         brand: cleanBrand(r.brand),
         inStock: true,
         isSynced: false,
         isNewlySynced: false,
         offers: []
       });
+      copy.availableThicknesses = getAvailableThicknesses(copy);
+      return copy;
     });
 
     var syncData = window.RaketPusula.SYNCED_CATALOG || { items: [] };
@@ -274,6 +557,22 @@ window.RaketPusula.CatalogStore = (function () {
     baseBlades.forEach(function (b) {
       bladeByKey[normalizeKey(b.brand, b.name)] = b;
       bladeByKey[normalizeKey('', b.name)] = b;
+    });
+
+    // Mağaza isimlendirme varyasyonları için ek anahtar eşleşmeleri
+    var bladeAliases = {
+      'donicoriginaltruecarbon': 'donic-ovtcharov-true-carbon',
+      'stigaclipper': 'stiga-clipper',
+      'stigaclipperwood': 'stiga-clipper',
+      'butterflyinnerforcelayeralc': 'butterfly-innerforce-alc',
+      'butterflyinnerforcealc': 'butterfly-innerforce-alc',
+      'butterflyharimotoalc': 'butterfly-harimoto-innerforce-alc',
+      'yasakamalinxextraoffensive': 'yasaka-ma-lin-extra-offensive',
+      'yasakamalinyaeo': 'yasaka-ma-lin-extra-offensive'
+    };
+    Object.keys(bladeAliases).forEach(function (ak) {
+      var found = baseBlades.find(function (b) { return b.id === bladeAliases[ak]; });
+      if (found && !bladeByKey[ak]) bladeByKey[ak] = found;
     });
 
     var rubberByKey = {};
@@ -300,6 +599,12 @@ window.RaketPusula.CatalogStore = (function () {
           matchB.isSynced = true;
         } else {
           var bp = inferBladeProfile(item.name);
+          var bladePaired = bp.speedClass === 'DEF'
+            ? ['victas-curl-p1v', 'butterfly-feint-long-3', 'xiom-vega-europe']
+            : (bp.speedClass === 'ALL' || bp.speedClass === 'ALL+'
+              ? ['xiom-vega-intro', 'xiom-vega-europe', 'butterfly-rozena']
+              : ['xiom-vega-pro', 'yasaka-rakza-7', 'butterfly-glayzer']);
+
           var newB = {
             id: item.id || ('mt-blade-' + k1.slice(0, 28)),
             name: item.name,
@@ -308,7 +613,7 @@ window.RaketPusula.CatalogStore = (function () {
             composition: bp.composition,
             compositionLabel: bp.compositionLabel,
             plies: bp.plies,
-            weightG: 86,
+            weightG: bp.plies <= 3 ? 82 : (bp.plies >= 9 ? 93 : 87),
             thicknessMm: 6.0,
             speed: bp.speed,
             control: bp.control,
@@ -316,7 +621,7 @@ window.RaketPusula.CatalogStore = (function () {
             hardness: bp.hardness,
             level: bp.level,
             styles: bp.styles,
-            handles: ['FL', 'ST'],
+            handles: bp.handles,
             priceTry: item.priceTry || 2000,
             priceTier: inferTier(item.priceTry),
             summary: brand + ' marka, ' + bp.speedClass + ' hız sınıfında ' + bp.compositionLabel.toLowerCase() + ' masa tenisi tahtası.',
@@ -330,10 +635,10 @@ window.RaketPusula.CatalogStore = (function () {
               revspinFeel: Number((bp.feel / 10).toFixed(1)),
               stiffness: 5.8,
               reviewVolume: 0,
-              forumConsensus: 'Teknik profili model sınıfına (' + bp.speedClass + ') göre tahmin edilmiştir.'
+              forumConsensus: 'Teknik profili model adı ve sınıfına (' + bp.speedClass + ' / ' + bp.compositionLabel + ') göre belirlenmiştir.'
             },
             coachNote: 'Model sınıfına (' + bp.speedClass + ') uygun kalınlıkta lastiklerle kombinlemen önerilir.',
-            pairedWith: ['xiom-vega-europe', 'yasaka-rakza-7', 'butterfly-rozena'],
+            pairedWith: bladePaired,
             offers: [],
             inStock: item.inStock !== false,
             isSynced: true,
@@ -350,6 +655,12 @@ window.RaketPusula.CatalogStore = (function () {
           matchR.isSynced = true;
         } else {
           var rp = inferRubberProfile(item.name, item.category);
+          var rubberPaired = (rp.type === 'long_pips' || rp.type === 'anti')
+            ? ['victas-koji-matsushita', 'butterfly-diode-v', 'yinhe-980']
+            : (rp.type === 'short_pips'
+              ? ['stiga-clipper', 'sanwei-fextra-7', 'butterfly-balsa-carbo-x5']
+              : ['yasaka-sweden-extra', 'butterfly-primorac', 'tibhar-stratus-pw']);
+
           var newR = {
             id: item.id || ('mt-rubber-' + k1.slice(0, 28)),
             name: item.name,
@@ -365,7 +676,7 @@ window.RaketPusula.CatalogStore = (function () {
             idealSide: rp.idealSide,
             level: rp.level,
             styles: rp.styles,
-            recommendedThickness: { beginner: '1.8 mm', developing: '2.0 mm', intermediate: '2.0 mm', advanced: 'Max' },
+            recommendedThickness: {},
             priceTry: item.priceTry || 1800,
             priceTier: inferTier(item.priceTry),
             summary: brand + ' marka, ' + rp.typeLabel.toLowerCase() + ' kategorisinde masa tenisi lastiği.',
@@ -380,14 +691,22 @@ window.RaketPusula.CatalogStore = (function () {
               throwRating: 6.8,
               durability: 8.2,
               reviewVolume: 0,
-              forumConsensus: 'Teknik profili model türüne (' + rp.typeLabel + ') göre tahmin edilmiştir.'
+              forumConsensus: 'Teknik profili model türüne (' + rp.typeLabel + ') göre belirlenmiştir.'
             },
-            coachNote: 'Sünger kalınlığını seviyene göre seç (başlangıç için 1.8 mm, orta seviye için 2.0 mm).',
-            pairedWith: ['yasaka-sweden-extra', 'butterfly-primorac', 'tibhar-stratus-pw'],
+            coachNote: 'Sünger kalınlığını bu lastik için üretilen seçenekler arasından seviyene göre belirle.',
+            pairedWith: rubberPaired,
             offers: [],
             inStock: item.inStock !== false,
             isSynced: true,
             isNewlySynced: true
+          };
+          var availT = getAvailableThicknesses(newR);
+          newR.availableThicknesses = availT;
+          newR.recommendedThickness = {
+            beginner: availT[0],
+            developing: availT[Math.min(availT.length - 1, Math.floor(availT.length / 2))],
+            intermediate: availT[Math.min(availT.length - 1, Math.floor(availT.length / 2))],
+            advanced: availT[availT.length - 1]
           };
           addOfferToProduct(newR, item, storeName);
           extraRubbersByKey[k1] = newR;
@@ -455,6 +774,8 @@ window.RaketPusula.CatalogStore = (function () {
     getRubbers: getRubbers,
     getById: getById,
     getAllBrands: getAllBrands,
-    getSyncStatus: getSyncStatus
+    getSyncStatus: getSyncStatus,
+    getAvailableThicknesses: getAvailableThicknesses,
+    getDefaultThickness: getDefaultThickness
   };
 })();

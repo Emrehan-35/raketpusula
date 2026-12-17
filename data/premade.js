@@ -60,7 +60,7 @@ window.RaketPusula.PREMADE = [
       bhId: 'yinhe-mercury-2',
       fhThickness: '1.8 mm',
       bhThickness: '1.8 mm',
-      whyBetter: 'Yinhe N-11s + çift Yinhe Mercury II seti, TTR 500’den çok daha yüksek spin ve top hissi verir. Üstelik bir sonraki yıl yalnızca 840 TL ödeyerek iki lastiği de sıfırlayabilirsin.'
+      whyBetter: 'Yinhe N-11s + çift Yinhe Mercury II seti, TTR 500’den çok daha yüksek spin ve top hissi verir. Üstelik bir sonraki yıl çok daha düşük maliyetle yalnızca iki lastiği yenileyerek raketi sıfırlayabilirsin.'
     }
   },
   {
@@ -112,7 +112,7 @@ window.RaketPusula.PREMADE = [
       bladeId: 'yinhe-e3',
       fhId: 'palio-ak47-blue',
       bhId: 'lkt-rapid-soft',
-      fhThickness: '2.0 mm',
+      fhThickness: '2.2 mm',
       bhThickness: '1.8 mm',
       whyBetter: 'Aynı bütçe bandında forehand’de canlı Palio AK47 Blue, backhand’de kontrollü LKT Rapid Soft ile gerçek kulüp raketi performansı elde edersin.'
     }
@@ -139,9 +139,9 @@ window.RaketPusula.PREMADE = [
       bladeId: 'yinhe-e3',
       fhId: 'palio-ak47-blue',
       bhId: 'palio-ak47-blue',
-      fhThickness: '2.0 mm',
-      bhThickness: '1.8 mm',
-      whyBetter: 'Neredeyse aynı fiyata (2.510 TL) iki yüzü de gerçek gözenekli Palio AK47 Blue lastikli, hafif ve geliştirilebilir bir toplama raket kurmuş olursun.'
+      fhThickness: '2.2 mm',
+      bhThickness: '2.2 mm',
+      whyBetter: 'Neredeyse aynı fiyata iki yüzü de gerçek gözenekli Palio AK47 Blue lastikli, hafif ve geliştirilebilir bir toplama raket kurmuş olursun.'
     }
   },
   {
@@ -168,7 +168,7 @@ window.RaketPusula.PREMADE = [
       bhId: 'lkt-rapid-soft',
       fhThickness: '2.0 mm',
       bhThickness: '1.8 mm',
-      whyBetter: 'Yaklaşık aynı bütçeyle efsanevi İsveç üretimi Yasaka Sweden Extra tahtaya sahip olursun. Gelecek yıllarda 1.000 TL verip sadece lastik yenileyerek yıllarca seviye atlarsın.'
+      whyBetter: 'Yaklaşık aynı bütçeyle efsanevi İsveç üretimi Yasaka Sweden Extra tahtaya sahip olursun. Gelecek yıllarda sadece lastik yenileyerek yıllarca seviye atlarsın.'
     }
   }
 ];

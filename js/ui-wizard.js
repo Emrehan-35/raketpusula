@@ -70,7 +70,7 @@ window.RaketPusula.UIWizard = (function () {
       key: 'budget',
       shortLabel: '6. Bütçe',
       title: 'Tahta + 2 Lastik için toplam bütçe aralığın nedir?',
-      help: 'Fiyatlar masatenisi.com ve Türkiye piyasası referanslı yaklaşık ortalama değerlerdir.',
+      help: 'Fiyatlar Türkiye piyasasındaki 3 güvenilir mağaza referanslı yaklaşık ortalama değerlerdir.',
       options: [
         { value: 'budget', title: '1.500 – 2.800 ₺ (Fiyat / Performans)', desc: 'Ekonomik Çin tahtaları ve fiyat/performans lastikleriyle en verimli başlangıç.', tag: 'F/P Odaklı' },
         { value: 'mid', title: '2.800 – 5.600 ₺ (Dengeli Orta Segment)', desc: 'İsveç/Avrupa ağaç tahtalar ve güvenilir ESN veya hibrit lastikler.', tag: 'En Popüler' },

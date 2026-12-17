@@ -33,14 +33,11 @@ window.RaketPusula.Visuals = (function () {
   }
 
   function renderMetricBars(metrics) {
-    var rows = [
-      { key: 'speed', label: 'Hız', val: metrics.speed },
-      { key: 'spin', label: 'Spin', val: metrics.spin },
-      { key: 'control', label: 'Kontrol', val: metrics.control }
-    ];
-    if (typeof metrics.feel === 'number') {
-      rows.push({ key: 'feel', label: 'Top Hissi', val: metrics.feel });
-    }
+    var rows = [];
+    if (typeof metrics.speed === 'number') rows.push({ key: 'speed', label: 'Hız', val: metrics.speed });
+    if (typeof metrics.spin === 'number') rows.push({ key: 'spin', label: 'Spin', val: metrics.spin });
+    if (typeof metrics.control === 'number') rows.push({ key: 'control', label: 'Kontrol', val: metrics.control });
+    if (typeof metrics.feel === 'number') rows.push({ key: 'feel', label: 'Top Hissi', val: metrics.feel });
     return (
       '<div class="metrics-list">' +
       rows.map(function (r) {
@@ -78,16 +75,33 @@ window.RaketPusula.Visuals = (function () {
     }
 
     // Katman kesit şeridi (sağ tarafta tahta kesiti)
-    var plyCount = isSevenWood || isCarbon ? 7 : 5;
+    var plyCount = Number(blade.plies) || (isSevenWood || isCarbon ? 7 : 5);
     var layerRects = '';
+    var totalBladeW = 58;
     var startX = 204;
-    var layerW = Math.floor(58 / plyCount);
+    var layerW = plyCount === 1 ? totalBladeW : Math.max(4, Math.floor(totalBladeW / plyCount));
+    var fhIsOx = /ox/i.test(combo.fhThickness || '');
+    var bhIsOx = /ox/i.test(combo.bhThickness || '');
+
     for (var i = 0; i < plyCount; i++) {
       var fill = (i % 2 === 0) ? '#D9A76A' : '#B47B44';
-      if (isInner && (i === 2 || i === 4)) fill = '#0284C7';
-      if (!isInner && isCarbon && (i === 1 || i === 5)) fill = '#0284C7';
-      layerRects += '<rect x="' + (startX + i * layerW) + '" y="58" width="' + (layerW - 1) + '" height="90" fill="' + fill + '" rx="1"/>';
+      if (isCarbon && plyCount === 5 && (i === 1 || i === 3)) fill = '#0284C7';
+      else if (isCarbon && plyCount >= 7 && isInner && (i === 2 || i === plyCount - 3)) fill = '#0284C7';
+      else if (isCarbon && plyCount >= 7 && !isInner && (i === 1 || i === plyCount - 2)) fill = '#0284C7';
+      var w = plyCount === 1 ? totalBladeW : Math.max(3, layerW - 1);
+      layerRects += '<rect x="' + (startX + i * layerW) + '" y="58" width="' + w + '" height="90" fill="' + fill + '" rx="1"/>';
     }
+
+    var plyLegend = '';
+    if (isCarbon && plyCount === 5) plyLegend = '3 Ağaç + 2 Karbon';
+    else if (isCarbon && isInner) plyLegend = '5 Ağaç + 2 İç Karbon';
+    else if (isCarbon && !isInner) plyLegend = '5 Ağaç + 2 Dış Karbon';
+    else if (plyCount === 1) plyLegend = '1 Katman Tek Parça Hinoki';
+    else plyLegend = plyCount + ' Katman Doğal Ağaç';
+
+    var fhShort = combo.fh.name.length > 19 ? combo.fh.name.slice(0, 18) + '…' : combo.fh.name;
+    var bhShort = combo.bh.name.length > 19 ? combo.bh.name.slice(0, 18) + '…' : combo.bh.name;
+    var bhStartX = startX + (plyCount === 1 ? totalBladeW : plyCount * layerW) + 2;
 
     return (
       '<svg viewBox="0 0 280 255" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Önerilen raket teknik şeması">' +
@@ -106,22 +120,24 @@ window.RaketPusula.Visuals = (function () {
 
         // Sağ panel: katman kesiti
         '<text x="180" y="48" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#64748B">KATMAN KESİTİ</text>' +
-        // FH sünger + üst lastik
-        '<rect x="184" y="58" width="6" height="90" fill="#DC2626" rx="1"/>' +
-        '<rect x="191" y="58" width="10" height="90" fill="#FDBA74" rx="1"/>' +
+        // FH üst lastik + sünger
+        '<rect x="' + (fhIsOx ? 195 : 184) + '" y="58" width="6" height="90" fill="#DC2626" rx="1"/>' +
+        (fhIsOx ? '' : '<rect x="191" y="58" width="10" height="90" fill="#FDBA74" rx="1"/>') +
         // Tahta katmanları
         layerRects +
         // BH sünger + üst lastik
-        '<rect x="' + (startX + plyCount * layerW + 2) + '" y="58" width="9" height="90" fill="#CBD5E1" rx="1"/>' +
-        '<rect x="' + (startX + plyCount * layerW + 12) + '" y="58" width="6" height="90" fill="#0F1E36" rx="1"/>' +
+        (bhIsOx
+          ? '<rect x="' + bhStartX + '" y="58" width="6" height="90" fill="#0F1E36" rx="1"/>'
+          : '<rect x="' + bhStartX + '" y="58" width="9" height="90" fill="#CBD5E1" rx="1"/>' +
+            '<rect x="' + (bhStartX + 10) + '" y="58" width="6" height="90" fill="#0F1E36" rx="1"/>') +
 
         // Açıklamalar
         '<circle cx="186" cy="172" r="4" fill="#DC2626"/>' +
-        '<text x="195" y="175" font-family="Inter, sans-serif" font-size="9.5" fill="#1E293B">FH: ' + escapeHtml(combo.fh.name.slice(0, 16)) + '</text>' +
+        '<text x="195" y="175" font-family="Inter, sans-serif" font-size="9.5" fill="#1E293B">FH: ' + escapeHtml(fhShort) + '</text>' +
         '<circle cx="186" cy="190" r="4" fill="#0F1E36"/>' +
-        '<text x="195" y="193" font-family="Inter, sans-serif" font-size="9.5" fill="#1E293B">BH: ' + escapeHtml(combo.bh.name.slice(0, 16)) + '</text>' +
+        '<text x="195" y="193" font-family="Inter, sans-serif" font-size="9.5" fill="#1E293B">BH: ' + escapeHtml(bhShort) + '</text>' +
         '<circle cx="186" cy="208" r="4" fill="' + (isCarbon ? '#0284C7' : '#B47B44') + '"/>' +
-        '<text x="195" y="211" font-family="Inter, sans-serif" font-size="9.5" fill="#1E293B">' + (isCarbon ? 'Karbon Katmanlı' : plyCount + ' Katman Ağaç') + '</text>' +
+        '<text x="195" y="211" font-family="Inter, sans-serif" font-size="9.5" fill="#1E293B">' + escapeHtml(plyLegend) + '</text>' +
 
         '<text x="186" y="236" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#0F1E36">' + escapeHtml(handleLabel) + '</text>' +
       '</svg>'

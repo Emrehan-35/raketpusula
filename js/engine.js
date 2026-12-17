@@ -183,14 +183,24 @@ window.RaketPusula.Engine = (function () {
     return score;
   }
 
+  function clampThickness(rubber, desired, level) {
+    if (window.RaketPusula.CatalogStore && window.RaketPusula.CatalogStore.getAvailableThicknesses) {
+      var list = window.RaketPusula.CatalogStore.getAvailableThicknesses(rubber);
+      if (list.indexOf(desired) !== -1) return desired;
+      return window.RaketPusula.CatalogStore.getDefaultThickness(rubber, level);
+    }
+    return desired || '2.0 mm';
+  }
+
   function pickThickness(rubber, side, answers, effectiveLevel) {
     if (rubber.type === 'long_pips' || rubber.type === 'short_pips' || rubber.type === 'anti') {
-      return (rubber.recommendedThickness && rubber.recommendedThickness[effectiveLevel]) || '1.5 mm';
+      var spBase = (rubber.recommendedThickness && rubber.recommendedThickness[effectiveLevel]) || '1.5 mm';
+      return clampThickness(rubber, spBase, effectiveLevel);
     }
     var base = (rubber.recommendedThickness && rubber.recommendedThickness[effectiveLevel]) || '2.0 mm';
-    if (side === 'bh' && answers.balance === 'fh_dominant' && base === '2.1 mm') return '2.0 mm';
-    if (side === 'bh' && effectiveLevel === 'beginner') return '1.8 mm';
-    return base;
+    if (side === 'bh' && answers.balance === 'fh_dominant' && base === '2.1 mm') base = '2.0 mm';
+    if (side === 'bh' && effectiveLevel === 'beginner') base = '1.8 mm';
+    return clampThickness(rubber, base, effectiveLevel);
   }
 
   function computeComboMetrics(blade, fh, bh) {
@@ -264,11 +274,19 @@ window.RaketPusula.Engine = (function () {
     var targetBladeBudget = targetTotal * 0.42;
     var targetRubberBudget = targetTotal * 0.29;
 
-    var blades = getBlades().filter(function (b) { return isBladeAllowed(b, answers, effectiveLevel); });
-    if (!blades.length) blades = getBlades().slice(0, 5);
+    var allBladesPool = getBlades();
+    var curatedBlades = allBladesPool.filter(function (b) { return !b.isNewlySynced; });
+    if (!curatedBlades.length) curatedBlades = allBladesPool;
 
-    var fhRubbers = getRubbers().filter(function (r) { return isRubberAllowed(r, 'fh', answers, effectiveLevel); });
-    var bhRubbers = getRubbers().filter(function (r) { return isRubberAllowed(r, 'bh', answers, effectiveLevel); });
+    var allRubbersPool = getRubbers();
+    var curatedRubbers = allRubbersPool.filter(function (r) { return !r.isNewlySynced; });
+    if (!curatedRubbers.length) curatedRubbers = allRubbersPool;
+
+    var blades = curatedBlades.filter(function (b) { return isBladeAllowed(b, answers, effectiveLevel); });
+    if (!blades.length) blades = curatedBlades.slice(0, 5);
+
+    var fhRubbers = curatedRubbers.filter(function (r) { return isRubberAllowed(r, 'fh', answers, effectiveLevel); });
+    var bhRubbers = curatedRubbers.filter(function (r) { return isRubberAllowed(r, 'bh', answers, effectiveLevel); });
 
     var rankedBlades = blades.slice().sort(function (a, b) {
       return scoreBlade(b, answers, effectiveLevel, targetBladeBudget) - scoreBlade(a, answers, effectiveLevel, targetBladeBudget);
@@ -328,7 +346,7 @@ window.RaketPusula.Engine = (function () {
         fhProfile: primary.fh.typeLabel + ' — ' + primary.fh.hardnessLabel + ' (' + primary.fhThickness + ')',
         bhProfile: primary.bh.typeLabel + ' — ' + primary.bh.hardnessLabel + ' (' + primary.bhThickness + ')',
         handleLabel: HANDLE_LABELS[answers.handle] || 'FL (Konkav Sap)',
-        weightEstimate: (primary.blade.weightG + 92) + ' g civarı'
+        weightEstimate: (primary.blade.weightG + estimateRubberCutWeight(primary.fh, primary.fhThickness) + estimateRubberCutWeight(primary.bh, primary.bhThickness)) + ' g civarı'
       },
       reasons: buildReasons(answers, primary),
       guardrail: buildGuardrailNotice(answers, effectiveLevel, primary),
@@ -366,8 +384,13 @@ window.RaketPusula.Engine = (function () {
     var replaceFh = (scope === 'rubbers_only' || scope === 'fh_only' || scope === 'full' || curFh.id === 'premade-rubber');
     var replaceBh = (scope === 'rubbers_only' || scope === 'bh_only' || scope === 'full' || curBh.id === 'premade-rubber');
 
-    var allBlades = getBlades();
-    var allRubbers = getRubbers();
+    var rawBlades = getBlades();
+    var allBlades = rawBlades.filter(function (b) { return !b.isNewlySynced; });
+    if (!allBlades.length) allBlades = rawBlades;
+
+    var rawRubbers = getRubbers();
+    var allRubbers = rawRubbers.filter(function (r) { return !r.isNewlySynced; });
+    if (!allRubbers.length) allRubbers = rawRubbers;
 
     function scoreUpgradeBlade(b) {
       if (b.id === curBlade.id) return -999;
@@ -426,8 +449,8 @@ window.RaketPusula.Engine = (function () {
       if (fh.id !== curFh.id) changedParts.push('Forehand');
       if (bh.id !== curBh.id) changedParts.push('Backhand');
 
-      var fhT = (fh.recommendedThickness && fh.recommendedThickness[level]) || '2.0 mm';
-      var bhT = (bh.recommendedThickness && bh.recommendedThickness[level]) || '2.0 mm';
+      var fhT = clampThickness(fh, (fh.recommendedThickness && fh.recommendedThickness[level]) || '2.0 mm', level);
+      var bhT = clampThickness(bh, (bh.recommendedThickness && bh.recommendedThickness[level]) || '2.0 mm', level);
 
       return {
         tagLabel: tag,
@@ -555,7 +578,8 @@ window.RaketPusula.Engine = (function () {
 
     var fastest = items.slice().sort(function (a, b) { return b.speed - a.speed; })[0];
     var mostControl = items.slice().sort(function (a, b) { return b.control - a.control; })[0];
-    var bestValue = items.slice().sort(function (a, b) { return a.priceTry - b.priceTry; })[0];
+    var pricedItems = items.filter(function (x) { return (x.priceTry || 0) > 0; });
+    var bestValue = pricedItems.length ? pricedItems.slice().sort(function (a, b) { return a.priceTry - b.priceTry; })[0] : null;
     var topSpinOrFeel = items.slice().sort(function (a, b) {
       return isBlade ? ((b.feel || 0) - (a.feel || 0)) : ((b.spin || 0) - (a.spin || 0));
     })[0];
@@ -608,8 +632,8 @@ window.RaketPusula.Engine = (function () {
     }
 
     // Fiyat farkı analizi
-    var priciest = items.slice().sort(function (a, b) { return b.priceTry - a.priceTry; })[0];
-    if (priciest.priceTry - bestValue.priceTry >= 600) {
+    var priciest = pricedItems.length ? pricedItems.slice().sort(function (a, b) { return b.priceTry - a.priceTry; })[0] : null;
+    if (bestValue && priciest && priciest.priceTry - bestValue.priceTry >= 600) {
       insights.push(
         '<strong>Bütçe / Verimlilik Dengesi:</strong> <strong>' + bestValue.name + '</strong> (~' + bestValue.priceTry.toLocaleString('tr-TR') +
         ' ₺), en pahalı seçenek olan ' + priciest.name + ' modelinden yaklaşık ' +
@@ -677,25 +701,29 @@ window.RaketPusula.Engine = (function () {
     else if (rubber.hardnessDeg && rubber.hardnessDeg <= 41) base = 41;
     else if (rubber.hardnessDeg && rubber.hardnessDeg >= 48) base = 48;
 
-    if (/1\.5|1\.7|1\.8/.test(thickness)) base -= 3;
-    else if (/2\.1|max|2\.3/i.test(thickness)) base += 3;
+    if (/0\.5|0\.6|0\.7|0\.9|1\.0|1\.1|1\.2|1\.3|1\.5|1\.6|1\.7|1\.8/.test(thickness)) base -= 3;
+    else if (/2\.1|2\.15|2\.2|2\.3|2\.5|max/i.test(thickness)) base += 3;
     return base;
   }
 
   function analyzeCustomCombo(input) {
     var blades = getBlades();
     var rubbers = getRubbers();
-    var blade = blades.find(function (b) { return b.id === input.bladeId; }) || blades[0];
-    var fh = rubbers.find(function (r) { return r.id === input.fhId; }) || rubbers[0];
-    var bh = rubbers.find(function (r) { return r.id === input.bhId; }) || rubbers[1] || rubbers[0];
-    var fhThickness = input.fhThickness || '2.0 mm';
-    var bhThickness = input.bhThickness || '2.0 mm';
-    var handle = input.handle || 'FL';
+    var blade = blades.find(function (b) { return b.id === input.bladeId; });
+    var fh = rubbers.find(function (r) { return r.id === input.fhId; });
+    var bh = rubbers.find(function (r) { return r.id === input.bhId; });
+    if (!blade || !fh || !bh) return null;
+
+    var fhThickness = input.fhThickness || clampThickness(fh, '2.0 mm', 'intermediate');
+    var bhThickness = input.bhThickness || clampThickness(bh, '2.0 mm', 'intermediate');
+    var handle = input.handle || (blade.handles && blade.handles[0]) || 'FL';
 
     var metrics = computeComboMetrics(blade, fh, bh);
-    // Sünger kalınlığının hız ve kontrole ince ayarı
-    if (/1\.5|1\.7|1\.8/.test(fhThickness)) { metrics.speed = Math.max(20, metrics.speed - 3); metrics.control = Math.min(99, metrics.control + 4); }
-    if (/max|2\.2|2\.3/i.test(fhThickness)) { metrics.speed = Math.min(99, metrics.speed + 3); metrics.control = Math.max(20, metrics.control - 3); }
+    // Sünger kalınlığının hız ve kontrole ince ayarı (FH + BH)
+    if (/1\.3|1\.5|1\.6|1\.7|1\.8/.test(fhThickness)) { metrics.speed = Math.max(20, metrics.speed - 3); metrics.control = Math.min(99, metrics.control + 4); }
+    if (/2\.1|2\.15|2\.2|2\.3|2\.5|max/i.test(fhThickness)) { metrics.speed = Math.min(99, metrics.speed + 3); metrics.control = Math.max(20, metrics.control - 3); }
+    if (/ox|0\.5|0\.6|0\.7|0\.9|1\.0|1\.1|1\.2|1\.5|1\.7|1\.8/i.test(bhThickness)) { metrics.speed = Math.max(20, metrics.speed - 2); metrics.control = Math.min(99, metrics.control + 3); }
+    if (/2\.1|2\.15|2\.2|2\.3|2\.5|max/i.test(bhThickness)) { metrics.speed = Math.min(99, metrics.speed + 2); metrics.control = Math.max(20, metrics.control - 2); }
     var forgiveness = Math.round(metrics.control * 0.65 + (blade.feel || 80) * 0.35);
 
     var estWeightG = (blade.weightG || 86) + estimateRubberCutWeight(fh, fhThickness) + estimateRubberCutWeight(bh, bhThickness);
@@ -708,7 +736,7 @@ window.RaketPusula.Engine = (function () {
 
     var isOuterCarbon = blade.composition === 'outer_carbon';
     var isInnerCarbon = blade.composition === 'inner_carbon';
-    var isWood = blade.composition === '5_wood' || blade.composition === '7_wood';
+    var isWood = String(blade.composition || '').indexOf('_wood') !== -1;
     var isDefBlade = blade.speedClass === 'DEF';
 
     var fhSpecial = fh.type === 'long_pips' || fh.type === 'anti';
@@ -755,7 +783,7 @@ window.RaketPusula.Engine = (function () {
       cons.push('Uzun pütür için sünger kalınlığı fazla yüksek seçilmiş');
     }
 
-    if ((bh.type === 'long_pips' || bh.type === 'anti') && (isDefBlade || blade.composition === '7_wood' || blade.speedClass === 'ALL')) {
+    if ((bh.type === 'long_pips' || bh.type === 'anti') && (isDefBlade || blade.composition === '7_wood' || blade.composition === '3_wood' || blade.speedClass === 'ALL')) {
       score += 5;
       synergyNotes.push('<strong>Özel Stil Uyumu:</strong> ' + blade.name + ' gövdesi, backhand’deki ' + bh.name + ' ile falso terslemesi ve kontrollü blok için çok verimli bir zemin oluşturur.');
       pros.push('Rakibin spin ritmini bozan kontrollü backhand düzeni');

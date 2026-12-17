@@ -133,7 +133,7 @@ window.RaketPusula.UIUpgrade = (function () {
           '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">' +
             '<button type="button" class="btn btn-primary btn-sm" data-upg-save="' + idx + '">💾 Bu Planı Kaydet</button>' +
             '<button type="button" class="btn btn-secondary btn-sm" data-upg-combo="' + idx + '">🧩 Kombin Kur’da Aç</button>' +
-            (fhChanged && cur.fh.id !== 'premade-rubber'
+            (fhChanged && cur.fh.id.indexOf('unknown-') === -1 && cur.fh.id !== 'premade-rubber'
               ? '<button type="button" class="btn btn-ghost btn-sm" data-vs-kind="rubbers" data-vs-ids="' + V.escapeHtml(cur.fh.id + ',' + rec.fh.id) + '">⚖️ Eski vs Yeni FH Kıyasla</button>'
               : '') +
             (bladeChanged && cur.blade.id.indexOf('unknown-') === -1 && cur.blade.id !== 'premade-generic'
@@ -198,7 +198,7 @@ window.RaketPusula.UIUpgrade = (function () {
             '</div>' +
 
             '<div class="form-group">' +
-              '<label class="form-label" for="upg-budget">Yükseltme Bütçesi: <span class="mono" style="color:var(--color-amber-hover);">' + V.formatTry(state.budget) + '</span></label>' +
+              '<label class="form-label" for="upg-budget">Yükseltme Bütçesi: <span class="mono" id="upg-budget-label" style="color:var(--color-amber-hover);">' + V.formatTry(state.budget) + '</span></label>' +
               '<input type="range" class="budget-range-input" id="upg-budget" min="1000" max="15000" step="250" value="' + state.budget + '">' +
             '</div>' +
 
@@ -244,7 +244,14 @@ window.RaketPusula.UIUpgrade = (function () {
     if (levelEl) levelEl.addEventListener('change', function () { state.level = levelEl.value; render(container); });
 
     var budgetEl = container.querySelector('#upg-budget');
-    if (budgetEl) budgetEl.addEventListener('change', function () { state.budget = Number(budgetEl.value); render(container); });
+    var budgetLabelEl = container.querySelector('#upg-budget-label');
+    if (budgetEl) {
+      budgetEl.addEventListener('input', function () {
+        state.budget = Number(budgetEl.value);
+        if (budgetLabelEl) budgetLabelEl.textContent = window.RaketPusula.Visuals.formatTry(state.budget);
+      });
+      budgetEl.addEventListener('change', function () { state.budget = Number(budgetEl.value); render(container); });
+    }
 
     container.querySelectorAll('[data-goal-id]').forEach(function (btn) {
       btn.addEventListener('click', function () {

@@ -94,9 +94,9 @@ window.RaketPusula.UICompare = (function () {
     var Store = window.RaketPusula.CatalogStore;
 
     var badges = [];
-    if (analysis && analysis.fastest.id === item.id) badges.push('<span class="badge badge-amber">En Hızlı</span>');
-    if (analysis && analysis.mostControl.id === item.id) badges.push('<span class="badge badge-emerald">En Kontrollü</span>');
-    if (analysis && analysis.bestValue.id === item.id) badges.push('<span class="badge badge-sky">En Ekonomik</span>');
+    if (analysis && analysis.fastest && analysis.fastest.id === item.id) badges.push('<span class="badge badge-amber">En Hızlı</span>');
+    if (analysis && analysis.mostControl && analysis.mostControl.id === item.id) badges.push('<span class="badge badge-emerald">En Kontrollü</span>');
+    if (analysis && analysis.bestValue && analysis.bestValue.id === item.id) badges.push('<span class="badge badge-sky">En Ekonomik</span>');
 
     var off = item.officialSpecs || {};
     var comm = item.communityRatings || {};
@@ -110,7 +110,8 @@ window.RaketPusula.UICompare = (function () {
 
     var officialRows = isBlade
       ? '<div><strong>Sınıf:</strong> ' + V.escapeHtml(item.speedClass) + '</div>' +
-        '<div><strong>Katman:</strong> ' + V.escapeHtml(off.plyWood || item.compositionLabel) + '</div>' +
+        '<div><strong>Katman:</strong> ' + V.escapeHtml((item.plies || 5) + ' Katman • ' + item.compositionLabel) + '</div>' +
+        '<div><strong>Ağaç / Fiber:</strong> ' + V.escapeHtml(off.plyWood || item.compositionLabel) + '</div>' +
         '<div><strong>Ağırlık / Kalınlık:</strong> ~' + item.weightG + ' g / ' + item.thicknessMm + ' mm</div>' +
         '<div><strong>Boyut / Menşei:</strong> ' + V.escapeHtml(off.bladeSize || '-') + ' • ' + V.escapeHtml(off.origin || '-') + '</div>'
       : '<div><strong>Tür:</strong> ' + V.escapeHtml(item.typeLabel) + '</div>' +
@@ -157,7 +158,11 @@ window.RaketPusula.UICompare = (function () {
         '</div>' +
 
         '<div class="layer-block">' +
-          '<div class="layer-block-title">2. Revspin &amp; Forum Konsensüsü (' + (comm.reviewVolume || 0) + '+ Yorum)</div>' +
+          '<div class="layer-block-title">' +
+            ((comm.reviewVolume || 0) > 0
+              ? '2. Revspin &amp; Forum Konsensüsü (' + comm.reviewVolume + '+ Yorum)'
+              : '2. Teknik Profil &amp; Tahmini Puanlar') +
+          '</div>' +
           revspinGrid +
           '<p style="margin-top:8px;font-size:0.83rem;color:var(--color-slate-deep);">' + V.escapeHtml(comm.forumConsensus || item.summary) + '</p>' +
         '</div>' +

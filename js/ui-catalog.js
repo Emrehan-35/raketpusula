@@ -398,8 +398,10 @@ window.RaketPusula.UICatalog = (function () {
     var off = item.officialSpecs || {};
     var comm = item.communityRatings || {};
 
+    var availList = !isBlade && Store.getAvailableThicknesses ? Store.getAvailableThicknesses(item) : [];
     var specsRows = isBlade
       ? '<div class="recipe-row"><span>Sınıf</span><strong>' + V.escapeHtml(item.speedClass) + '</strong></div>' +
+        '<div class="recipe-row"><span>Katman Yapısı</span><strong>' + V.escapeHtml((item.plies || 5) + ' Katman • ' + item.compositionLabel) + '</strong></div>' +
         '<div class="recipe-row"><span>Katman Ağacı</span><strong>' + V.escapeHtml(off.plyWood || item.compositionLabel) + '</strong></div>' +
         '<div class="recipe-row"><span>Ağırlık / Kalınlık</span><strong>~' + item.weightG + ' g / ' + item.thicknessMm + ' mm</strong></div>' +
         '<div class="recipe-row"><span>Kafa Boyutu / Menşei</span><strong>' + V.escapeHtml(off.bladeSize || '-') + ' • ' + V.escapeHtml(off.origin || '-') + '</strong></div>' +
@@ -408,6 +410,7 @@ window.RaketPusula.UICatalog = (function () {
         '<div class="recipe-row"><span>Teknoloji / Menşei</span><strong>' + V.escapeHtml(off.technology || '-') + ' (' + V.escapeHtml(off.origin || '-') + ')</strong></div>' +
         '<div class="recipe-row"><span>Sertlik</span><strong>' + V.escapeHtml(item.hardnessLabel) + (item.hardnessDeg ? ' (' + item.hardnessDeg + '°)' : '') + '</strong></div>' +
         '<div class="recipe-row"><span>Çıkış Açısı (Throw)</span><strong>' + V.escapeHtml(item.throwAngle) + '</strong></div>' +
+        '<div class="recipe-row"><span>Üretilen Süngerler</span><strong>' + V.escapeHtml(availList.join(' / ')) + '</strong></div>' +
         '<div class="recipe-row"><span>Önerilen Sünger</span><strong>Başlangıç: ' + V.escapeHtml(item.recommendedThickness.beginner) + ' / Orta: ' + V.escapeHtml(item.recommendedThickness.intermediate) + '</strong></div>';
 
     var levelsHtml = item.level.map(function (lv) {
@@ -446,7 +449,10 @@ window.RaketPusula.UICatalog = (function () {
           '<strong style="display:block;margin-bottom:10px;">2. Performans &amp; Revspin/Forum Özeti</strong>' +
           V.renderMetricBars(metricsObj) +
           '<p style="margin-top:12px;font-size:0.86rem;color:var(--color-slate-deep);background:var(--color-bg-canvas);padding:10px;border-radius:8px;border:1px solid var(--color-border);">' +
-            '<strong>Topluluk Özeti (' + (comm.reviewVolume || 0) + '+ yorum):</strong> ' + V.escapeHtml(comm.forumConsensus || item.bestFor) +
+            ((comm.reviewVolume || 0) > 0
+              ? '<strong>Topluluk Özeti (' + comm.reviewVolume + '+ yorum):</strong> '
+              : '<strong>Teknik Profil Notu:</strong> ') +
+            V.escapeHtml(comm.forumConsensus || item.bestFor) +
           '</p>' +
         '</div>' +
       '</div>' +
@@ -488,9 +494,7 @@ window.RaketPusula.UICatalog = (function () {
       vsBtn.addEventListener('click', function () {
         window.RaketPusula.App.closeModal();
         if (window.RaketPusula.UICompare) {
-          var second = isBlade ? (item.id === 'yasaka-sweden-extra' ? 'butterfly-primorac' : 'yasaka-sweden-extra')
-            : (item.id === 'xiom-vega-europe' ? 'butterfly-rozena' : 'xiom-vega-europe');
-          window.RaketPusula.UICompare.openWith(isBlade ? 'blades' : 'rubbers', [item.id, second]);
+          window.RaketPusula.UICompare.openWith(isBlade ? 'blades' : 'rubbers', [item.id]);
         }
       });
     }
