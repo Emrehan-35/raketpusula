@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RaketPusula — Türkiye Ortak Masa Tenisi Ekipman Platformu</title>
+  <meta name="description" content="İlk masa tenisi raketini seç, mevcut raketini oyun tarzına göre yükselt veya modelleri resmi veriler, forum/Revspin puanları ve antrenör notlarıyla karşılaştır.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+
+  <script defer src="data/blades.js"></script>
+  <script defer src="data/blades-extended.js"></script>
+  <script defer src="data/rubbers.js"></script>
+  <script defer src="data/rubbers-extended.js"></script>
+  <script defer src="data/premade.js"></script>
+  <script defer src="data/guides.js"></script>
+  <script defer src="data/masatenisi-synced.js"></script>
+  <script defer src="js/catalog-store.js"></script>
+  <script defer src="js/svg-visuals.js"></script>
+  <script defer src="js/engine.js"></script>
+  <script defer src="js/ui-home.js"></script>
+  <script defer src="js/ui-wizard.js"></script>
+  <script defer src="js/ui-upgrade.js"></script>
+  <script defer src="js/ui-compare.js"></script>
+  <script defer src="js/ui-premade.js"></script>
+  <script defer src="js/ui-catalog.js"></script>
+  <script defer src="js/ui-guides.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#anasayfa" class="brand-link">
+        <span class="brand-logo-wrap" id="brand-logo-slot"></span>
+        <span>
+          RaketPusula
+          <span class="brand-sub">Ortak Ekipman Platformu</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana menü">
+        <a href="#anasayfa" class="nav-link" data-nav-route="#anasayfa">Ana Sayfa</a>
+        <a href="#ilk-raket" class="nav-link" data-nav-route="#ilk-raket">İlk Raket</a>
+        <a href="#yukselt" class="nav-link" data-nav-route="#yukselt">Raket Yükselt</a>
+        <a href="#karsilastir" class="nav-link" data-nav-route="#karsilastir">VS Arena</a>
+        <a href="#katalog" class="nav-link" data-nav-route="#katalog">Katalog</a>
+        <a href="#rehber" class="nav-link" data-nav-route="#rehber">Rehber</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#ilk-raket" class="btn btn-primary btn-sm">Raketini Seç</a>
+        <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-label="Menüyü aç">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav class="mobile-drawer-links" aria-label="Mobil menü">
+        <a href="#anasayfa" class="nav-link" data-nav-route="#anasayfa">Ana Sayfa</a>
+        <a href="#ilk-raket" class="nav-link" data-nav-route="#ilk-raket">İlk Raket Sihirbazı</a>
+        <a href="#yukselt" class="nav-link" data-nav-route="#yukselt">Raketimi Yükseltiyorum</a>
+        <a href="#karsilastir" class="nav-link" data-nav-route="#karsilastir">Karşılaştırma Arenası (VS)</a>
+        <a href="#katalog" class="nav-link" data-nav-route="#katalog">masatenisi.com Kataloğu</a>
+        <a href="#rehber" class="nav-link" data-nav-route="#rehber">Rehber &amp; Sözlük</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-root"></main>
+
+  <div class="compare-tray" id="compare-tray" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <div class="toast-root" id="toast-root" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="color:#FFFFFF;font-family:var(--font-heading);">RaketPusula — Türkiye’nin Ortak Masa Tenisi Ekipman Platformu</strong>
+          <p class="footer-note">Resmi üretici özellikleri, Revspin/masatenisi.org topluluk verileri ve Türkiye piyasası (masatenisi.com) fiyat referanslarıyla hazırlanmıştır. Fiyatlar yaklaşık ortalama değerlerdir.</p>
+        </div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;">
+          <a href="#ilk-raket">İlk Raket</a>
+          <a href="#yukselt">Yükselt</a>
+          <a href="#karsilastir">VS Arena</a>
+          <a href="#katalog">Katalog</a>
+          <a href="#rehber">Rehber</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

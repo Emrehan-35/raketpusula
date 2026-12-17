@@ -1,0 +1,81 @@
+/* ==========================================================================
+   RaketPusula — Tasarım Tokenları (Design Tokens)
+   Renk paleti, tipografi, boşluklar, gölgeler ve katmanlar.
+   ========================================================================== */
+
+:root {
+  /* Marka ve Yüzey Renkleri */
+  --color-navy: #0F1E36;
+  --color-navy-light: #1A2F52;
+  --color-slate-deep: #1E293B;
+  --color-slate-muted: #64748B;
+  --color-slate-soft: #94A3B8;
+
+  --color-bg-canvas: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F1F5F9;
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  /* Vurgu ve Anlam Renkleri */
+  --color-amber: #F97316;
+  --color-amber-hover: #EA580C;
+  --color-amber-soft: #FFF7ED;
+  --color-amber-border: #FDBA74;
+
+  --color-crimson: #DC2626;
+  --color-crimson-soft: #FEF2F2;
+  --color-crimson-border: #FECACA;
+
+  --color-emerald: #059669;
+  --color-emerald-soft: #ECFDF5;
+  --color-emerald-border: #A7F3D0;
+
+  --color-sky: #0284C7;
+  --color-sky-soft: #F0F9FF;
+  --color-sky-border: #BAE6FD;
+
+  --color-wood-light: #D9A76A;
+  --color-wood-dark: #B47B44;
+
+  /* Tipografi */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Boşluklar ve Ölçüler */
+  --container-max: 1180px;
+  --nav-height: 68px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Köşe Yuvarlaklıkları */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Gölgeler */
+  --shadow-xs: 0 1px 2px rgba(15, 30, 54, 0.05);
+  --shadow-sm: 0 2px 6px rgba(15, 30, 54, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 30, 54, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 30, 54, 0.14);
+
+  /* Geçişler ve Z-Index */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+  --z-nav: 100;
+  --z-tray: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}

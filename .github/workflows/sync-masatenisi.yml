@@ -1,0 +1,36 @@
+name: Sync masatenisi.com Catalog
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run masatenisi.com sync script
+        run: node scripts/sync-masatenisi.mjs
+
+      - name: Commit updated catalog if changed
+        run: |
+          git config user.name "RaketPusula Sync Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/masatenisi-synced.js data/masatenisi-synced.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update masatenisi.com catalog sync"
+            git push
+          else
+            echo "No catalog changes detected."
+          fi

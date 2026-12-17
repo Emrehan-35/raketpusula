@@ -1,0 +1,277 @@
+/* ==========================================================================
+   RaketPusula — Misyon 2: Raketimi Yükseltiyorum (Upgrade / Transition Engine)
+   ========================================================================== */
+
+window.RaketPusula = window.RaketPusula || {};
+
+window.RaketPusula.UIUpgrade = (function () {
+  var GOALS = [
+    { id: 'more_spin', label: 'Daha Fazla Spin' },
+    { id: 'more_speed', label: 'Daha Yüksek Hız' },
+    { id: 'more_control', label: 'Daha Fazla Kontrol' },
+    { id: 'short_game', label: 'Kısa Oyun & Servis' },
+    { id: 'lighter', label: 'Daha Hafif Raket' },
+    { id: 'pips_anti_bh', label: 'BH Pütür / Anti’ye Geç' }
+  ];
+
+  var state = {
+    currentBladeId: 'yasaka-sweden-extra',
+    currentFhId: 'yinhe-mercury-2',
+    currentBhId: 'lkt-rapid-soft',
+    goals: ['more_spin'],
+    scope: 'rubbers_only',
+    level: 'developing',
+    budget: 5500
+  };
+
+  function setInitialEquipment(kind, id) {
+    if (kind === 'blade' || kind === 'blades') state.currentBladeId = id;
+    else {
+      state.currentFhId = id;
+      state.currentBhId = id;
+    }
+    window.location.hash = '#yukselt';
+  }
+
+  function renderGroupedOptions(items, virtualItems, selectedId) {
+    var V = window.RaketPusula.Visuals;
+    var html = '<optgroup label="Genel / Hazır Raket">';
+    Object.keys(virtualItems).forEach(function (vk) {
+      var v = virtualItems[vk];
+      html += '<option value="' + V.escapeHtml(v.id) + '"' + (selectedId === v.id ? ' selected' : '') + '>' + V.escapeHtml(v.name) + '</option>';
+    });
+    html += '</optgroup>';
+
+    var byBrand = {};
+    items.forEach(function (it) {
+      if (!byBrand[it.brand]) byBrand[it.brand] = [];
+      byBrand[it.brand].push(it);
+    });
+
+    Object.keys(byBrand).sort().forEach(function (brand) {
+      html += '<optgroup label="' + V.escapeHtml(brand) + '">';
+      byBrand[brand].forEach(function (it) {
+        html += '<option value="' + V.escapeHtml(it.id) + '"' + (selectedId === it.id ? ' selected' : '') + '>' + V.escapeHtml(it.name) + '</option>';
+      });
+      html += '</optgroup>';
+    });
+    return html;
+  }
+
+  function formatDelta(label, val) {
+    var cls = val > 0 ? 'up' : (val < 0 ? 'down' : 'neutral');
+    var prefix = val > 0 ? '+' : '';
+    return '<span class="delta-pill ' + cls + '">' + label + ' ' + prefix + val + '</span>';
+  }
+
+  function render(container) {
+    var V = window.RaketPusula.Visuals;
+    var Engine = window.RaketPusula.Engine;
+    var Store = window.RaketPusula.CatalogStore;
+
+    var blades = Store.getBlades();
+    var rubbers = Store.getRubbers();
+    var result = Engine.recommendUpgrade(state);
+    var cur = result.currentSummary;
+
+    var goalsHtml = GOALS.map(function (g) {
+      var active = state.goals.indexOf(g.id) !== -1 ? ' active' : '';
+      return '<button type="button" class="goal-chip' + active + '" data-goal-id="' + g.id + '">' + V.escapeHtml(g.label) + '</button>';
+    }).join('');
+
+    var recsHtml = result.recommendations.map(function (rec, idx) {
+      var isFirst = idx === 0;
+      var bladeChanged = rec.blade.id !== cur.blade.id;
+      var fhChanged = rec.fh.id !== cur.fh.id;
+      var bhChanged = rec.bh.id !== cur.bh.id;
+
+      return (
+        '<article class="upgrade-result-card' + (isFirst ? ' primary-upgrade' : '') + '">' +
+          '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;">' +
+            '<div>' +
+              '<span class="badge ' + (isFirst ? 'badge-amber' : 'badge-slate') + '">' + V.escapeHtml(rec.tagLabel) + '</span>' +
+              '<h3 style="margin-top:8px;font-size:1.22rem;">' + V.escapeHtml(rec.blade.name) + ' + ' + V.escapeHtml(rec.fh.name) + ' / ' + V.escapeHtml(rec.bh.name) + '</h3>' +
+            '</div>' +
+            '<div style="text-align:right;">' +
+              '<div style="font-size:0.75rem;color:var(--color-slate-muted);font-weight:700;text-transform:uppercase;">Yükseltme Maliyeti</div>' +
+              '<div class="mono" style="font-size:1.4rem;font-weight:800;color:var(--color-navy);">~' + V.formatTry(rec.upgradeCostTry) + '</div>' +
+            '</div>' +
+          '</div>' +
+
+          '<div class="delta-row">' +
+            formatDelta('Hız', rec.delta.speedDiff) +
+            formatDelta('Spin', rec.delta.spinDiff) +
+            formatDelta('Kontrol', rec.delta.controlDiff) +
+          '</div>' +
+
+          '<div style="display:grid;gap:8px;margin-bottom:14px;font-size:0.9rem;">' +
+            '<div class="combo-part-card blade" style="padding:10px 14px;">' +
+              '<strong>Tahta:</strong> ' + V.escapeHtml(rec.blade.name) + ' (' + V.escapeHtml(rec.blade.speedClass) + ') ' +
+              (bladeChanged
+                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.blade.priceTry) + ')</span> <a class="btn-store" href="' + V.escapeHtml(rec.blade.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com ↗</a>'
+                : '<span class="badge badge-slate">Mevcut Tahtan Korunuyor</span>') +
+            '</div>' +
+            '<div class="combo-part-card fh" style="padding:10px 14px;">' +
+              '<strong>Forehand:</strong> ' + V.escapeHtml(rec.fh.name) + ' (' + V.escapeHtml(rec.fhThickness) + ') ' +
+              (fhChanged
+                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.fh.priceTry) + ')</span> <a class="btn-store" href="' + V.escapeHtml(rec.fh.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com ↗</a>'
+                : '<span class="badge badge-slate">Mevcut Lastiğin Korunuyor</span>') +
+            '</div>' +
+            '<div class="combo-part-card bh" style="padding:10px 14px;">' +
+              '<strong>Backhand:</strong> ' + V.escapeHtml(rec.bh.name) + ' (' + V.escapeHtml(rec.bhThickness) + ') ' +
+              (bhChanged
+                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.bh.priceTry) + ')</span> <a class="btn-store" href="' + V.escapeHtml(rec.bh.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com ↗</a>'
+                : '<span class="badge badge-slate">Mevcut Lastiğin Korunuyor</span>') +
+            '</div>' +
+          '</div>' +
+
+          V.renderMetricBars(rec.metrics) +
+          '<p style="margin-top:12px;font-size:0.9rem;color:var(--color-slate-deep);">' + V.escapeHtml(rec.why) + '</p>' +
+          '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">' +
+            (fhChanged && cur.fh.id !== 'premade-rubber'
+              ? '<button type="button" class="btn btn-ghost btn-sm" data-vs-kind="rubbers" data-vs-ids="' + V.escapeHtml(cur.fh.id + ',' + rec.fh.id) + '">⚖️ Eski vs Yeni FH Kıyasla</button>'
+              : '') +
+            (bladeChanged && cur.blade.id.indexOf('unknown-') === -1 && cur.blade.id !== 'premade-generic'
+              ? '<button type="button" class="btn btn-ghost btn-sm" data-vs-kind="blades" data-vs-ids="' + V.escapeHtml(cur.blade.id + ',' + rec.blade.id) + '">⚖️ Eski vs Yeni Tahta Kıyasla</button>'
+              : '') +
+          '</div>' +
+        '</article>'
+      );
+    }).join('');
+
+    var coachHtml = result.coachAdvice
+      ? '<div class="guardrail-banner" style="margin-bottom:18px;"><h3>' + V.escapeHtml(result.coachAdvice.title) + '</h3><p>' + V.escapeHtml(result.coachAdvice.body) + '</p></div>'
+      : '';
+
+    container.innerHTML =
+      '<div class="page-banner">' +
+        '<div class="container">' +
+          '<h1>Raketimi Yükseltiyorum (Geçiş Motoru)</h1>' +
+          '<p>Elindeki mevcut tahta ve lastikleri seç; oyununda neyi geliştirmek istediğini işaretle, gereksiz parça değiştirmeden en doğru yükseltmeyi hesaplayalım.</p>' +
+        '</div>' +
+      '</div>' +
+
+      '<div class="container">' +
+        '<div class="upgrade-layout">' +
+          '<aside class="upgrade-form-card">' +
+            '<h3>1. Mevcut Raketin</h3>' +
+            '<div class="form-group">' +
+              '<label class="form-label" for="upg-blade">Mevcut Tahtan</label>' +
+              '<select class="select-control" id="upg-blade">' + renderGroupedOptions(blades, Engine.VIRTUAL_BLADES, state.currentBladeId) + '</select>' +
+            '</div>' +
+            '<div class="form-group">' +
+              '<label class="form-label" for="upg-fh">Mevcut Forehand Lastiğin</label>' +
+              '<select class="select-control" id="upg-fh">' + renderGroupedOptions(rubbers, Engine.VIRTUAL_RUBBERS, state.currentFhId) + '</select>' +
+            '</div>' +
+            '<div class="form-group">' +
+              '<label class="form-label" for="upg-bh">Mevcut Backhand Lastiğin</label>' +
+              '<select class="select-control" id="upg-bh">' + renderGroupedOptions(rubbers, Engine.VIRTUAL_RUBBERS, state.currentBhId) + '</select>' +
+            '</div>' +
+
+            '<h3 style="margin-top:6px;">2. Neyi Geliştirmek İstiyorsun?</h3>' +
+            '<div class="goal-chips-grid">' + goalsHtml + '</div>' +
+
+            '<div class="form-group">' +
+              '<label class="form-label" for="upg-scope">3. Yükseltme Kapsamı</label>' +
+              '<select class="select-control" id="upg-scope">' +
+                '<option value="rubbers_only"' + (state.scope === 'rubbers_only' ? ' selected' : '') + '>Tahtamı Koru, Sadece Lastikleri Yenile</option>' +
+                '<option value="fh_only"' + (state.scope === 'fh_only' ? ' selected' : '') + '>Sadece Forehand Lastiğini Değiştir</option>' +
+                '<option value="bh_only"' + (state.scope === 'bh_only' ? ' selected' : '') + '>Sadece Backhand Lastiğini Değiştir</option>' +
+                '<option value="blade_only"' + (state.scope === 'blade_only' ? ' selected' : '') + '>Lastikleri Koru, Sadece Tahtayı Yükselt</option>' +
+                '<option value="full"' + (state.scope === 'full' ? ' selected' : '') + '>Komple Yeni Kombinasyon Öner</option>' +
+              '</select>' +
+            '</div>' +
+
+            '<div class="form-group">' +
+              '<label class="form-label" for="upg-level">Şu Anki Seviyen</label>' +
+              '<select class="select-control" id="upg-level">' +
+                '<option value="beginner"' + (state.level === 'beginner' ? ' selected' : '') + '>Yeni Başlayan (0–6 Ay)</option>' +
+                '<option value="developing"' + (state.level === 'developing' ? ' selected' : '') + '>Gelişmekte Olan (6 Ay – 2 Yıl)</option>' +
+                '<option value="intermediate"' + (state.level === 'intermediate' ? ' selected' : '') + '>Orta / Düzenli Kulüp</option>' +
+                '<option value="advanced"' + (state.level === 'advanced' ? ' selected' : '') + '>İleri / Turnuva</option>' +
+              '</select>' +
+            '</div>' +
+
+            '<div class="form-group">' +
+              '<label class="form-label" for="upg-budget">Yükseltme Bütçesi: <span class="mono" style="color:var(--color-amber-hover);">' + V.formatTry(state.budget) + '</span></label>' +
+              '<input type="range" class="budget-range-input" id="upg-budget" min="1000" max="15000" step="250" value="' + state.budget + '">' +
+            '</div>' +
+
+            '<button type="button" class="btn btn-primary" id="upg-copy">📋 Yükseltme Planını Kopyala</button>' +
+          '</aside>' +
+
+          '<div class="upgrade-cards-stack">' +
+            '<section class="card">' +
+              '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">' +
+                '<h3>Mevcut Kurulumunun Profili</h3>' +
+                '<span class="badge badge-slate">Referans Baz Noktası</span>' +
+              '</div>' +
+              '<p style="font-size:0.9rem;color:var(--color-slate-muted);margin-bottom:12px;">' +
+                '<strong>Tahta:</strong> ' + V.escapeHtml(cur.blade.name) + ' • <strong>FH:</strong> ' + V.escapeHtml(cur.fh.name) + ' • <strong>BH:</strong> ' + V.escapeHtml(cur.bh.name) +
+              '</p>' +
+              V.renderMetricBars(cur.metrics) +
+            '</section>' +
+            coachHtml +
+            recsHtml +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    bindEvents(container, result);
+  }
+
+  function bindEvents(container, result) {
+    var Engine = window.RaketPusula.Engine;
+
+    var bladeEl = container.querySelector('#upg-blade');
+    if (bladeEl) bladeEl.addEventListener('change', function () { state.currentBladeId = bladeEl.value; render(container); });
+
+    var fhEl = container.querySelector('#upg-fh');
+    if (fhEl) fhEl.addEventListener('change', function () { state.currentFhId = fhEl.value; render(container); });
+
+    var bhEl = container.querySelector('#upg-bh');
+    if (bhEl) bhEl.addEventListener('change', function () { state.currentBhId = bhEl.value; render(container); });
+
+    var scopeEl = container.querySelector('#upg-scope');
+    if (scopeEl) scopeEl.addEventListener('change', function () { state.scope = scopeEl.value; render(container); });
+
+    var levelEl = container.querySelector('#upg-level');
+    if (levelEl) levelEl.addEventListener('change', function () { state.level = levelEl.value; render(container); });
+
+    var budgetEl = container.querySelector('#upg-budget');
+    if (budgetEl) budgetEl.addEventListener('change', function () { state.budget = Number(budgetEl.value); render(container); });
+
+    container.querySelectorAll('[data-goal-id]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var gid = btn.getAttribute('data-goal-id');
+        var idx = state.goals.indexOf(gid);
+        if (idx !== -1) {
+          if (state.goals.length > 1) state.goals.splice(idx, 1);
+        } else {
+          state.goals.push(gid);
+        }
+        render(container);
+      });
+    });
+
+    container.querySelectorAll('[data-vs-ids]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var kind = btn.getAttribute('data-vs-kind');
+        var ids = btn.getAttribute('data-vs-ids').split(',');
+        if (window.RaketPusula.UICompare) window.RaketPusula.UICompare.openWith(kind, ids);
+      });
+    });
+
+    var copyBtn = container.querySelector('#upg-copy');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        window.RaketPusula.App.copyText(Engine.formatUpgradeShareText(result));
+      });
+    }
+  }
+
+  return {
+    render: render,
+    setInitialEquipment: setInitialEquipment
+  };
+})();
