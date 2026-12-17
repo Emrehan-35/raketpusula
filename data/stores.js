@@ -1,6 +1,6 @@
 /* ==========================================================================
-   RaketPusula — Türkiye Masa Tenisi Mağazaları, Topluluklar & Resmi Kaynaklar
-   Tüm mağaza ve forum bağlantıları doğrudan kendi arama sayfalarını açar.
+   RaketPusula — Türkiye’nin 3 Güvenilir Mağazası, Topluluklar & Resmi Kaynaklar
+   Yalnızca ürünün gerçekten satıldığı mağaza için doğrudan ürün linki gösterilir.
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -10,41 +10,27 @@ window.RaketPusula.Stores = (function () {
     {
       id: 'masatenisi_com',
       name: 'Masatenisi.com',
-      shortName: 'masatenisi.com',
+      shortName: 'Masatenisi.com',
       domain: 'masatenisi.com',
       url: 'https://www.masatenisi.com',
       city: 'İstanbul',
-      badge: 'Ana Canlı Katalog',
-      desc: 'Türkiye’nin en geniş tahta, lastik ve salon ekipmanı stoğuna sahip mağazası. RaketPusula kataloğu ile günlük senkronize edilir.',
-      highlights: ['Ücretsiz raket montajı seçeneği', '15+ dünya markası', 'Geniş stok çeşitliliği'],
+      badge: 'Geniş Stok',
+      desc: 'Türkiye’nin en geniş tahta, lastik ve salon ekipmanı çeşitliliğine sahip köklü masa tenisi mağazalarından biri.',
+      highlights: ['Ücretsiz raket montajı seçeneği', '15+ dünya markası', 'Zengin pütür & anti seçenekleri'],
       searchBuilder: function (q) {
         return 'https://www.masatenisi.com/Arama?1&kelime=' + encodeURIComponent(q);
       }
     },
     {
-      id: 'masatenisci',
-      name: 'Masatenisci.com',
-      shortName: 'Masatenisci',
-      domain: 'masatenisci.com',
-      url: 'https://www.masatenisci.com',
-      city: 'Türkiye Geneli',
-      badge: 'Çoklu Marka',
-      desc: 'Butterfly, Tibhar, Xiom, Stiga, Andro ve Joola markalarında dönemsel kampanyalar ve taksit/ödeme kolaylıkları sunan e-ticaret sitesi.',
-      highlights: ['Popüler Avrupa & Japon markaları', 'Kampanyalı setler', 'Online sipariş'],
-      searchBuilder: function (q) {
-        return 'https://www.masatenisci.com/Arama?1&kelime=' + encodeURIComponent(q);
-      }
-    },
-    {
-      id: 'masatenisi_market',
-      name: 'Masatenisi-Market.com',
-      shortName: 'Masatenisi-Market',
+      id: 'detaspor',
+      name: 'Deta Spor (Masatenisi-Market.com)',
+      shortName: 'Deta Spor',
       domain: 'masatenisi-market.com',
       url: 'https://www.masatenisi-market.com',
       city: 'Türkiye Geneli',
-      badge: 'Geniş Stok',
-      desc: 'Başlangıçtan profesyonel seviyeye geniş tahta, lastik, kombin raket ve salon malzemesi çeşitliliği sunan masa tenisi mağazası.',
-      highlights: ['Zengin tahta & lastik kataloğu', 'Kombin raket seçenekleri', 'Hızlı kargo'],
+      badge: 'Şükrü Hoca / Deta Spor',
+      desc: 'Şükrü Hoca güvencesiyle hizmet veren, başlangıçtan turnuva düzeyine kadar zengin tahta, lastik ve kombo raket stoğu sunan mağaza.',
+      highlights: ['Güvenilir esnaf & danışmanlık', 'Kombo & parça seçenekleri', 'Hızlı kargo'],
       searchBuilder: function (q) {
         return 'https://www.masatenisi-market.com/arama?q=' + encodeURIComponent(q);
       }
@@ -58,51 +44,9 @@ window.RaketPusula.Stores = (function () {
       city: 'İstanbul (Kadıköy)',
       badge: 'Butterfly Yetkili',
       desc: 'Eski millî sporcu Gürhan Yaldız tarafından kurulan Türkiye’nin ilk masa tenisi mağazalarından; Butterfly Türkiye yetkili satıcısı.',
-      highlights: ['Orijinal Butterfly güvencesi', 'Çoklu marka yelpazesi', 'Kadıköy merkez'],
+      highlights: ['Orijinal Butterfly yetkili satıcısı', 'Çoklu Avrupa/Japon markaları', 'Kadıköy merkez'],
       searchBuilder: function (q) {
         return 'https://spinspor.com.tr/Arama?1&kelime=' + encodeURIComponent(q);
-      }
-    },
-    {
-      id: 'masatenisim',
-      name: 'Masatenisim.com (Adil Spor)',
-      shortName: 'Masatenisim',
-      domain: 'masatenisim.com',
-      url: 'https://www.masatenisim.com',
-      city: 'İstanbul (Ataşehir)',
-      badge: 'Gewo / Sanwei / Nittaku',
-      desc: 'Adil Spor güvencesiyle Gewo, Sanwei, Nittaku, Donic ve Stiga ürünlerini sunan, ücretsiz yapıştırma desteği veren ihtisas mağazası.',
-      highlights: ['Gewo & Sanwei distribütörü', 'Ücretsiz montaj desteği', 'Ataşehir merkez'],
-      searchBuilder: function (q) {
-        return 'https://www.masatenisim.com/arama?q=' + encodeURIComponent(q);
-      }
-    },
-    {
-      id: 'masatenisionline',
-      name: 'MasatenisiOnline (Loop Spor)',
-      shortName: 'Loop / Online',
-      domain: 'masatenisionline.com',
-      url: 'https://www.masatenisionline.com',
-      city: 'İstanbul (Şişli)',
-      badge: 'Yasaka / Hanno',
-      desc: 'Millî sporcu Davit Kumru tarafından kurulan, Yasaka ve Hanno başta olmak üzere birçok markayı hızlı kargo ile sunan mağaza.',
-      highlights: ['Yasaka & Hanno odak', 'Hızlı kargo', 'Şişli merkez'],
-      searchBuilder: function (q) {
-        return 'https://www.masatenisionline.com/arama?q=' + encodeURIComponent(q);
-      }
-    },
-    {
-      id: 'hazerspor',
-      name: 'Hazer Spor',
-      shortName: 'Hazer Spor',
-      domain: 'hazerspor.com',
-      url: 'https://www.hazerspor.com',
-      city: 'Ankara',
-      badge: 'Kulüp & Salon',
-      desc: 'Ankara merkezli masa tenisi kulübü ve ekipman tedarikçisi; tahta ve lastiklerin yanında masa, top ve kulüp malzemeleri sunar.',
-      highlights: ['Ankara merkezli tedarik', 'Masa & salon ekipmanları', 'Turnuva merkezi'],
-      searchBuilder: function (q) {
-        return 'https://www.hazerspor.com/arama?q=' + encodeURIComponent(q);
       }
     }
   ];
@@ -169,24 +113,12 @@ window.RaketPusula.Stores = (function () {
     { name: 'Friendship 729', url: 'https://www.729sports.com', country: 'Çin' }
   ];
 
-  function getStoreSearchUrl(storeId, query) {
-    var store = TURKISH_STORES.find(function (s) { return s.id === storeId; });
-    if (!store) return 'https://www.masatenisi.com/Arama?1&kelime=' + encodeURIComponent(query || '');
-    return store.searchBuilder(query || '');
-  }
-
   function getProductStoreLinks(item) {
-    var name = item && item.name ? item.name : '';
-    var directMt = item && item.masatenisiUrl && item.masatenisiUrl.indexOf('/ara?q=') === -1 && item.masatenisiUrl.indexOf('/Arama?') === -1
-      ? item.masatenisiUrl
-      : 'https://www.masatenisi.com/Arama?1&kelime=' + encodeURIComponent(name);
-
-    return TURKISH_STORES.map(function (st) {
-      return {
-        id: st.id,
-        name: st.shortName,
-        url: st.id === 'masatenisi_com' ? directMt : st.searchBuilder(name)
-      };
+    if (!item || !Array.isArray(item.offers) || !item.offers.length) {
+      return [];
+    }
+    return item.offers.slice().sort(function (a, b) {
+      return (a.priceTry || 999999) - (b.priceTry || 999999);
     });
   }
 
@@ -213,19 +145,24 @@ window.RaketPusula.Stores = (function () {
 
   function renderProductLinksHtml(item, mode) {
     var V = window.RaketPusula.Visuals;
-    var stores = getProductStoreLinks(item);
+    var offers = getProductStoreLinks(item);
     var reviews = getProductReviewLinks(item);
+
+    var storePillsHtml = offers.length
+      ? offers.map(function (of) {
+          var priceLabel = of.priceTry > 0 ? ' · ~' + V.formatTry(of.priceTry) : '';
+          var stockNote = of.inStock === false ? ' (Tükendi)' : '';
+          return '<a class="store-pill" href="' + V.escapeHtml(of.url) + '" target="_blank" rel="noopener">' +
+            V.escapeHtml(of.storeName) + priceLabel + stockNote + ' ↗</a>';
+        }).join('')
+      : '<span style="font-size:0.8rem;color:var(--color-slate-muted);">Bu model şu an takip edilen 3 mağazada listelenmiyor.</span>';
 
     if (mode === 'full') {
       return (
         '<div style="display:grid;gap:10px;width:100%;">' +
           '<div>' +
-            '<div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--color-slate-muted);margin-bottom:6px;">Türkiye Mağazalarında Fiyat / Stok Ara (Doğrudan Site)</div>' +
-            '<div class="store-links-row">' +
-              stores.map(function (s) {
-                return '<a class="store-pill" href="' + V.escapeHtml(s.url) + '" target="_blank" rel="noopener">' + V.escapeHtml(s.name) + ' ↗</a>';
-              }).join('') +
-            '</div>' +
+            '<div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--color-slate-muted);margin-bottom:6px;">Satıldığı Mağazalar (Doğrudan Ürün Sayfası)</div>' +
+            '<div class="store-links-row">' + storePillsHtml + '</div>' +
           '</div>' +
           '<div>' +
             '<div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--color-slate-muted);margin-bottom:6px;">Topluluk İncelemeleri &amp; Video Testler</div>' +
@@ -239,16 +176,11 @@ window.RaketPusula.Stores = (function () {
       );
     }
 
-    var compactStores = stores.slice(0, 5);
-    var compactReviews = [reviews[0], reviews[2]];
     return (
       '<div class="store-links-row compact">' +
-        compactStores.map(function (s) {
-          return '<a class="store-pill" href="' + V.escapeHtml(s.url) + '" target="_blank" rel="noopener">' + V.escapeHtml(s.name) + ' ↗</a>';
-        }).join('') +
-        compactReviews.map(function (rv) {
-          return '<a class="review-pill" href="' + V.escapeHtml(rv.url) + '" target="_blank" rel="noopener">' + V.escapeHtml(rv.name === 'Revspin Yorumları' ? 'Revspin' : 'YouTube') + ' ↗</a>';
-        }).join('') +
+        storePillsHtml +
+        '<a class="review-pill" href="' + V.escapeHtml(reviews[0].url) + '" target="_blank" rel="noopener">Revspin ↗</a>' +
+        '<a class="review-pill" href="' + V.escapeHtml(reviews[2].url) + '" target="_blank" rel="noopener">YouTube ↗</a>' +
       '</div>'
     );
   }
@@ -257,7 +189,6 @@ window.RaketPusula.Stores = (function () {
     TURKISH_STORES: TURKISH_STORES,
     COMMUNITY_RESOURCES: COMMUNITY_RESOURCES,
     OFFICIAL_BRANDS: OFFICIAL_BRANDS,
-    getStoreSearchUrl: getStoreSearchUrl,
     getProductStoreLinks: getProductStoreLinks,
     getProductReviewLinks: getProductReviewLinks,
     renderProductLinksHtml: renderProductLinksHtml

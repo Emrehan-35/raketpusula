@@ -51,7 +51,7 @@ window.RaketPusula.UIHome = (function () {
           '<div class="stats-strip">' +
             '<div class="stat-box"><strong>' + status.bladeCount + '</strong><span>Tahta Modeli</span></div>' +
             '<div class="stat-box"><strong>' + status.rubberCount + '</strong><span>Düz, Pütür &amp; Anti Lastik</span></div>' +
-            '<div class="stat-box"><strong>' + status.brandCount + '+</strong><span>masatenisi.com Markası</span></div>' +
+            '<div class="stat-box"><strong>' + status.brandCount + '+</strong><span>Dünya Markası</span></div>' +
             '<div class="stat-box"><strong>3 Katman</strong><span>Resmi + Forum + Antrenör</span></div>' +
           '</div>' +
         '</div>' +
@@ -90,21 +90,27 @@ window.RaketPusula.UIHome = (function () {
             '<span class="section-eyebrow">Tüm Araçlar</span>' +
             '<h2 class="section-title">Katalog, Senkronizasyon ve Eğitim</h2>' +
           '</div>' +
-          '<div class="modules-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">' +
-            '<a href="#katalog" class="module-card">' +
+          '<div class="modules-grid">' +
+            '<a href="#kombin" class="module-card">' +
               '<span class="module-icon">04</span>' +
-              '<h3>masatenisi.com Uyumlu Tam Katalog</h3>' +
-              '<p>Tahtalar, Düz Lastikler, Kısa Tırtıllar, Uzun Tırtıllar ve Anti-Spin kategorilerinde ' + status.bladeCount + ' tahta ve ' + status.rubberCount + ' lastiği filtrele, fiyat ve stok gör.</p>' +
+              '<h3>Kendi Kombinini Kur (1 Tahta + 2 Lastik)</h3>' +
+              '<p>İstediğin tahta, forehand ve backhand lastiğini seç; uyum puanını, hangi oyun tarzlarına uygun olduğunu, artılarını ve eksilerini hemen gör.</p>' +
+              '<span class="badge badge-amber">Kombin Kur →</span>' +
+            '</a>' +
+            '<a href="#katalog" class="module-card">' +
+              '<span class="module-icon">05</span>' +
+              '<h3>Tüm Ekipman Kataloğu</h3>' +
+              '<p>Tahtalar, Düz Lastikler, Kısa Tırtıllar, Uzun Tırtıllar ve Anti-Spin kategorilerinde ' + status.bladeCount + ' tahta ve ' + status.rubberCount + ' lastiği filtrele ve incele.</p>' +
               '<span class="badge badge-sky">Kataloğu İncele →</span>' +
             '</a>' +
             '<a href="#kaynaklar" class="module-card">' +
-              '<span class="module-icon">05</span>' +
-              '<h3>Türkiye Mağazaları &amp; Kaynaklar</h3>' +
-              '<p>masatenisi.com, Masatenisci, Masatenisi-Market, Spin Spor, Masatenisim, Loop ve Hazer Spor’da doğrudan ürün ara; forumlar ve marka sitelerine ulaş.</p>' +
+              '<span class="module-icon">06</span>' +
+              '<h3>Güvenilir Mağazalar &amp; Kaynaklar</h3>' +
+              '<p>Masatenisi.com, Deta Spor (masatenisi-market.com) ve Spin Spor bağlantılarıyla birlikte forumlar, Revspin, ITTF, TMTF ve 15 üretici sitesine ulaş.</p>' +
               '<span class="badge badge-emerald">Mağazalar &amp; Linkler →</span>' +
             '</a>' +
             '<a href="#rehber" class="module-card">' +
-              '<span class="module-icon">06</span>' +
+              '<span class="module-icon">07</span>' +
               '<h3>Eğitici Rehberler &amp; Masa Tenisi Sözlüğü</h3>' +
               '<p>ALL/OFF/DEF farkı, sünger kalınlıkları, 5 katman ağaç vs. karbon, sap şekilleri ve ' + guidesCount + ' görsel anlatımla ekipman okuryazarlığı kazan.</p>' +
               '<span class="badge badge-slate">Rehbere Git →</span>' +

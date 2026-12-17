@@ -1,5 +1,6 @@
 /* ==========================================================================
-   RaketPusula — Birleşik Katalog Deposu (Curated + masatenisi.com Canlı Veri)
+   RaketPusula — Birleşik Ekipman Deposu (Küratörlü Modeller + Çoklu Mağaza Teklifleri)
+   Her ürün için yalnızca gerçekten listelendiği mağazaların doğrudan ürün linki tutulur.
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -11,6 +12,7 @@ window.RaketPusula.CatalogStore = (function () {
   var BRAND_NORMALIZE = {
     'andro': 'Andro',
     'arbalest': 'Arbalest',
+    'avalox': 'Avalox',
     'butterfly': 'Butterfly',
     'dhs': 'DHS',
     'donic': 'Donic',
@@ -19,6 +21,7 @@ window.RaketPusula.CatalogStore = (function () {
     'friendship': 'Friendship',
     'friendship / lkt': 'Friendship',
     'lkt': 'Friendship',
+    'giant dragon': 'Giant Dragon',
     'gewo': 'Gewo',
     'joola': 'Joola',
     'kbs': 'KBS',
@@ -43,7 +46,8 @@ window.RaketPusula.CatalogStore = (function () {
   }
 
   function normalizeKey(brand, name) {
-    var s = (String(brand || '') + ' ' + String(name || ''))
+    var bClean = String(brand || '').trim().toLowerCase().replace(/[^a-z0-9]/g, '');
+    var nRaw = String(name || '')
       .toLowerCase()
       .replace(/[ıİ]/g, 'i')
       .replace(/[şŞ]/g, 's')
@@ -51,9 +55,10 @@ window.RaketPusula.CatalogStore = (function () {
       .replace(/[üÜ]/g, 'u')
       .replace(/[öÖ]/g, 'o')
       .replace(/[çÇ]/g, 'c')
-      .replace(/\b(masa\s*tenisi|tahtasi|tahta|lastigi|lastik|blade|rubber|duz|tirtik|tirtil)\b/g, ' ')
+      .replace(/\b(masa\s*tenisi|tahtasi|tahta|lastigi|lastik|raket|raketi|blade|rubber|duz|tirtik|tirtil|putur|puturlu|fl|st|an)\b/g, ' ')
       .replace(/[^a-z0-9]/g, '');
-    return s;
+    if (bClean && nRaw.indexOf(bClean) === 0) return nRaw;
+    return bClean + nRaw;
   }
 
   function inferTier(price) {
@@ -92,9 +97,7 @@ window.RaketPusula.CatalogStore = (function () {
       compositionLabel = '7 Katman Doğal Ağaç';
     }
 
-    var speed = 76;
-    var control = 82;
-    var feel = 83;
+    var speed = 76, control = 82, feel = 83;
     var level = ['developing', 'intermediate'];
     var styles = ['allround', 'off_spin'];
 
@@ -209,13 +212,49 @@ window.RaketPusula.CatalogStore = (function () {
     };
   }
 
+  function addOfferToProduct(target, item, storeName) {
+    if (!target.offers) target.offers = [];
+    var storeId = item.storeId || 'masatenisi_com';
+    var existing = target.offers.find(function (o) { return o.storeId === storeId; });
+    if (existing) {
+      if (item.priceTry > 0 && (!existing.priceTry || item.priceTry < existing.priceTry)) {
+        existing.priceTry = item.priceTry;
+        existing.url = item.url;
+      }
+      return;
+    }
+    target.offers.push({
+      storeId: storeId,
+      storeName: storeName,
+      url: item.url,
+      priceTry: item.priceTry || 0,
+      inStock: item.inStock !== false
+    });
+  }
+
+  function finalizeOffers(list) {
+    list.forEach(function (prod) {
+      if (prod.offers && prod.offers.length) {
+        var priced = prod.offers.filter(function (o) { return o.priceTry > 0 && o.inStock !== false; });
+        if (!priced.length) priced = prod.offers.filter(function (o) { return o.priceTry > 0; });
+        if (priced.length) {
+          priced.sort(function (a, b) { return a.priceTry - b.priceTry; });
+          prod.priceTry = priced[0].priceTry;
+          prod.priceTier = inferTier(prod.priceTry);
+        }
+        prod.inStock = prod.offers.some(function (o) { return o.inStock !== false; });
+      }
+    });
+  }
+
   function buildMerged() {
     var baseBlades = (window.RaketPusula.BLADES || []).map(function (b) {
       return Object.assign({}, b, {
         brand: cleanBrand(b.brand),
         inStock: true,
         isSynced: false,
-        isNewlySynced: false
+        isNewlySynced: false,
+        offers: []
       });
     });
     var baseRubbers = (window.RaketPusula.RUBBERS || []).map(function (r) {
@@ -223,7 +262,8 @@ window.RaketPusula.CatalogStore = (function () {
         brand: cleanBrand(r.brand),
         inStock: true,
         isSynced: false,
-        isNewlySynced: false
+        isNewlySynced: false,
+        offers: []
       });
     });
 
@@ -242,26 +282,25 @@ window.RaketPusula.CatalogStore = (function () {
       rubberByKey[normalizeKey('', r.name)] = r;
     });
 
-    var seenExtraKeys = {};
+    var extraBladesByKey = {};
+    var extraRubbersByKey = {};
 
     syncedItems.forEach(function (item) {
-      if (!item || !item.name) return;
+      if (!item || !item.name || !item.url) return;
       var brand = cleanBrand(item.brand);
+      var storeName = item.storeName || (item.storeId === 'detaspor' ? 'Deta Spor' : item.storeId === 'spinspor' ? 'Spin Spor' : 'Masatenisi.com');
       var k1 = normalizeKey(brand, item.name);
       var k2 = normalizeKey('', item.name);
       var isBlade = item.category === 'blade';
 
       if (isBlade) {
-        var matchB = bladeByKey[k1] || bladeByKey[k2];
+        var matchB = bladeByKey[k1] || bladeByKey[k2] || extraBladesByKey[k1];
         if (matchB) {
-          if (item.priceTry > 0) matchB.priceTry = item.priceTry;
-          if (typeof item.inStock === 'boolean') matchB.inStock = item.inStock;
-          if (item.url) matchB.masatenisiUrl = item.url;
+          addOfferToProduct(matchB, item, storeName);
           matchB.isSynced = true;
-        } else if (!seenExtraKeys['b:' + k1]) {
-          seenExtraKeys['b:' + k1] = true;
+        } else {
           var bp = inferBladeProfile(item.name);
-          baseBlades.push({
+          var newB = {
             id: item.id || ('mt-blade-' + k1.slice(0, 28)),
             name: item.name,
             brand: brand,
@@ -280,10 +319,10 @@ window.RaketPusula.CatalogStore = (function () {
             handles: ['FL', 'ST'],
             priceTry: item.priceTry || 2000,
             priceTier: inferTier(item.priceTry),
-            summary: 'masatenisi.com canlı kataloğunda yer alan ' + brand + ' marka ' + bp.speedClass + ' sınıfı tahta.',
-            pros: ['masatenisi.com güncel kataloğunda aktif ürün', bp.compositionLabel + ' karakteri'],
-            cons: ['Ayrıntılı topluluk/antrenör incelemesi henüz küratör eklenmedi'],
-            bestFor: bp.speedClass + ' hız sınıfında ' + brand + ' alternatifi arayan oyuncular.',
+            summary: brand + ' marka, ' + bp.speedClass + ' hız sınıfında ' + bp.compositionLabel.toLowerCase() + ' masa tenisi tahtası.',
+            pros: [bp.compositionLabel + ' yapısı', bp.speedClass + ' sınıfı oyun dengesi'],
+            cons: ['Ayrıntılı topluluk/antrenör değerlendirmesi henüz eklenmedi'],
+            bestFor: bp.speedClass + ' hız sınıfında ' + brand + ' tahta arayan oyuncular.',
             officialSpecs: { plyWood: bp.compositionLabel, bladeSize: 'Standart', origin: '-' },
             communityRatings: {
               revspinSpeed: Number((bp.speed / 10).toFixed(1)),
@@ -291,27 +330,27 @@ window.RaketPusula.CatalogStore = (function () {
               revspinFeel: Number((bp.feel / 10).toFixed(1)),
               stiffness: 5.8,
               reviewVolume: 0,
-              forumConsensus: 'masatenisi.com’dan canlı senkronize edilen ürün. Güncel fiyat ve stok doğrudan mağaza sayfasından çekilmiştir.'
+              forumConsensus: 'Teknik profili model sınıfına (' + bp.speedClass + ') göre tahmin edilmiştir.'
             },
-            coachNote: 'Model adındaki sınıfına (' + bp.speedClass + ') göre seviyene uygun kontrollü veya hızlı lastiklerle eşleştir.',
+            coachNote: 'Model sınıfına (' + bp.speedClass + ') uygun kalınlıkta lastiklerle kombinlemen önerilir.',
             pairedWith: ['xiom-vega-europe', 'yasaka-rakza-7', 'butterfly-rozena'],
-            masatenisiUrl: item.url || ('https://www.masatenisi.com/Arama?1&kelime=' + encodeURIComponent(item.name)),
+            offers: [],
             inStock: item.inStock !== false,
             isSynced: true,
             isNewlySynced: true
-          });
+          };
+          addOfferToProduct(newB, item, storeName);
+          extraBladesByKey[k1] = newB;
+          baseBlades.push(newB);
         }
       } else {
-        var matchR = rubberByKey[k1] || rubberByKey[k2];
+        var matchR = rubberByKey[k1] || rubberByKey[k2] || extraRubbersByKey[k1];
         if (matchR) {
-          if (item.priceTry > 0) matchR.priceTry = item.priceTry;
-          if (typeof item.inStock === 'boolean') matchR.inStock = item.inStock;
-          if (item.url) matchR.masatenisiUrl = item.url;
+          addOfferToProduct(matchR, item, storeName);
           matchR.isSynced = true;
-        } else if (!seenExtraKeys['r:' + k1]) {
-          seenExtraKeys['r:' + k1] = true;
+        } else {
           var rp = inferRubberProfile(item.name, item.category);
-          baseRubbers.push({
+          var newR = {
             id: item.id || ('mt-rubber-' + k1.slice(0, 28)),
             name: item.name,
             brand: brand,
@@ -329,10 +368,10 @@ window.RaketPusula.CatalogStore = (function () {
             recommendedThickness: { beginner: '1.8 mm', developing: '2.0 mm', intermediate: '2.0 mm', advanced: 'Max' },
             priceTry: item.priceTry || 1800,
             priceTier: inferTier(item.priceTry),
-            summary: 'masatenisi.com canlı kataloğunda yer alan ' + brand + ' marka ' + rp.typeLabel.toLowerCase() + ' lastiği.',
-            pros: ['masatenisi.com güncel kataloğunda aktif ürün', rp.typeLabel + ' karakteri'],
-            cons: ['Ayrıntılı topluluk/antrenör incelemesi henüz küratör eklenmedi'],
-            bestFor: rp.typeLabel + ' sınıfında ' + brand + ' alternatifi arayan oyuncular.',
+            summary: brand + ' marka, ' + rp.typeLabel.toLowerCase() + ' kategorisinde masa tenisi lastiği.',
+            pros: [rp.typeLabel + ' karakteri', rp.hardnessLabel + ' sünger dengesi'],
+            cons: ['Ayrıntılı topluluk/antrenör değerlendirmesi henüz eklenmedi'],
+            bestFor: rp.typeLabel + ' sınıfında ' + brand + ' seçeneği arayan oyuncular.',
             officialSpecs: { technology: rp.typeLabel, origin: '-', spongePore: rp.hardnessLabel },
             communityRatings: {
               revspinSpeed: Number((rp.speed / 10).toFixed(1)),
@@ -341,18 +380,24 @@ window.RaketPusula.CatalogStore = (function () {
               throwRating: 6.8,
               durability: 8.2,
               reviewVolume: 0,
-              forumConsensus: 'masatenisi.com’dan canlı senkronize edilen ürün. Güncel fiyat ve stok doğrudan mağaza sayfasından çekilmiştir.'
+              forumConsensus: 'Teknik profili model türüne (' + rp.typeLabel + ') göre tahmin edilmiştir.'
             },
             coachNote: 'Sünger kalınlığını seviyene göre seç (başlangıç için 1.8 mm, orta seviye için 2.0 mm).',
             pairedWith: ['yasaka-sweden-extra', 'butterfly-primorac', 'tibhar-stratus-pw'],
-            masatenisiUrl: item.url || ('https://www.masatenisi.com/Arama?1&kelime=' + encodeURIComponent(item.name)),
+            offers: [],
             inStock: item.inStock !== false,
             isSynced: true,
             isNewlySynced: true
-          });
+          };
+          addOfferToProduct(newR, item, storeName);
+          extraRubbersByKey[k1] = newR;
+          baseRubbers.push(newR);
         }
       }
     });
+
+    finalizeOffers(baseBlades);
+    finalizeOffers(baseRubbers);
 
     _cachedBlades = baseBlades;
     _cachedRubbers = baseRubbers;
@@ -396,7 +441,7 @@ window.RaketPusula.CatalogStore = (function () {
     var curatedCount = (window.RaketPusula.BLADES || []).length + (window.RaketPusula.RUBBERS || []).length;
     return {
       lastUpdated: syncData.lastUpdated || null,
-      source: syncData.source || 'masatenisi.com',
+      source: syncData.source || '3 Mağaza',
       totalSynced: syncData.totalSynced || 0,
       curatedCount: curatedCount,
       bladeCount: _cachedBlades.length,

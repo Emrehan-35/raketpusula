@@ -2,13 +2,12 @@
 
 Her seviyeden masa tenisi oyuncusunun **ilk raketini doğru kurması**, **mevcut raketini oyun tarzına göre yükseltmesi** ve **kararsız kaldığı modelleri çok kaynaklı verilerle kıyaslaması** için tasarlanmış ücretsiz ve açık kaynaklı platformdur.
 
-## 3 Ana Misyon
+## Modüller
 1. **İlk Raketim (`#ilk-raket`)**: Yeni başlayanlara seviyelerine, oyun tarzlarına ve bütçelerine göre kontrollü başlangıç tahtası + forehand/backhand lastik + sünger kalınlığı reçetesi üretir.
 2. **Raketimi Yükseltiyorum (`#yukselt`)**: Mevcut tahta ve lastiklerini seçip hedeflerini (daha fazla spin, hız, kontrol, hafiflik, kısa oyun veya BH pütür/anti) işaretleyenlere yalnızca gereken parçaları güncelleyen geçiş seçenekleri ve `+/−` fark analizi sunar.
-3. **Karşılaştırma Arenası (`#karsilastir`)**: 2 veya 3 modeli yan yana koyarak **3 Bilgi Katmanını** tek ekranda gösterir:
-   - **Resmi Üretici Verileri** (katman ağacı, fiber mimarisi, sertlik, kalınlık, ağırlık, menşei)
-   - **Revspin & masatenisi.org Topluluk Puanları ve Yorum Özeti**
-   - **Antrenör Notu & Önerilen Kombinasyon Eşleşmeleri**
+3. **Karşılaştırma Arenası (`#karsilastir`)**: 2 veya 3 modeli yan yana koyarak **Resmi Üretici Verileri**, **Revspin & masatenisi.org Topluluk Puanları** ve **Antrenör Notu & Eşleşmeler** katmanlarını gösterir.
+4. **Kombin Kur (`#kombin`)**: İstediğin 1 tahta + 2 lastik + sünger kalınlıklarını seçerek uyum puanını, hangi oyun tarzı/seviye için uygun olduğunu, artı/eksilerini ve ağırlık/maliyet özetini analiz eder.
+5. **Katalog (`#katalog`) & Mağazalar (`#kaynaklar`)**: Türkiye’de en çok tercih edilen 3 güvenilir mağaza (**Masatenisi.com**, **Deta Spor / masatenisi-market.com**, **Spin Spor**) için yalnızca ürünün gerçekten satıldığı mağazalara doğrudan linkler sunar.
 
 ## Hemen Yerelde Çalıştırma
 Kurulum, Node.js veya sunucu gerekmez:

@@ -2101,4 +2101,18 @@ main#app-root {
   }
 }
 
+/* Kombin Kur Banner */
+.combo-score-banner {
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5) var(--space-6);
+}
+
+.combo-score-banner.tone-emerald { border-color: var(--color-emerald); background: var(--color-emerald-soft); }
+.combo-score-banner.tone-sky { border-color: var(--color-sky); background: var(--color-sky-soft); }
+.combo-score-banner.tone-amber { border-color: var(--color-amber); background: var(--color-amber-soft); }
+.combo-score-banner.tone-crimson { border-color: var(--color-crimson); background: var(--color-crimson-soft); }
+
+
 

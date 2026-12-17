@@ -11,6 +11,7 @@ window.RaketPusula.App = (function () {
     '#sihirbaz': function () { return window.RaketPusula.UIWizard; },
     '#yukselt': function () { return window.RaketPusula.UIUpgrade; },
     '#karsilastir': function () { return window.RaketPusula.UICompare; },
+    '#kombin': function () { return window.RaketPusula.UICombo; },
     '#katalog': function () { return window.RaketPusula.UICatalog; },
     '#kaynaklar': function () { return window.RaketPusula.UIResources; },
     '#rehber': function () { return window.RaketPusula.UIGuides; },

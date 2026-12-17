@@ -1,6 +1,6 @@
 /* ==========================================================================
-   RaketPusula — masatenisi.com Uyumlu Tam Ekipman Kataloğu
-   5 Kategori + Sayfalama (48'erli) + Detaylı İnceleme / Canlı Mağaza Ayrımı
+   RaketPusula — Masa Tenisi Ekipman Kataloğu
+   5 Kategori + Sayfalama (48'erli) + Detaylı İnceleme / Mağaza Teklifleri
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -116,7 +116,7 @@ window.RaketPusula.UICatalog = (function () {
           var primaryTag = isBladeCat(state.category) ? item.speedClass : item.typeLabel;
           var secondaryTag = isBladeCat(state.category) ? item.compositionLabel : item.hardnessLabel;
           var sourceBadge = item.isNewlySynced
-            ? '<span class="badge badge-sky">masatenisi.com</span>'
+            ? '<span class="badge badge-sky">Mağaza Kataloğu</span>'
             : '<span class="badge badge-emerald">★ 3 Katman</span>';
           var stockTag = item.inStock === false ? ' <span class="badge badge-crimson">Tükendi</span>' : '';
           var metricsObj = isBladeCat(state.category)
@@ -159,21 +159,21 @@ window.RaketPusula.UICatalog = (function () {
       : '';
 
     var syncText = syncStatus.lastUpdated
-      ? 'Canlı masatenisi.com senkronizasyonu aktif (<strong>' + V.escapeHtml(syncStatus.lastUpdated) + '</strong>) • Toplam <strong>' + syncStatus.bladeCount + ' tahta</strong> ve <strong>' + syncStatus.rubberCount + ' lastik</strong>'
+      ? 'Son katalog güncellemesi: <strong>' + V.escapeHtml(syncStatus.lastUpdated) + '</strong> • Toplam <strong>' + syncStatus.bladeCount + ' tahta</strong> ve <strong>' + syncStatus.rubberCount + ' lastik</strong>'
       : 'Toplam <strong>' + syncStatus.bladeCount + ' tahta</strong> ve <strong>' + syncStatus.rubberCount + ' lastik</strong> listeleniyor';
 
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Ekipman Kataloğu (masatenisi.com Tam Liste)</h1>' +
-          '<p>masatenisi.com’daki tüm tahta ve lastikleri 5 kategoride incele; derin 3 katman incelemeli modelleri veya mağazadaki tüm modelleri filtreleyip VS Arenasında kıyasla.</p>' +
+          '<h1>Masa Tenisi Ekipman Kataloğu</h1>' +
+          '<p>Tüm tahta, düz lastik, pütür ve anti-spin modellerini 5 kategoride incele; derin analizli modelleri veya tüm kataloğu filtreleyip VS Arenasında kıyasla.</p>' +
         '</div>' +
       '</div>' +
 
       '<div class="container">' +
         '<div class="sync-banner">' +
           '<span>🔄 ' + syncText + '</span>' +
-          '<a class="btn-store" href="https://www.masatenisi.com" target="_blank" rel="noopener">masatenisi.com’a Git ↗</a>' +
+          '<a class="btn-store" href="#kombin">Kendi Kombinini Kur →</a>' +
         '</div>' +
 
         '<div class="catalog-tabs" role="tablist" style="flex-wrap:wrap;">' +

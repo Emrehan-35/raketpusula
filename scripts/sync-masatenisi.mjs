@@ -1,10 +1,13 @@
 /**
- * RaketPusula — masatenisi.com Ticimax Katalog Senkronizasyon Scripti
+ * RaketPusula — 3 Güvenilir Türkiye Mağazası Otomatik Katalog Senkronizasyonu
  * --------------------------------------------------------------------------
  * GitHub Actions tarafından (Node 20+ native fetch, sıfır npm bağımlılığı)
- * günlük çalıştırılır. masatenisi.com üzerindeki 5 ana kategorinin tüm
- * sayfalarını (?sayfa=1..N) tarar ve `data/masatenisi-synced.js` + `.json`
- * dosyalarına işler.
+ * günlük çalıştırılır:
+ * 1) masatenisi.com (Ticimax)
+ * 2) masatenisi-market.com / Deta Spor (IdeaSoft)
+ * 3) spinspor.com.tr / Spin Spor (Ticimax)
+ * Her ürün için yalnızca gerçekten satıldığı mağazanın doğrudan ürün linkini
+ * ve güncel fiyatını `data/masatenisi-synced.js` + `.json` dosyalarına yazar.
  */
 
 import fs from 'node:fs';
@@ -14,17 +17,10 @@ const ROOT = process.cwd();
 const OUT_JS = path.join(ROOT, 'data', 'masatenisi-synced.js');
 const OUT_JSON = path.join(ROOT, 'data', 'masatenisi-synced.json');
 
-const CATEGORIES = [
-  { category: 'blade', url: 'https://www.masatenisi.com/tahtalar' },
-  { category: 'smooth', url: 'https://www.masatenisi.com/duz-lastikler' },
-  { category: 'short_pips', url: 'https://www.masatenisi.com/kisa-tirtiklar-' },
-  { category: 'long_pips', url: 'https://www.masatenisi.com/uzun-tirtiklar' },
-  { category: 'anti', url: 'https://www.masatenisi.com/anti-lastikler-' }
-];
-
 const BRAND_MAP = {
   'andro': 'Andro',
   'arbalest': 'Arbalest',
+  'avalox': 'Avalox',
   'butterfly': 'Butterfly',
   'dhs': 'DHS',
   'donic': 'Donic',
@@ -33,6 +29,7 @@ const BRAND_MAP = {
   'friendship': 'Friendship',
   'friendship / lkt': 'Friendship',
   'lkt': 'Friendship',
+  'giant dragon': 'Giant Dragon',
   'gewo': 'Gewo',
   'joola': 'Joola',
   'kbs': 'KBS',
@@ -74,9 +71,7 @@ function normalizeBrand(rawBrand, productName) {
   for (const [k, v] of Object.entries(BRAND_MAP)) {
     if (lowerName.includes(k)) return v;
   }
-  if (rawBrand) {
-    return rawBrand.charAt(0).toUpperCase() + rawBrand.slice(1).toLowerCase();
-  }
+  if (clean) return clean.charAt(0).toUpperCase() + clean.slice(1);
   return 'Diğer';
 }
 
@@ -113,12 +108,12 @@ async function fetchHtml(url) {
   return await res.text();
 }
 
-function extractProductsFromTicimax(html, category) {
+function extractTicimax(html, category, storeId, storeName, baseOrigin) {
   const items = [];
   const parts = html.split(/<div\s+class="ItemOrj\s+col-/i);
   for (let i = 1; i < parts.length; i++) {
-    const block = parts[i].slice(0, 4000);
-    if (block.includes('{{')) continue; // Handlebars şablon bloğunu atla
+    const block = parts[i].slice(0, 4200);
+    if (block.includes('{{')) continue;
 
     const nameMatch = block.match(/<div\s+class="productName[^"]*"[^>]*>\s*<a[^>]+href=['"]([^'"]+)['"][^>]*>([\s\S]*?)<\/a>/i);
     if (!nameMatch) continue;
@@ -127,8 +122,8 @@ function extractProductsFromTicimax(html, category) {
     const rawTitle = decodeHtml(nameMatch[2].replace(/<[^>]+>/g, ''));
     if (!rawTitle || rawTitle.length < 2) continue;
 
-    if (href.startsWith('/')) href = 'https://www.masatenisi.com' + href;
-    else if (!href.startsWith('http')) href = 'https://www.masatenisi.com/' + href;
+    if (href.startsWith('/')) href = baseOrigin + href;
+    else if (!href.startsWith('http')) href = baseOrigin + '/' + href;
 
     const brandMatch = block.match(/<div\s+class="productMarka"[^>]*>([\s\S]*?)<\/div>/i);
     const rawBrand = brandMatch ? decodeHtml(brandMatch[1]) : '';
@@ -136,15 +131,27 @@ function extractProductsFromTicimax(html, category) {
 
     const priceMatch = block.match(/<span\s+class="discountPriceSpan"[^>]*>([\s\S]*?)<\/span>/i);
     const hasKdv = /discountKdv|\+\s*KDV/i.test(block);
-    const priceTry = priceMatch ? parseTurkishPrice(priceMatch[1], hasKdv) : 0;
+    let priceTry = priceMatch ? parseTurkishPrice(priceMatch[1], hasKdv) : 0;
+
+    if (!priceTry) {
+      const mPrice = block.match(/data-market-price="([\d.,]+)"/i);
+      const mKdv = block.match(/data-market-price-kdv="([\d.,]+)"/i);
+      if (mPrice) {
+        const pVal = parseFloat(mPrice[1].replace(',', '.')) || 0;
+        const kVal = mKdv ? (parseFloat(mKdv[1].replace(',', '.')) || 0) : 0;
+        priceTry = Math.round(pVal + kVal);
+      }
+    }
 
     const inStock = !/(?:tükendi|tukendi|stokta yok|out of stock)/i.test(block);
 
     items.push({
-      id: `mt-${category}-${slugify(rawTitle).slice(0, 42)}`,
+      id: `mt-${storeId}-${category}-${slugify(rawTitle).slice(0, 38)}`,
       name: rawTitle,
       brand,
       category,
+      storeId,
+      storeName,
       priceTry,
       inStock,
       url: href
@@ -153,44 +160,131 @@ function extractProductsFromTicimax(html, category) {
   return items;
 }
 
+function extractIdeaSoft(html, category, storeId, storeName, baseOrigin) {
+  const items = [];
+  const parts = html.split(/<div\s+class="showcase">\s*/i);
+  for (let i = 1; i < parts.length; i++) {
+    const block = parts[i].slice(0, 3500);
+    const titleMatch = block.match(/<div\s+class="showcase-title"[^>]*>\s*<a[^>]+href=['"]([^'"]+)['"][^>]*>([\s\S]*?)<\/a>/i);
+    if (!titleMatch) continue;
+
+    let href = titleMatch[1].trim();
+    const rawTitle = decodeHtml(titleMatch[2].replace(/<[^>]+>/g, ''));
+    if (!rawTitle || rawTitle.length < 2) continue;
+
+    if (href.startsWith('/')) href = baseOrigin + href;
+    else if (!href.startsWith('http')) href = baseOrigin + '/' + href;
+
+    const brandMatch = block.match(/<div\s+class="showcase-brand"[^>]*>\s*(?:<a[^>]*>)?([\s\S]*?)(?:<\/a>)?\s*<\/div>/i);
+    const rawBrand = brandMatch ? decodeHtml(brandMatch[1]) : '';
+    const brand = normalizeBrand(rawBrand, rawTitle);
+
+    const priceMatch = block.match(/<div\s+class="showcase-price-new"[^>]*>([\s\S]*?)<\/div>/i);
+    const priceRaw = priceMatch ? priceMatch[1] : '';
+    const hasKdv = /\+\s*KDV/i.test(priceRaw);
+    const priceTry = priceMatch ? parseTurkishPrice(priceRaw, hasKdv) : 0;
+
+    const inStock = !/(?:tükendi|stokta yok|out of stock)/i.test(block);
+
+    items.push({
+      id: `mt-${storeId}-${category}-${slugify(rawTitle).slice(0, 38)}`,
+      name: rawTitle,
+      brand,
+      category,
+      storeId,
+      storeName,
+      priceTry,
+      inStock,
+      url: href
+    });
+  }
+  return items;
+}
+
+const STORE_TASKS = [
+  {
+    storeId: 'masatenisi_com',
+    storeName: 'Masatenisi.com',
+    baseOrigin: 'https://www.masatenisi.com',
+    engine: 'ticimax',
+    pageParam: 'sayfa',
+    cats: [
+      { category: 'blade', url: 'https://www.masatenisi.com/tahtalar' },
+      { category: 'smooth', url: 'https://www.masatenisi.com/duz-lastikler' },
+      { category: 'short_pips', url: 'https://www.masatenisi.com/kisa-tirtiklar-' },
+      { category: 'long_pips', url: 'https://www.masatenisi.com/uzun-tirtiklar' },
+      { category: 'anti', url: 'https://www.masatenisi.com/anti-lastikler-' }
+    ]
+  },
+  {
+    storeId: 'detaspor',
+    storeName: 'Deta Spor',
+    baseOrigin: 'https://www.masatenisi-market.com',
+    engine: 'ideasoft',
+    pageParam: 'tp',
+    cats: [
+      { category: 'blade', url: 'https://www.masatenisi-market.com/kategori/tahtalar' },
+      { category: 'smooth', url: 'https://www.masatenisi-market.com/kategori/lastikler' },
+      { category: 'short_pips', url: 'https://www.masatenisi-market.com/kategori/kisa-puturlu-lastikler' },
+      { category: 'long_pips', url: 'https://www.masatenisi-market.com/kategori/uzun-puturlu-lastikler' },
+      { category: 'anti', url: 'https://www.masatenisi-market.com/kategori/anti-lastikler' }
+    ]
+  },
+  {
+    storeId: 'spinspor',
+    storeName: 'Spin Spor',
+    baseOrigin: 'https://spinspor.com.tr',
+    engine: 'ticimax',
+    pageParam: 'sayfa',
+    cats: [
+      { category: 'blade', url: 'https://spinspor.com.tr/tahtalar' },
+      { category: 'smooth', url: 'https://spinspor.com.tr/lastikler' },
+      { category: 'short_pips', url: 'https://spinspor.com.tr/kisaatakputurlastikler' },
+      { category: 'long_pips', url: 'https://spinspor.com.tr/uzunputurlastikler' }
+    ]
+  }
+];
+
 async function main() {
   const collected = new Map();
-  const counts = {};
-  let successPages = 0;
+  const storeCounts = {};
 
-  for (const entry of CATEGORIES) {
-    let catCount = 0;
-    let maxSayfa = 25;
-    for (let page = 1; page <= maxSayfa; page++) {
-      const url = page === 1 ? entry.url : `${entry.url}?sayfa=${page}`;
-      try {
-        const html = await fetchHtml(url);
-        if (page === 1) {
-          const sayfaNums = [...html.matchAll(/\?sayfa=(\d+)/g)].map((m) => Number(m[1])).filter((n) => n > 0 && n < 50);
-          if (sayfaNums.length) maxSayfa = Math.max(...sayfaNums);
-          else maxSayfa = 1;
-        }
-        const found = extractProductsFromTicimax(html, entry.category);
-        if (!found.length) break;
-        successPages++;
-        let addedOnPage = 0;
-        for (const item of found) {
-          const key = `${item.category}:${item.url}`;
-          if (!collected.has(key)) {
-            collected.set(key, item);
-            catCount++;
-            addedOnPage++;
+  for (const store of STORE_TASKS) {
+    let sCount = 0;
+    for (const entry of store.cats) {
+      let maxPage = 20;
+      for (let page = 1; page <= maxPage; page++) {
+        const url = page === 1 ? entry.url : `${entry.url}?${store.pageParam}=${page}`;
+        try {
+          const html = await fetchHtml(url);
+          if (page === 1) {
+            const rx = new RegExp(`\\?${store.pageParam}=(\\d+)`, 'g');
+            const nums = [...html.matchAll(rx)].map((m) => Number(m[1])).filter((n) => n > 0 && n < 40);
+            maxPage = nums.length ? Math.max(...nums) : 1;
           }
+          const found = store.engine === 'ideasoft'
+            ? extractIdeaSoft(html, entry.category, store.storeId, store.storeName, store.baseOrigin)
+            : extractTicimax(html, entry.category, store.storeId, store.storeName, store.baseOrigin);
+          if (!found.length) break;
+          let added = 0;
+          for (const item of found) {
+            const key = `${item.storeId}:${item.category}:${item.url}`;
+            if (!collected.has(key)) {
+              collected.set(key, item);
+              sCount++;
+              added++;
+            }
+          }
+          if (added === 0) break;
+          await sleep(300);
+        } catch (err) {
+          console.warn(`Atlandı (${url}): ${err.message}`);
+          break;
         }
-        if (addedOnPage === 0) break;
-        await sleep(350);
-      } catch (err) {
-        console.warn(`Atlandı (${url}): ${err.message}`);
-        break;
       }
     }
-    counts[entry.category] = catCount;
-    console.log(`${entry.category}: ${catCount} ürün`);
+    storeCounts[store.storeId] = sCount;
+    console.log(`${store.storeName}: ${sCount} ürün`);
   }
 
   const items = Array.from(collected.values());
@@ -201,17 +295,16 @@ async function main() {
 
   const payload = {
     lastUpdated: new Date().toISOString().slice(0, 10),
-    source: 'masatenisi.com',
+    source: 'Masatenisi.com, Deta Spor, Spin Spor',
     totalSynced: items.length,
-    categoryCounts: counts,
-    pagesScanned: successPages,
+    storeCounts,
     items
   };
 
   const jsOutput =
 `/* ==========================================================================
-   RaketPusula — masatenisi.com Otomatik Senkronizasyon Verisi
-   Güncelleme: ${payload.lastUpdated} | Toplam: ${payload.totalSynced} ürün
+   RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
+   Güncelleme: ${payload.lastUpdated} | Toplam Kayıt: ${payload.totalSynced}
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -221,7 +314,7 @@ window.RaketPusula.SYNCED_CATALOG = ${JSON.stringify(payload, null, 2)};
 
   fs.writeFileSync(OUT_JS, jsOutput, 'utf8');
   fs.writeFileSync(OUT_JSON, JSON.stringify(payload, null, 2), 'utf8');
-  console.log(`Senkronizasyon tamamlandı: toplam ${items.length} ürün yazıldı.`);
+  console.log(`3 mağaza senkronizasyonu tamamlandı: ${items.length} kayıt yazıldı.`);
 }
 
 main().catch((err) => {

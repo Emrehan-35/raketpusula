@@ -1,42 +1,46 @@
 /* ==========================================================================
-   RaketPusula — Mağazalar, Topluluklar & Resmi Marka Kaynakları (#kaynaklar)
+   RaketPusula — Güvenilir 3 Türkiye Mağazası, Topluluklar & Resmi Kaynaklar
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.UIResources = (function () {
   var state = {
-    query: 'Xiom Vega Europe'
+    query: ''
   };
 
-  function renderSearchResultsHtml(query) {
+  function renderInSiteResults(query) {
     var V = window.RaketPusula.Visuals;
+    var Store = window.RaketPusula.CatalogStore;
     var Stores = window.RaketPusula.Stores;
-    var q = String(query || '').trim();
-    if (!q) {
-      return '<p style="font-size:0.88rem;color:var(--color-slate-muted);margin-top:10px;">Yukarıya bir tahta veya lastik adı yazarak tüm mağazalarda tek tıkla fiyat ve stok arayabilirsin.</p>';
+    var q = String(query || '').trim().toLowerCase();
+
+    if (q.length < 2) {
+      return '<p style="font-size:0.88rem;color:var(--color-slate-muted);margin-top:10px;">Bir tahta veya lastik adı yaz (ör. <strong>Viscaria</strong>, <strong>Vega Europe</strong>, <strong>Zyre 03</strong>); yalnızca gerçekten satıldığı mağazaların doğrudan ürün sayfalarını listeleyelim.</p>';
     }
 
-    var storeLinks = Stores.TURKISH_STORES.map(function (st) {
-      return '<a class="btn btn-secondary btn-sm" href="' + V.escapeHtml(st.searchBuilder(q)) + '" target="_blank" rel="noopener">' +
-        V.escapeHtml(st.shortName) + '’da Ara ↗</a>';
-    }).join('');
+    var all = Store.getBlades().concat(Store.getRubbers());
+    var matches = all.filter(function (item) {
+      return (item.name + ' ' + item.brand).toLowerCase().indexOf(q) !== -1;
+    }).slice(0, 8);
 
-    var revLinks = Stores.getProductReviewLinks({ name: q }).map(function (rv) {
-      return '<a class="review-pill" href="' + V.escapeHtml(rv.url) + '" target="_blank" rel="noopener">' +
-        V.escapeHtml(rv.name) + ' ↗</a>';
-    }).join('');
+    if (!matches.length) {
+      return '<div style="margin-top:12px;font-size:0.9rem;color:var(--color-slate-muted);">Takip edilen 3 mağazada “' + V.escapeHtml(query) + '” adıyla eşleşen kayıt bulunamadı.</div>';
+    }
 
     return (
       '<div style="margin-top:14px;display:grid;gap:10px;">' +
-        '<div>' +
-          '<div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;color:var(--color-slate-muted);margin-bottom:6px;">Türkiye Mağazalarında “' + V.escapeHtml(q) + '” Ara</div>' +
-          '<div class="store-links-row">' + storeLinks + '</div>' +
-        '</div>' +
-        '<div>' +
-          '<div style="font-size:0.76rem;font-weight:800;text-transform:uppercase;color:var(--color-slate-muted);margin-bottom:6px;">İnceleme &amp; Forumlarda Araştır</div>' +
-          '<div class="store-links-row">' + revLinks + '</div>' +
-        '</div>' +
+        matches.map(function (item) {
+          return (
+            '<div class="combo-part-card" style="padding:12px 14px;">' +
+              '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">' +
+                '<strong>' + V.escapeHtml(item.name) + '</strong>' +
+                '<span class="badge badge-slate">' + V.escapeHtml(item.brand) + '</span>' +
+              '</div>' +
+              Stores.renderProductLinksHtml(item, 'compact') +
+            '</div>'
+          );
+        }).join('') +
       '</div>'
     );
   }
@@ -94,29 +98,24 @@ window.RaketPusula.UIResources = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Türkiye Mağazaları, Forumlar &amp; Resmi Kaynaklar</h1>' +
-          '<p>Fiyat ve stok karşılaştırması için Türkiye’deki tüm masa tenisi mağazalarına, forum incelemelerine, ITTF/TMTF kaynaklarına ve üretici sitelerine tek merkezden ulaş.</p>' +
+          '<h1>Güvenilir Mağazalar, Forumlar &amp; Resmi Kaynaklar</h1>' +
+          '<p>Türkiye’de en çok tercih edilen 3 güvenilir masa tenisi mağazasında hangi ürünün gerçekten satıldığını kontrol et; forum, inceleme ve federasyon kaynaklarına tek yerden ulaş.</p>' +
         '</div>' +
       '</div>' +
 
       '<div class="container">' +
         '<section class="multi-search-card">' +
-          '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">' +
-            '<div>' +
-              '<span class="badge badge-emerald">Çoklu Mağaza Arama</span>' +
-              '<h2 style="margin-top:6px;font-size:1.25rem;">Bir Ürünü 7 Mağazada ve İncelemelerde Doğrudan Ara</h2>' +
-            '</div>' +
+          '<div style="margin-bottom:10px;">' +
+            '<span class="badge badge-emerald">Doğrulanmış Mağaza Kontrolü</span>' +
+            '<h2 style="margin-top:6px;font-size:1.25rem;">Hangi Ürün Hangi Mağazada Satılıyor?</h2>' +
           '</div>' +
-          '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
-            '<input type="search" class="input-control" id="multi-store-input" style="flex:1;min-width:240px;" placeholder="Örn: Butterfly Viscaria, Xiom Vega Europe, Tibhar MX-P..." value="' + V.escapeHtml(state.query) + '">' +
-          '</div>' +
-          '<div id="multi-store-results">' + renderSearchResultsHtml(state.query) + '</div>' +
+          '<input type="search" class="input-control" id="multi-store-input" placeholder="Model adı yaz (ör. Viscaria, Vega Europe, Dignics 09C, Zyre)..." value="' + V.escapeHtml(state.query) + '">' +
+          '<div id="multi-store-results">' + renderInSiteResults(state.query) + '</div>' +
         '</section>' +
 
         '<div class="section-header" style="margin-top:36px;">' +
-          '<span class="section-eyebrow">Ekipman Tedarikçileri</span>' +
-          '<h2 class="section-title">Türkiye’deki Masa Tenisi İhtisas Mağazaları</h2>' +
-          '<p class="section-subtitle">Stok, kampanya ve ücretsiz yapıştırma seçeneklerini karşılaştırmak için birden fazla mağazayı kontrol etmeni öneririz.</p>' +
+          '<span class="section-eyebrow">Güvenilir Tedarikçiler</span>' +
+          '<h2 class="section-title">Türkiye’de En Çok Tercih Edilen 3 Masa Tenisi Mağazası</h2>' +
         '</div>' +
         '<div class="resources-grid">' + storesHtml + '</div>' +
 
@@ -138,7 +137,7 @@ window.RaketPusula.UIResources = (function () {
     if (inputEl && resultsEl) {
       inputEl.addEventListener('input', function () {
         state.query = inputEl.value;
-        resultsEl.innerHTML = renderSearchResultsHtml(state.query);
+        resultsEl.innerHTML = renderInSiteResults(state.query);
       });
     }
   }

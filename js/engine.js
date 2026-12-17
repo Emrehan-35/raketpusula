@@ -665,6 +665,196 @@ window.RaketPusula.Engine = (function () {
     ].join('\n');
   }
 
+  /* ========================================================================
+     4. ÖZEL KOMBİNASYON ANALİZÖRÜ (Kombin Kur — #kombin)
+     ======================================================================== */
+  function estimateRubberCutWeight(rubber, thickness) {
+    var base = 44;
+    if (rubber.type === 'long_pips') base = /ox/i.test(thickness) ? 18 : 28;
+    else if (rubber.type === 'short_pips') base = 36;
+    else if (rubber.type === 'anti') base = 38;
+    else if (rubber.type === 'chinese_tacky' || rubber.type === 'hybrid') base = 49;
+    else if (rubber.hardnessDeg && rubber.hardnessDeg <= 41) base = 41;
+    else if (rubber.hardnessDeg && rubber.hardnessDeg >= 48) base = 48;
+
+    if (/1\.5|1\.7|1\.8/.test(thickness)) base -= 3;
+    else if (/2\.1|max|2\.3/i.test(thickness)) base += 3;
+    return base;
+  }
+
+  function analyzeCustomCombo(input) {
+    var blades = getBlades();
+    var rubbers = getRubbers();
+    var blade = blades.find(function (b) { return b.id === input.bladeId; }) || blades[0];
+    var fh = rubbers.find(function (r) { return r.id === input.fhId; }) || rubbers[0];
+    var bh = rubbers.find(function (r) { return r.id === input.bhId; }) || rubbers[1] || rubbers[0];
+    var fhThickness = input.fhThickness || '2.0 mm';
+    var bhThickness = input.bhThickness || '2.0 mm';
+    var handle = input.handle || 'FL';
+
+    var metrics = computeComboMetrics(blade, fh, bh);
+    // Sünger kalınlığının hız ve kontrole ince ayarı
+    if (/1\.5|1\.7|1\.8/.test(fhThickness)) { metrics.speed = Math.max(20, metrics.speed - 3); metrics.control = Math.min(99, metrics.control + 4); }
+    if (/max|2\.2|2\.3/i.test(fhThickness)) { metrics.speed = Math.min(99, metrics.speed + 3); metrics.control = Math.max(20, metrics.control - 3); }
+    var forgiveness = Math.round(metrics.control * 0.65 + (blade.feel || 80) * 0.35);
+
+    var estWeightG = (blade.weightG || 86) + estimateRubberCutWeight(fh, fhThickness) + estimateRubberCutWeight(bh, bhThickness);
+    var totalPriceTry = (blade.priceTry || 0) + (fh.priceTry || 0) + (bh.priceTry || 0);
+
+    var score = 88;
+    var synergyNotes = [];
+    var pros = [];
+    var cons = [];
+
+    var isOuterCarbon = blade.composition === 'outer_carbon';
+    var isInnerCarbon = blade.composition === 'inner_carbon';
+    var isWood = blade.composition === '5_wood' || blade.composition === '7_wood';
+    var isDefBlade = blade.speedClass === 'DEF';
+
+    var fhSpecial = fh.type === 'long_pips' || fh.type === 'anti';
+    var bhSpecial = bh.type === 'long_pips' || bh.type === 'anti' || bh.type === 'short_pips';
+
+    // 1. Tahta x Lastik Sertlik & Yapı Sinerjisi
+    if (isOuterCarbon && fh.hardnessDeg && fh.hardnessDeg >= 50 && fh.type === 'esn') {
+      score -= 10;
+      synergyNotes.push('<strong>Çok Sert Çift Kombinasyon:</strong> ' + blade.name + ' (dış karbon) ile ' + fh.name + ' (' + fh.hardnessDeg + '°) birleştiğinde top yüzeyden çok hızlı çıkar. Tam güçle oynamayanlar için hata payı daralır.');
+      cons.push('Kısa oyunda ve servis karşılamada yüksek sıçrama — teknik hatayı affetmez');
+    } else if (isOuterCarbon && (fh.hardnessDeg && fh.hardnessDeg <= 45 || fh.type === 'hybrid' || fh.type === 'chinese_tacky')) {
+      score += 4;
+      synergyNotes.push('<strong>Dengeli Dış Karbon Eşleşmesi:</strong> Dış karbonun hızı, ' + fh.name + ' lastiğinin top tutma karakteriyle iyi dengeleniyor.');
+      pros.push('Geniş tatlı nokta üzerinde kararlı blok ve hızlı kontra');
+    }
+
+    if (isInnerCarbon && (fh.type === 'hybrid' || fh.type === 'chinese_tacky' || fh.spin >= 88)) {
+      score += 6;
+      synergyNotes.push('<strong>İç Karbon + Spin Sinerjisi:</strong> İç karbon mimarisi yavaş vuruşlarda ağaç kontrolü, sert topspinlerde ekstra hız vererek spin odaklı oyun için altın denge kurar.');
+      pros.push('Çift vitesli yapı: kısa oyunda sakin, tam vuruşta yüksek tempo');
+    }
+
+    if (isWood && blade.speedClass.indexOf('ALL') !== -1 && (fh.id === 'butterfly-tenergy-05' || fh.id === 'butterfly-dignics-05' || fh.id === 'tibhar-mxp')) {
+      score -= 7;
+      synergyNotes.push('<strong>Yumuşak Tahta + Pro Lastik Dengesizliği:</strong> ' + blade.name + ' çok kontrollüyken üzerindeki ' + fh.name + ' oldukça agresif. Pro lastiğin tam performansını görmek için OFF-/OFF bir şasi daha uyumlu olabilir.');
+      cons.push('Tahta ile lastik hız sınıfı arasında bir kademe fark var');
+    }
+
+    // 2. Savunma / Pütür / Anti Kuralları
+    if (fhSpecial) {
+      score -= 18;
+      synergyNotes.push('<strong>Uyarı (Forehand’de Uzun Pütür/Anti):</strong> Forehand yüzünde ' + fh.typeLabel + ' seçili. Çok özel bir stilin yoksa forehand’de düz veya kısa pütür kullanmak sayı üretmeni kolaylaştırır.');
+      cons.push('Forehand hücum opsiyonları ciddi ölçüde kısıtlanır');
+    }
+
+    if (isDefBlade && !bhSpecial && fh.speed >= 88) {
+      score -= 8;
+      synergyNotes.push('<strong>DEF Tahta Üzerinde Hızlı Lastik:</strong> ' + blade.name + ' savunma tahtası olduğu için hızlı atak lastiklerinin hızını emer; modern defans için daha yumuşak veya 1.8 mm sünger daha uyumlu olur.');
+    }
+
+    if (bh.type === 'long_pips' && /2\.0|2\.1|max/i.test(bhThickness)) {
+      score -= 12;
+      synergyNotes.push('<strong>Uzun Pütür Sünger Kalınlığı Uyarısı:</strong> Uzun pütürde ' + bhThickness + ' sünger falso terslemesini azaltır ve kontrolü zorlaştırır. Genellikle OX (süngersiz) veya 0.5–1.0 mm tercih edilir.');
+      cons.push('Uzun pütür için sünger kalınlığı fazla yüksek seçilmiş');
+    }
+
+    if ((bh.type === 'long_pips' || bh.type === 'anti') && (isDefBlade || blade.composition === '7_wood' || blade.speedClass === 'ALL')) {
+      score += 5;
+      synergyNotes.push('<strong>Özel Stil Uyumu:</strong> ' + blade.name + ' gövdesi, backhand’deki ' + bh.name + ' ile falso terslemesi ve kontrollü blok için çok verimli bir zemin oluşturur.');
+      pros.push('Rakibin spin ritmini bozan kontrollü backhand düzeni');
+    }
+
+    if (fh.type === 'chinese_tacky' && /1\.5|1\.7|1\.8/.test(fhThickness)) {
+      score -= 6;
+      synergyNotes.push('<strong>Çin Yapışkan Lastikte İnce Sünger:</strong> ' + fh.name + ' gibi sert Çin lastikleri 2.1 mm / 2.15 mm süngerde tam yay üretir; 1.8 mm’de oldukça ölü ve yavaş kalabilir.');
+    }
+
+    // 3. FH vs BH Denge Kontrolü
+    if (bh.speed - fh.speed >= 10 && !bhSpecial) {
+      score -= 6;
+      synergyNotes.push('<strong>FH / BH Hız Dengesizliği:</strong> Backhand lastiğin (' + bh.name + ') forehand’den belirgin biçimde daha hızlı. Genelde oyuncuların %85’i forehand’i en az backhand kadar hızlı veya biraz daha sert tutar.');
+      cons.push('Backhand yüzü forehand’den daha kontrolsüz tepki verebilir');
+    } else if (!bhSpecial && fh.spin >= bh.spin && bh.control >= fh.control - 2) {
+      pros.push('Forehand atak gücü ile Backhand kontrolü arasında sağlıklı denge');
+    }
+
+    // 4. Ağırlık Kontrolü
+    if (estWeightG >= 194) {
+      score -= 5;
+      synergyNotes.push('<strong>Ağır Raket Uyarısı (~' + estWeightG + ' g):</strong> Toplam raket ağırlığı 194 gramın üzerine çıkıyor. Uzun maçlarda bileği ve ön kolu yorabilir; bir tarafta daha hafif sünger düşünülebilir.');
+      cons.push('Toplam ağırlık (~' + estWeightG + ' g) ortalamanın üzerinde');
+    } else if (estWeightG <= 176) {
+      pros.push('Hafif ve çevik raket dengesi (~' + estWeightG + ' g) — hızlı bilek geçişleri');
+    }
+
+    // Ek Artılar & Eksiler
+    if (metrics.control >= 84) pros.push('Yüksek kontrol (' + metrics.control + '/100) ile hata affeden masa içi oyun');
+    if (metrics.spin >= 88) pros.push('Yüksek falso üretimi (' + metrics.spin + '/100) ile etkili servis ve topspin');
+    if (metrics.speed >= 88) {
+      pros.push('Yüksek tempo ve bitirici şut gücü (' + metrics.speed + '/100)');
+      if (metrics.control < 78) cons.push('Yüksek hız nedeniyle temel tekniği oturmamış oyuncularda toplar dışarı kaçabilir');
+    }
+    if (synergyNotes.length === 0) {
+      synergyNotes.push('<strong>Dengeli Eşleşme:</strong> Seçtiğin ' + blade.name + ' gövdesi, ' + fh.name + ' ve ' + bh.name + ' lastikleri arasında hız, sertlik ve top hissi açısından sorunsuz bir uyum bulunuyor.');
+    }
+    if (cons.length === 0) {
+      cons.push('Lastik yüzeylerinin spin ömrünü korumak için oyun sonrası temizlik ve koruyucu film gerekir');
+    }
+
+    score = Math.max(35, Math.min(98, score));
+    var verdictLabel = score >= 86 ? 'Mükemmel Uyum' : (score >= 74 ? 'İyi Uyum' : (score >= 60 ? 'Dikkat Gerektirir' : 'Uyumsuz / Riskli'));
+    var verdictTone = score >= 86 ? 'emerald' : (score >= 74 ? 'sky' : (score >= 60 ? 'amber' : 'crimson'));
+
+    // Uygun Seviye ve Oyun Tarzları
+    var recommendedLevel = 'Orta / Düzenli Kulüp Oyuncusu';
+    if (metrics.speed >= 89 || isOuterCarbon) recommendedLevel = 'İleri / Turnuva & Lig Oyuncusu';
+    else if (metrics.control >= 86 && metrics.speed <= 76) recommendedLevel = 'Yeni Başlayan & Gelişmekte Olan Oyuncu';
+    else if (metrics.control >= 80 && metrics.speed <= 85) recommendedLevel = 'Gelişmekte Olan & Orta Seviye Kulüp Oyuncusu';
+
+    var idealPlaystyles = [];
+    if (bh.type === 'long_pips' || isDefBlade) idealPlaystyles.push('Savunma & Uzak Kesme (Chop)');
+    if (bh.type === 'anti' || bh.type === 'short_pips') idealPlaystyles.push('Bozucu Blok & Masa Üstü Şut');
+    if (metrics.spin >= 86 && !fhSpecial) idealPlaystyles.push('Spin Odaklı Topspin Hücumu');
+    if (metrics.speed >= 86 && !isDefBlade) idealPlaystyles.push('Hızlı Kontra & Atak');
+    if (metrics.control >= 82) idealPlaystyles.push('Kontrollü Blok & Allround Oyun');
+    if (!idealPlaystyles.length) idealPlaystyles.push('Çok Yönlü Kulüp Oyunu');
+
+    return {
+      blade: blade,
+      fh: fh,
+      bh: bh,
+      fhThickness: fhThickness,
+      bhThickness: bhThickness,
+      handle: handle,
+      metrics: {
+        speed: metrics.speed,
+        spin: metrics.spin,
+        control: metrics.control,
+        feel: forgiveness
+      },
+      estimatedWeightG: estWeightG,
+      totalPriceTry: totalPriceTry,
+      compatibilityScore: score,
+      verdictLabel: verdictLabel,
+      verdictTone: verdictTone,
+      recommendedLevel: recommendedLevel,
+      idealPlaystyles: idealPlaystyles,
+      synergyNotes: synergyNotes,
+      pros: pros,
+      cons: cons
+    };
+  }
+
+  function formatComboShareText(a) {
+    return [
+      '🏓 RaketPusula — Özel Raket Kombinasyonum',
+      'Uyum Puanı: ' + a.compatibilityScore + '/100 (' + a.verdictLabel + ')',
+      'Uygun Seviye: ' + a.recommendedLevel,
+      '----------------------------------',
+      '🪵 Tahta: ' + a.blade.name + ' (' + a.blade.speedClass + ', ' + a.handle + ') ~' + a.blade.priceTry + ' TL',
+      '🔴 Forehand: ' + a.fh.name + ' (' + a.fhThickness + ') ~' + a.fh.priceTry + ' TL',
+      '⚫ Backhand: ' + a.bh.name + ' (' + a.bhThickness + ') ~' + a.bh.priceTry + ' TL',
+      '⚖️ Tahmini Ağırlık: ~' + a.estimatedWeightG + ' g | 💰 Toplam: ~' + a.totalPriceTry + ' TL'
+    ].join('\n');
+  }
+
   return {
     BUDGET_RANGES: BUDGET_RANGES,
     LEVEL_LABELS: LEVEL_LABELS,
@@ -675,8 +865,10 @@ window.RaketPusula.Engine = (function () {
     recommendSetup: recommendSetup,
     recommendUpgrade: recommendUpgrade,
     analyzeHeadToHead: analyzeHeadToHead,
+    analyzeCustomCombo: analyzeCustomCombo,
     getDynamicCustomForBudget: getDynamicCustomForBudget,
     formatShareText: formatShareText,
-    formatUpgradeShareText: formatUpgradeShareText
+    formatUpgradeShareText: formatUpgradeShareText,
+    formatComboShareText: formatComboShareText
   };
 })();
