@@ -447,7 +447,7 @@ window.RaketPusula.UICatalog = (function () {
       '</div>' +
       '<p style="color:var(--color-slate-deep);margin-bottom:16px;">' + V.escapeHtml(item.summary) + '</p>' +
 
-      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:16px;">' +
+      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:16px;">' +
         '<div class="card" style="padding:16px;">' +
           '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><strong>1. Resmi Üretici Verileri</strong><span class="mono" style="font-weight:800;color:var(--color-navy);">' + (item.priceTry > 0 ? '~' + V.formatTry(item.priceTry) : 'Mağazada Gör') + '</span></div>' +
           '<div class="recipe-list">' + specsRows + '</div>' +
