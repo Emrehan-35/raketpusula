@@ -90,15 +90,21 @@ window.RaketPusula.UIHome = (function () {
             '<span class="section-eyebrow">Tüm Araçlar</span>' +
             '<h2 class="section-title">Katalog, Senkronizasyon ve Eğitim</h2>' +
           '</div>' +
-          '<div class="modules-grid">' +
+          '<div class="modules-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">' +
             '<a href="#katalog" class="module-card">' +
               '<span class="module-icon">04</span>' +
               '<h3>masatenisi.com Uyumlu Tam Katalog</h3>' +
-              '<p>Tahtalar, Düz Lastikler, Kısa Tırtıllar, Uzun Tırtıllar ve Anti-Spin kategorilerinde ' + status.brandCount + '+ markayı filtrele, stok/fiyat gör ve doğrudan mağaza linkine ulaş.</p>' +
+              '<p>Tahtalar, Düz Lastikler, Kısa Tırtıllar, Uzun Tırtıllar ve Anti-Spin kategorilerinde ' + status.bladeCount + ' tahta ve ' + status.rubberCount + ' lastiği filtrele, fiyat ve stok gör.</p>' +
               '<span class="badge badge-sky">Kataloğu İncele →</span>' +
             '</a>' +
-            '<a href="#rehber" class="module-card">' +
+            '<a href="#kaynaklar" class="module-card">' +
               '<span class="module-icon">05</span>' +
+              '<h3>Türkiye Mağazaları &amp; Kaynaklar</h3>' +
+              '<p>masatenisi.com, Spin Spor, Masatenisim, Masatenisci, Loop ve Hazer Spor’da tek tıkla ürün ara; forumlar, Revspin, ITTF ve marka sitelerine ulaş.</p>' +
+              '<span class="badge badge-emerald">Mağazalar &amp; Linkler →</span>' +
+            '</a>' +
+            '<a href="#rehber" class="module-card">' +
+              '<span class="module-icon">06</span>' +
               '<h3>Eğitici Rehberler &amp; Masa Tenisi Sözlüğü</h3>' +
               '<p>ALL/OFF/DEF farkı, sünger kalınlıkları, 5 katman ağaç vs. karbon, sap şekilleri ve ' + guidesCount + ' görsel anlatımla ekipman okuryazarlığı kazan.</p>' +
               '<span class="badge badge-slate">Rehbere Git →</span>' +

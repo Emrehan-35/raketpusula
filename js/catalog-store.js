@@ -295,7 +295,7 @@ window.RaketPusula.CatalogStore = (function () {
             },
             coachNote: 'Model adındaki sınıfına (' + bp.speedClass + ') göre seviyene uygun kontrollü veya hızlı lastiklerle eşleştir.',
             pairedWith: ['xiom-vega-europe', 'yasaka-rakza-7', 'butterfly-rozena'],
-            masatenisiUrl: item.url || ('https://www.masatenisi.com/ara?q=' + encodeURIComponent(item.name)),
+            masatenisiUrl: item.url || ('https://www.masatenisi.com/Arama?1&kelime=' + encodeURIComponent(item.name)),
             inStock: item.inStock !== false,
             isSynced: true,
             isNewlySynced: true
@@ -345,7 +345,7 @@ window.RaketPusula.CatalogStore = (function () {
             },
             coachNote: 'Sünger kalınlığını seviyene göre seç (başlangıç için 1.8 mm, orta seviye için 2.0 mm).',
             pairedWith: ['yasaka-sweden-extra', 'butterfly-primorac', 'tibhar-stratus-pw'],
-            masatenisiUrl: item.url || ('https://www.masatenisi.com/ara?q=' + encodeURIComponent(item.name)),
+            masatenisiUrl: item.url || ('https://www.masatenisi.com/Arama?1&kelime=' + encodeURIComponent(item.name)),
             inStock: item.inStock !== false,
             isSynced: true,
             isNewlySynced: true

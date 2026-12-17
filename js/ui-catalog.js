@@ -457,9 +457,9 @@ window.RaketPusula.UICatalog = (function () {
         (pairedButtons ? '<div class="pairing-chips" style="margin-top:10px;">' + pairedButtons + '</div>' : '') +
       '</div>' +
 
-      '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding-top:8px;border-top:1px solid var(--color-border);">' +
-        '<a class="btn btn-secondary btn-sm" href="' + V.escapeHtml(item.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com’da Gör ↗</a>' +
-        '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+      '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;border-top:1px solid var(--color-border);">' +
+        (window.RaketPusula.Stores ? window.RaketPusula.Stores.renderProductLinksHtml(item, 'full') : '') +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-left:auto;">' +
           '<button type="button" class="btn btn-navy btn-sm" id="modal-upgrade-btn">Bundan Yükseltme Planla →</button>' +
           '<button type="button" class="btn btn-primary btn-sm" id="modal-vs-btn">VS Arenasında Kıyasla</button>' +
         '</div>' +

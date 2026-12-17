@@ -108,19 +108,22 @@ window.RaketPusula.UIUpgrade = (function () {
             '<div class="combo-part-card blade" style="padding:10px 14px;">' +
               '<strong>Tahta:</strong> ' + V.escapeHtml(rec.blade.name) + ' (' + V.escapeHtml(rec.blade.speedClass) + ') ' +
               (bladeChanged
-                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.blade.priceTry) + ')</span> <a class="btn-store" href="' + V.escapeHtml(rec.blade.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com ↗</a>'
+                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.blade.priceTry) + ')</span>' +
+                  (window.RaketPusula.Stores ? window.RaketPusula.Stores.renderProductLinksHtml(rec.blade, 'compact') : '')
                 : '<span class="badge badge-slate">Mevcut Tahtan Korunuyor</span>') +
             '</div>' +
             '<div class="combo-part-card fh" style="padding:10px 14px;">' +
               '<strong>Forehand:</strong> ' + V.escapeHtml(rec.fh.name) + ' (' + V.escapeHtml(rec.fhThickness) + ') ' +
               (fhChanged
-                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.fh.priceTry) + ')</span> <a class="btn-store" href="' + V.escapeHtml(rec.fh.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com ↗</a>'
+                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.fh.priceTry) + ')</span>' +
+                  (window.RaketPusula.Stores ? window.RaketPusula.Stores.renderProductLinksHtml(rec.fh, 'compact') : '')
                 : '<span class="badge badge-slate">Mevcut Lastiğin Korunuyor</span>') +
             '</div>' +
             '<div class="combo-part-card bh" style="padding:10px 14px;">' +
               '<strong>Backhand:</strong> ' + V.escapeHtml(rec.bh.name) + ' (' + V.escapeHtml(rec.bhThickness) + ') ' +
               (bhChanged
-                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.bh.priceTry) + ')</span> <a class="btn-store" href="' + V.escapeHtml(rec.bh.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com ↗</a>'
+                ? '<span class="badge badge-emerald">Yeni (~' + V.formatTry(rec.bh.priceTry) + ')</span>' +
+                  (window.RaketPusula.Stores ? window.RaketPusula.Stores.renderProductLinksHtml(rec.bh, 'compact') : '')
                 : '<span class="badge badge-slate">Mevcut Lastiğin Korunuyor</span>') +
             '</div>' +
           '</div>' +

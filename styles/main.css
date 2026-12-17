@@ -1986,3 +1986,119 @@ main#app-root {
   }
 }
 
+/* ==========================================================================
+   Çoklu Mağaza Linkleri & Kaynaklar Merkezi (#kaynaklar)
+   ========================================================================== */
+.store-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.store-links-row.compact {
+  margin-top: 8px;
+}
+
+.store-pill,
+.review-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: 700;
+  transition: all var(--transition-fast);
+}
+
+.store-pill {
+  background: var(--color-sky-soft);
+  color: #0369A1;
+  border: 1px solid var(--color-sky-border);
+}
+
+.store-pill:hover {
+  background: #E0F2FE;
+  border-color: var(--color-sky);
+}
+
+.review-pill {
+  background: var(--color-amber-soft);
+  color: var(--color-amber-hover);
+  border: 1px solid var(--color-amber-border);
+}
+
+.review-pill:hover {
+  background: #FFEDD5;
+  border-color: var(--color-amber);
+}
+
+.multi-search-card {
+  background: var(--color-surface);
+  border: 2px solid var(--color-navy);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.brand-links-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.brand-dir-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.brand-dir-card:hover {
+  border-color: var(--color-amber);
+  transform: translateY(-1px);
+}
+
+.brand-dir-card strong {
+  color: var(--color-navy);
+  font-size: 0.94rem;
+}
+
+.brand-dir-card span {
+  font-size: 0.78rem;
+  color: var(--color-sky);
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .resources-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brand-links-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .resources-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-links-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+

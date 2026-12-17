@@ -135,9 +135,11 @@ window.RaketPusula.UICompare = (function () {
           (pairedHtml ? '<div class="pairing-chips">' + pairedHtml + '</div>' : '') +
         '</div>' +
 
-        '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:8px;border-top:1px solid var(--color-surface-subtle);">' +
-          '<a class="btn-store" href="' + V.escapeHtml(item.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com ↗</a>' +
-          '<button type="button" class="btn btn-ghost btn-sm" data-upg-from="' + V.escapeHtml(item.id) + '">Bundan Yükselt →</button>' +
+        '<div style="padding-top:10px;border-top:1px solid var(--color-surface-subtle);margin-top:auto;">' +
+          (window.RaketPusula.Stores ? window.RaketPusula.Stores.renderProductLinksHtml(item, 'compact') : '') +
+          '<div style="display:flex;justify-content:flex-end;margin-top:10px;">' +
+            '<button type="button" class="btn btn-ghost btn-sm" data-upg-from="' + V.escapeHtml(item.id) + '">Bundan Yükselt →</button>' +
+          '</div>' +
         '</div>' +
       '</article>'
     );

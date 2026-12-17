@@ -281,7 +281,7 @@ window.RaketPusula.UIWizard = (function () {
                     '<span class="mono" style="font-weight:700;color:var(--color-navy);">~' + V.formatTry(p.blade.priceTry) + '</span>' +
                   '</div>' +
                   '<p class="combo-part-why">' + V.escapeHtml(p.blade.summary) + '</p>' +
-                  '<div style="margin-top:6px;"><a class="btn-store" href="' + V.escapeHtml(p.blade.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com’da Ara ↗</a></div>' +
+                  (window.RaketPusula.Stores ? window.RaketPusula.Stores.renderProductLinksHtml(p.blade, 'compact') : '') +
                 '</div>' +
 
                 '<div class="combo-part-card fh">' +
@@ -299,7 +299,7 @@ window.RaketPusula.UIWizard = (function () {
                     '<span class="mono" style="font-weight:700;color:var(--color-navy);">~' + V.formatTry(p.fh.priceTry) + '</span>' +
                   '</div>' +
                   '<p class="combo-part-why">' + V.escapeHtml(p.fh.summary) + '</p>' +
-                  '<div style="margin-top:6px;"><a class="btn-store" href="' + V.escapeHtml(p.fh.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com’da Ara ↗</a></div>' +
+                  (window.RaketPusula.Stores ? window.RaketPusula.Stores.renderProductLinksHtml(p.fh, 'compact') : '') +
                 '</div>' +
 
                 '<div class="combo-part-card bh">' +
@@ -317,7 +317,7 @@ window.RaketPusula.UIWizard = (function () {
                     '<span class="mono" style="font-weight:700;color:var(--color-navy);">~' + V.formatTry(p.bh.priceTry) + '</span>' +
                   '</div>' +
                   '<p class="combo-part-why">' + V.escapeHtml(p.bh.summary) + '</p>' +
-                  '<div style="margin-top:6px;"><a class="btn-store" href="' + V.escapeHtml(p.bh.masatenisiUrl) + '" target="_blank" rel="noopener">masatenisi.com’da Ara ↗</a></div>' +
+                  (window.RaketPusula.Stores ? window.RaketPusula.Stores.renderProductLinksHtml(p.bh, 'compact') : '') +
                 '</div>' +
               '</div>' +
             '</div>' +

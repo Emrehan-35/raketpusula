@@ -12,6 +12,7 @@ window.RaketPusula.App = (function () {
     '#yukselt': function () { return window.RaketPusula.UIUpgrade; },
     '#karsilastir': function () { return window.RaketPusula.UICompare; },
     '#katalog': function () { return window.RaketPusula.UICatalog; },
+    '#kaynaklar': function () { return window.RaketPusula.UIResources; },
     '#rehber': function () { return window.RaketPusula.UIGuides; },
     '#hazir-vs-toplama': function () { return window.RaketPusula.UIPremade; }
   };
