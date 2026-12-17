@@ -361,44 +361,86 @@ main#app-root {
 
 /* Sayfa Başlık Şeridi */
 .page-banner {
-  background: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
-  color: var(--color-slate-deep);
-  padding: var(--space-6) 0;
-  margin-bottom: var(--space-6);
+  background: linear-gradient(135deg, var(--color-navy) 0%, #162B4D 100%);
+  color: #FFFFFF;
+  padding: var(--space-8) 0;
+  margin-bottom: var(--space-8);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
 }
 
 .page-banner .container {
   position: relative;
+  z-index: 1;
 }
 
 .page-banner h1 {
-  color: var(--color-navy);
-  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  color: #FFFFFF;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
 }
 
 .page-banner p {
-  color: var(--color-slate-muted);
-  margin-top: 6px;
-  font-size: 0.94rem;
+  color: #CBD5E1;
+  margin-top: var(--space-2);
   max-width: 66ch;
 }
 
 /* ==========================================================================
-   Ana Sayfa (Sade, Aydınlık ve Odaklı)
+   Ana Sayfa (Hero, İstatistikler, 3 Hata, 4 Modül)
    ========================================================================== */
 .hero {
-  background: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
-  color: var(--color-slate-deep);
-  padding: var(--space-10) 0 var(--space-10);
+  background: linear-gradient(145deg, #0B1629 0%, var(--color-navy) 55%, #1A3358 100%);
+  color: #FFFFFF;
+  padding: var(--space-12) 0 var(--space-12);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-court-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(249, 115, 22, 0.16);
+  border: 1px solid rgba(249, 115, 22, 0.4);
+  color: #FDBA74;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: var(--space-4);
 }
 
 .hero h1 {
-  color: var(--color-navy);
-  font-size: clamp(1.75rem, 3.4vw, 2.45rem);
+  color: #FFFFFF;
+  font-size: clamp(2rem, 4.2vw, 3rem);
   font-weight: 800;
-  line-height: 1.18;
+  line-height: 1.15;
 }
 
 .hero h1 .highlight {
@@ -406,10 +448,10 @@ main#app-root {
 }
 
 .hero-desc {
-  margin-top: var(--space-3);
-  color: var(--color-slate-muted);
-  font-size: 1.02rem;
-  max-width: 60ch;
+  margin-top: var(--space-4);
+  color: #CBD5E1;
+  font-size: 1.08rem;
+  max-width: 56ch;
 }
 
 .hero-cta-row {
@@ -1532,11 +1574,10 @@ main#app-root {
    Alt Bilgi (Footer)
    ========================================================================== */
 .site-footer {
-  background: var(--color-surface);
-  border-top: 1px solid var(--color-border);
-  color: var(--color-slate-muted);
-  padding: var(--space-6) 0;
-  font-size: 0.86rem;
+  background: var(--color-navy);
+  color: #CBD5E1;
+  padding: var(--space-8) 0;
+  font-size: 0.88rem;
 }
 
 .footer-inner {
@@ -1653,7 +1694,7 @@ main#app-root {
 }
 
 /* ==========================================================================
-   3 Ana Misyon Kartları, Yükseltme Motoru & VS Arena Ek Stilleri
+   4 Ana Misyon Kartı, Yükseltme Motoru & VS Arena Ek Stilleri
    ========================================================================== */
 .pillar-grid {
   display: grid;
@@ -1663,52 +1704,37 @@ main#app-root {
 }
 
 .pillar-card {
-  background: var(--color-bg-canvas);
+  background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-xl);
   padding: var(--space-5);
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--space-3);
   color: var(--color-slate-deep);
-  box-shadow: var(--shadow-xs);
-  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .pillar-card:hover {
-  transform: translateY(-2px);
-  background: var(--color-surface);
-  border-color: var(--color-navy);
-  box-shadow: var(--shadow-sm);
+  transform: translateY(-3px);
+  border-color: var(--color-amber);
+  box-shadow: var(--shadow-lg);
 }
 
-.pillar-card.mission-1 { border-top: 3px solid var(--color-emerald); }
-.pillar-card.mission-2 { border-top: 3px solid var(--color-amber); }
-.pillar-card.mission-3 { border-top: 3px solid var(--color-sky); }
-.pillar-card.mission-4 { border-top: 3px solid var(--color-navy); }
+.pillar-card.mission-1 { border-top: 5px solid var(--color-emerald); }
+.pillar-card.mission-2 { border-top: 5px solid var(--color-amber); }
+.pillar-card.mission-3 { border-top: 5px solid var(--color-sky); }
+.pillar-card.mission-4 { border-top: 5px solid var(--color-crimson); }
 
 .pillar-card h3 {
-  font-size: 1.08rem;
+  font-size: 1.1rem;
 }
 
 .pillar-card p {
-  font-size: 0.88rem;
+  font-size: 0.92rem;
   color: var(--color-slate-muted);
   flex: 1;
-}
-
-.pillar-cta {
-  font-family: var(--font-heading);
-  font-size: 0.84rem;
-  font-weight: 700;
-  color: var(--color-amber-hover);
-  margin-top: 4px;
-}
-
-.home-tools-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-4);
 }
 
 .layers-strip {
@@ -2000,7 +2026,7 @@ main#app-root {
   }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1080px) {
   .pillar-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2015,18 +2041,17 @@ main#app-root {
   }
 }
 
-@media (max-width: 768px) {
-  .home-tools-grid,
-  .vs-columns.cols-2,
-  .vs-columns.cols-4,
-  .vs-selector-bar.slots-2,
-  .vs-selector-bar.slots-4 {
+@media (max-width: 640px) {
+  .pillar-grid {
     grid-template-columns: 1fr;
   }
 }
 
-@media (max-width: 640px) {
-  .pillar-grid {
+@media (max-width: 768px) {
+  .vs-columns.cols-2,
+  .vs-columns.cols-4,
+  .vs-selector-bar.slots-2,
+  .vs-selector-bar.slots-4 {
     grid-template-columns: 1fr;
   }
 }
@@ -2081,7 +2106,7 @@ main#app-root {
 
 .multi-search-card {
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 2px solid var(--color-navy);
   border-radius: var(--radius-xl);
   padding: var(--space-6);
   box-shadow: var(--shadow-sm);

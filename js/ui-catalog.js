@@ -123,7 +123,7 @@ window.RaketPusula.UICatalog = (function () {
           var primaryTag = isBladeCat(state.category) ? item.speedClass : item.typeLabel;
           var secondaryTag = isBladeCat(state.category) ? item.compositionLabel : item.hardnessLabel;
           var sourceBadge = item.isNewlySynced
-            ? ''
+            ? '<span class="badge badge-sky">Mağaza Kataloğu</span>'
             : '<span class="badge badge-emerald">★ 3 Katman</span>';
           var stockTag = item.inStock === false ? ' <span class="badge badge-crimson">Tükendi</span>' : '';
           var metricsObj = isBladeCat(state.category)
@@ -172,8 +172,8 @@ window.RaketPusula.UICatalog = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Ekipman Kataloğu</h1>' +
-          '<p>Tahta, düz lastik, pütür ve anti-spin modellerini filtreleyip incele.</p>' +
+          '<h1>Masa Tenisi Ekipman Kataloğu</h1>' +
+          '<p>Tüm tahta, düz lastik, pütür ve anti-spin modellerini 5 kategoride incele; derin analizli modelleri veya tüm kataloğu filtreleyip VS Arenasında kıyasla.</p>' +
         '</div>' +
       '</div>' +
 

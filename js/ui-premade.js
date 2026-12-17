@@ -109,8 +109,8 @@ window.RaketPusula.UIPremade = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Hazır Raket vs. Toplama Raket</h1>' +
-          '<p>Hazır raket ile aynı bütçeli toplama raketin 3 yıllık maliyet ve performans farkı.</p>' +
+          '<h1>Hazır Raket vs. Toplama Raket Karşılaştırıcı</h1>' +
+          '<p>Mağazalarda satılan popüler hazır raketlerle aynı paraya kurabileceğin toplama raketleri performans ve 3 yıllık maliyet açısından kıyasla.</p>' +
         '</div>' +
       '</div>' +
 
