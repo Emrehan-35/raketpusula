@@ -189,7 +189,7 @@ window.RaketPusula.UIUpgrade = (function () {
             '<p style="margin-top:12px;font-size:0.9rem;color:var(--color-slate-deep);">' + V.escapeHtml(rec.why) + '</p>' +
             '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">' +
               '<button type="button" class="btn btn-primary btn-sm" data-upg-save="' + idx + '">💾 Bu Planı Kaydet</button>' +
-              '<button type="button" class="btn btn-secondary btn-sm" data-upg-combo="' + idx + '">🧩 Kombin Kur’da Aç</button>' +
+              '<button type="button" class="btn btn-secondary btn-sm" data-upg-combo="' + idx + '">🧩 Raketini Tasarla’da Aç</button>' +
               (fhChanged && cur.fh.id.indexOf('unknown-') === -1 && cur.fh.id !== 'premade-rubber'
                 ? '<button type="button" class="btn btn-ghost btn-sm" data-vs-kind="rubbers" data-vs-ids="' + V.escapeHtml(cur.fh.id + ',' + rec.fh.id) + '">⚖️ Eski vs Yeni FH Kıyasla</button>'
                 : '') +

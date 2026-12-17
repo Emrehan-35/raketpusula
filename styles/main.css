@@ -161,6 +161,23 @@ main#app-root {
   color: var(--color-amber-hover);
 }
 
+.nav-link-featured {
+  background-color: var(--color-emerald-soft);
+  color: var(--color-emerald);
+  border: 1px solid var(--color-emerald-border);
+}
+
+.nav-link-featured:hover {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.nav-link-featured.active {
+  background-color: var(--color-amber-soft);
+  color: var(--color-amber-hover);
+  border-color: var(--color-amber-border);
+}
+
 .nav-actions {
   display: flex;
   align-items: center;
@@ -2476,6 +2493,79 @@ main#app-root {
   text-align: center;
   font-size: 0.86rem;
   color: var(--color-slate-muted);
+}
+
+/* ==========================================================================
+   Ana Sayfa Rehber Vitrini (Guide Spotlight)
+   ========================================================================== */
+.guide-spotlight-section {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-10) 0;
+  margin-top: 0;
+}
+
+.guide-spotlight-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.guide-spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.guide-spotlight-card {
+  text-align: left;
+  background: var(--color-bg-canvas);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.guide-spotlight-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-navy);
+  box-shadow: var(--shadow-md);
+}
+
+.guide-spotlight-card h3 {
+  font-size: 1.05rem;
+}
+
+.guide-spotlight-card p {
+  font-size: 0.88rem;
+  color: var(--color-slate-muted);
+  flex: 1;
+}
+
+.guide-spot-cta {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-amber-hover);
+}
+
+@media (max-width: 960px) {
+  .guide-spotlight-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .guide-spotlight-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 

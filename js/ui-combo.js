@@ -226,7 +226,7 @@ window.RaketPusula.UICombo = (function () {
 
     if (isComplete && a && Storage) {
       Storage.recordRecent({
-        source: 'Kombin Kur',
+        source: 'Raketini Tasarla',
         bladeId: a.blade.id,
         fhId: a.fh.id,
         bhId: a.bh.id,
@@ -328,7 +328,7 @@ window.RaketPusula.UICombo = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Kendi Kombinasyonunu Kur &amp; Test Et</h1>' +
+          '<h1>Raketini Tasarla &amp; Uyumunu Test Et</h1>' +
           '<p>1 tahta ve 2 lastiği kendin seç; her lastiğin gerçek üretilen sünger kalınlıklarıyla uyum puanını, katman kesitini, artı/eksilerini ve hangi oyunlara uygun olduğunu gör.</p>' +
         '</div>' +
       '</div>' +
@@ -469,7 +469,7 @@ window.RaketPusula.UICombo = (function () {
     if (saveBtn && Storage && analysis) {
       saveBtn.addEventListener('click', function () {
         Storage.saveRacket({
-          source: 'Kombin Kur',
+          source: 'Raketini Tasarla',
           bladeId: analysis.blade.id,
           fhId: analysis.fh.id,
           bhId: analysis.bh.id,

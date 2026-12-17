@@ -7,11 +7,13 @@ window.RaketPusula = window.RaketPusula || {};
 window.RaketPusula.App = (function () {
   var ROUTES = {
     '#anasayfa': function () { return window.RaketPusula.UIHome; },
+    '#raket-sec': function () { return window.RaketPusula.UIWizard; },
     '#ilk-raket': function () { return window.RaketPusula.UIWizard; },
     '#sihirbaz': function () { return window.RaketPusula.UIWizard; },
     '#yukselt': function () { return window.RaketPusula.UIUpgrade; },
     '#karsilastir': function () { return window.RaketPusula.UICompare; },
     '#kombin': function () { return window.RaketPusula.UICombo; },
+    '#tasarla': function () { return window.RaketPusula.UICombo; },
     '#katalog': function () { return window.RaketPusula.UICatalog; },
     '#kaynaklar': function () { return window.RaketPusula.UIResources; },
     '#rehber': function () { return window.RaketPusula.UIGuides; },
@@ -25,7 +27,9 @@ window.RaketPusula.App = (function () {
   }
 
   function updateActiveNav(route) {
-    var normalized = route === '#sihirbaz' ? '#ilk-raket' : route;
+    var normalized = route;
+    if (route === '#ilk-raket' || route === '#sihirbaz') normalized = '#raket-sec';
+    else if (route === '#tasarla') normalized = '#kombin';
     document.querySelectorAll('[data-nav-route]').forEach(function (link) {
       var target = link.getAttribute('data-nav-route');
       if (target === normalized) link.classList.add('active');

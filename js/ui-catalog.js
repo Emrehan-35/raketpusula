@@ -180,7 +180,7 @@ window.RaketPusula.UICatalog = (function () {
       '<div class="container">' +
         '<div class="sync-banner">' +
           '<span>🔄 ' + syncText + '</span>' +
-          '<a class="btn-store" href="#kombin">Kendi Kombinini Kur →</a>' +
+          '<a class="btn-store" href="#kombin">Raketini Tasarla →</a>' +
         '</div>' +
 
         '<div class="catalog-tabs" role="tablist" style="flex-wrap:wrap;">' +

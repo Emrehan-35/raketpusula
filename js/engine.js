@@ -9,7 +9,7 @@ window.RaketPusula.Engine = (function () {
     budget: { min: 1500, max: 2800, target: 2300, label: '1.500 – 2.800 ₺ (Fiyat/Performans)' },
     mid: { min: 2800, max: 5600, target: 4400, label: '2.800 – 5.600 ₺ (Dengeli Orta)' },
     upper: { min: 5600, max: 9800, target: 7600, label: '5.600 – 9.800 ₺ (Üst Segment)' },
-    pro: { min: 9800, max: 30000, target: 13500, label: '9.800 ₺+ (Turnuva / Pro)' }
+    pro: { min: 9800, max: 40000, target: 18500, label: '9.800 ₺+ (Turnuva / Pro)' }
   };
 
   var LEVEL_LABELS = {
@@ -323,9 +323,16 @@ window.RaketPusula.Engine = (function () {
 
     var primary = buildCombo(primaryBlade, primaryFh, primaryBh, answers, effectiveLevel, 'Ana Öneri');
 
-    var cheapBlades = blades.slice().sort(function (a, b) { return a.priceTry - b.priceTry; });
-    var cheapFh = fhRubbers.slice().sort(function (a, b) { return a.priceTry - b.priceTry; });
-    var cheapBh = bhRubbers.slice().sort(function (a, b) { return a.priceTry - b.priceTry; });
+    var levelBlades = blades.filter(function (b) { return b.level.indexOf(effectiveLevel) !== -1; });
+    if (!levelBlades.length) levelBlades = blades;
+    var levelFh = fhRubbers.filter(function (r) { return r.level.indexOf(effectiveLevel) !== -1; });
+    if (!levelFh.length) levelFh = fhRubbers;
+    var levelBh = bhRubbers.filter(function (r) { return r.level.indexOf(effectiveLevel) !== -1; });
+    if (!levelBh.length) levelBh = bhRubbers;
+
+    var cheapBlades = levelBlades.slice().sort(function (a, b) { return a.priceTry - b.priceTry; });
+    var cheapFh = levelFh.slice().sort(function (a, b) { return a.priceTry - b.priceTry; });
+    var cheapBh = levelBh.slice().sort(function (a, b) { return a.priceTry - b.priceTry; });
 
     var ecoBlade = cheapBlades.find(function (b) { return b.id !== primary.blade.id && b.priceTry <= primary.blade.priceTry; }) || cheapBlades[0];
     var ecoFh = cheapFh.find(function (r) { return r.id !== primary.fh.id || ecoBlade.id !== primary.blade.id; }) || cheapFh[0];
@@ -800,7 +807,7 @@ window.RaketPusula.Engine = (function () {
   function formatShareText(result, answers) {
     var p = result.primary;
     return [
-      '🏓 RaketPusula — İlk Masa Tenisi Raket Reçetem',
+      '🏓 RaketPusula — Masa Tenisi Raket Reçetem',
       'Seviye: ' + (LEVEL_LABELS[answers.level] || answers.level),
       'Oyun Tarzı: ' + (STYLE_LABELS[answers.style] || answers.style),
       '----------------------------------',

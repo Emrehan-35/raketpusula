@@ -93,13 +93,13 @@ window.RaketPusula.UIGuides = (function () {
         '</div>' +
         '<div class="guides-stack">' + guidesHtml + '</div>' +
 
-        '<div class="section-header">' +
+        '<div class="section-header" id="guides-myths-sec">' +
           '<span class="section-eyebrow">Efsaneler vs. Gerçekler</span>' +
           '<h2 class="section-title">Salonlarda Doğru Bilinen 6 Yanlış</h2>' +
         '</div>' +
         '<div class="myths-grid">' + mythsHtml + '</div>' +
 
-        '<div class="section-header">' +
+        '<div class="section-header" id="guides-glossary-sec">' +
           '<span class="section-eyebrow">Hızlı Başvuru</span>' +
           '<h2 class="section-title">Masa Tenisi Terimleri Sözlüğü</h2>' +
         '</div>' +
@@ -131,5 +131,29 @@ window.RaketPusula.UIGuides = (function () {
     }
   }
 
-  return { render: render };
+  function openTopic(topic) {
+    var targetId = null;
+    if (topic === 'myths') targetId = 'guides-myths-sec';
+    else if (topic === 'glossary') targetId = 'guides-glossary-sec';
+    else if (topic) state.openGuideId = topic;
+
+    if (window.location.hash === '#rehber') {
+      var root = document.getElementById('app-root');
+      if (root) render(root);
+    } else {
+      window.location.hash = '#rehber';
+    }
+
+    if (targetId) {
+      setTimeout(function () {
+        var el = document.getElementById(targetId);
+        if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    }
+  }
+
+  return {
+    render: render,
+    openTopic: openTopic
+  };
 })();

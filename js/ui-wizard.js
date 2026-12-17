@@ -1,5 +1,5 @@
 /* ==========================================================================
-   RaketPusula — Misyon 1: İlk Raketim Sihirbazı (#ilk-raket)
+   RaketPusula — Misyon 1: Raket Seçim Sihirbazı (Tüm Seviyeler — #raket-sec)
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -10,7 +10,7 @@ window.RaketPusula.UIWizard = (function () {
       key: 'level',
       shortLabel: '1. Seviye',
       title: 'Masa tenisinde şu an hangi seviyedesin?',
-      help: 'Dürüst seçim en doğru kontrol/hız dengesini verir. İlk rakette kontrolü yüksek tutmak tekniği çok daha hızlı oturtur.',
+      help: 'Dürüst seviye seçimi en doğru hız/kontrol dengesini verir; yeni başlayanlara kontrol odaklı ağaç, ileri oyunculara yüksek tempolu turnuva kurulumları önerilir.',
       options: [
         { value: 'beginner', title: 'Yeni Başlayan (0–6 Ay)', desc: 'Temel forehand/backhand vuruşlarını yeni oturtuyorum, topu masada tutmak önceliğim.', tag: 'ALL / ALL+' },
         { value: 'developing', title: 'Gelişmekte Olan (6 Ay – 2 Yıl)', desc: 'Düzenli oynuyorum, kesme ve ilk topspin açılışlarını yapabiliyorum.', tag: 'ALL+ / OFF-' },
@@ -45,13 +45,13 @@ window.RaketPusula.UIWizard = (function () {
     {
       key: 'currentSetup',
       shortLabel: '4. Deneyim',
-      title: 'Bugüne kadar ne tür raketlerle oynadın?',
-      help: 'Önceki deneyimin ilk raketindeki sünger kalınlığını ve sıçrama tepkisini ayarlamamıza yardım eder.',
+      title: 'Mevcut raket deneyimin nasıl?',
+      help: 'Şu anki alışkanlığın sünger kalınlığını ve sıçrama tepkisini ince ayarlamamıza yardım eder.',
       options: [
         { value: 'first', title: 'İlk Ciddi Raketim Olacak', desc: 'Daha önce kendime ait düzenli bir raketim olmadı veya salon/ödünç raketlerle oynadım.', tag: 'İlk Kurulum' },
-        { value: 'premade', title: 'Standart Hazır Raketten Geçiyorum', desc: 'Daha önce başlangıç düzeyi hazır raket kullandım, artık kendi oyunuma uygun raket istiyorum.', tag: 'Geçiş Modu' },
-        { value: 'too_fast', title: 'Denediğim Raketler Çok Hızlı / Kontrolsüzdü', desc: 'Arkadaşlarımın hızlı raketleriyle toplar dışarı gidiyor, kontrolümü yüksek tutmak istiyorum.', tag: 'Yüksek Kontrol' },
-        { value: 'upgrading', title: 'Temelim Var, Biraz Daha Spinli Başlamak İstiyorum', desc: 'Temel vuruşlarım oturmuş durumda; doğrudan gelişim odaklı bir set istiyorum.', tag: 'Gelişim' }
+        { value: 'premade', title: 'Standart Hazır Raketten Geçiyorum', desc: 'Daha önce hazır raket kullandım, artık kendi oyunuma uygun toplama raket istiyorum.', tag: 'Geçiş Modu' },
+        { value: 'too_fast', title: 'Mevcut / Denediğim Raket Fazla Hızlı Geliyor', desc: 'Elimdeki veya denediğim hızlı raketlerle toplar dışarı gidiyor, kontrolümü yüksek tutmak istiyorum.', tag: 'Yüksek Kontrol' },
+        { value: 'upgrading', title: 'Aktif Kombin Raketim Var / Seviyeme Uygun Yeni Set Arıyorum', desc: 'Düzenli toplama raketle oynuyorum; doğrudan seviyeme ve oyun tarzıma uygun yeni bir kombinasyon istiyorum.', tag: 'Deneyimli' }
       ]
     },
     {
@@ -128,8 +128,8 @@ window.RaketPusula.UIWizard = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>İlk Raket Sihirbazı</h1>' +
-          '<p>6 kısa adımda seviyene, oyun tarzına ve bütçene özel tahta + forehand/backhand lastik reçeteni oluştur. Zaten raketin varsa <a href="#yukselt" style="text-decoration:underline;color:#FDBA74;">Raket Yükseltme Motorunu</a> kullanabilirsin.</p>' +
+          '<h1>Raket Seçim Sihirbazı</h1>' +
+          '<p>Yeni başlayandan turnuva oyuncusuna: 6 kısa adımda seviyene, oyun tarzına ve bütçene özel tahta + forehand/backhand lastik reçeteni oluştur. Mevcut raketinden parça parça geçiş yapmak istersen <a href="#yukselt" style="text-decoration:underline;color:#FDBA74;">Raket Yükseltme Motorunu</a> kullanabilirsin.</p>' +
         '</div>' +
       '</div>' +
       '<div class="container">' +
@@ -231,7 +231,7 @@ window.RaketPusula.UIWizard = (function () {
 
     if (window.RaketPusula.Storage) {
       window.RaketPusula.Storage.recordRecent({
-        source: 'İlk Raket',
+        source: 'Raketini Seç',
         bladeId: p.blade.id,
         fhId: p.fh.id,
         bhId: p.bh.id,
@@ -368,7 +368,7 @@ window.RaketPusula.UIWizard = (function () {
           '<div class="action-toolbar no-print">' +
             '<div style="display:flex;flex-wrap:wrap;gap:10px;">' +
               '<button type="button" class="btn btn-primary" id="wiz-save">💾 Öneriyi Kaydet</button>' +
-              '<button type="button" class="btn btn-secondary" id="wiz-open-combo">🧩 Kombin Kur’da Aç</button>' +
+              '<button type="button" class="btn btn-secondary" id="wiz-open-combo">🧩 Raketini Tasarla’da Aç</button>' +
               '<button type="button" class="btn btn-secondary" id="wiz-copy">📋 Reçeteyi Kopyala</button>' +
               '<button type="button" class="btn btn-secondary" id="wiz-print">🖨️ PDF / Yazdır</button>' +
               '<button type="button" class="btn btn-navy" id="wiz-compare-blades">⚖️ Tahtaları VS’de Kıyasla</button>' +
@@ -409,7 +409,7 @@ window.RaketPusula.UIWizard = (function () {
     if (saveBtn && window.RaketPusula.Storage) {
       saveBtn.addEventListener('click', function () {
         window.RaketPusula.Storage.saveRacket({
-          source: 'İlk Raket',
+          source: 'Raketini Seç',
           bladeId: p.blade.id,
           fhId: p.fh.id,
           bhId: p.bh.id,

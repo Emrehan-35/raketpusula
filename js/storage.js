@@ -49,7 +49,7 @@ window.RaketPusula.Storage = (function () {
     return {
       id: entry.id || ('rk_' + Date.now() + '_' + Math.floor(Math.random() * 1000)),
       sig: makeSignature(entry),
-      source: entry.source || 'Kombin Kur',
+      source: entry.source || 'Raketini Tasarla',
       title: entry.title || ((blade ? blade.name : entry.bladeId) + ' + ' + (fh ? fh.name : entry.fhId)),
       bladeId: entry.bladeId,
       bladeName: blade ? blade.name : (entry.bladeName || entry.bladeId),
@@ -174,7 +174,7 @@ window.RaketPusula.Storage = (function () {
                 '<span class="mono" style="font-weight:800;color:var(--color-navy);white-space:nowrap;">~' + V.formatTry(it.totalPriceTry) + '</span>' +
               '</div>' +
               '<div class="saved-racket-actions">' +
-                '<button type="button" class="btn btn-primary btn-sm" data-restore-id="' + V.escapeHtml(it.id) + '">Kombin Kur’da Aç →</button>' +
+                '<button type="button" class="btn btn-primary btn-sm" data-restore-id="' + V.escapeHtml(it.id) + '">Raketini Tasarla’da Aç →</button>' +
                 '<button type="button" class="btn btn-secondary btn-sm" data-link-id="' + V.escapeHtml(it.id) + '">🔗 Linki Kopyala</button>' +
                 (_activeModalTab === 'recent'
                   ? '<button type="button" class="btn btn-ghost btn-sm" data-pin-id="' + V.escapeHtml(it.id) + '">★ Kaydet</button>'
@@ -185,7 +185,7 @@ window.RaketPusula.Storage = (function () {
         }).join('')
       : '<div class="card" style="text-align:center;color:var(--color-slate-muted);">' +
           (_activeModalTab === 'saved'
-            ? 'Henüz kaydettiğin bir raket yok. Sihirbaz, Yükseltme veya Kombin Kur ekranından <strong>“Raketimi Kaydet”</strong> butonuna basarak buraya ekleyebilirsin.'
+            ? 'Henüz kaydettiğin bir raket yok. Sihirbaz, Yükseltme veya Raketini Tasarla ekranından <strong>“Raketimi Kaydet”</strong> butonuna basarak buraya ekleyebilirsin.'
             : 'Henüz son bakılan bir raket geçmişi oluşmadı.') +
         '</div>';
 
