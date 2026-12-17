@@ -21,7 +21,7 @@ window.RaketPusula.UIUpgrade = (function () {
     currentBhId: '',
     goals: ['more_spin'],
     scope: 'rubbers_only',
-    level: 'developing',
+    level: 'intermediate',
     budget: 5500
   };
 
@@ -276,7 +276,7 @@ window.RaketPusula.UIUpgrade = (function () {
 
             '<div class="form-group">' +
               '<label class="form-label" for="upg-budget">Yükseltme Bütçesi: <span class="mono" id="upg-budget-label" style="color:var(--color-amber-hover);">' + V.formatTry(state.budget) + '</span></label>' +
-              '<input type="range" class="budget-range-input" id="upg-budget" min="1000" max="15000" step="250" value="' + state.budget + '">' +
+              '<input type="range" class="budget-range-input" id="upg-budget" min="1000" max="25000" step="250" value="' + state.budget + '">' +
             '</div>' +
 
             '<button type="button" class="btn btn-primary" id="upg-copy"' + (isReady ? '' : ' disabled') + '>📋 Yükseltme Planını Kopyala</button>' +

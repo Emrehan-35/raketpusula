@@ -357,15 +357,65 @@ window.RaketPusula.Engine = (function () {
   /* ========================================================================
      2. RAKET YÜKSELTME / GEÇİŞ MOTORU (Upgrade Engine)
      ======================================================================== */
+  function getRubberTier(r) {
+    if (!r || !r.priceTry || r.id.indexOf('premade') === 0 || r.id.indexOf('unknown-') === 0) return 0;
+    if (r.type === 'classic' || r.priceTry < 1400) return 0;
+
+    var n = String(r.name || '').toLowerCase();
+    var isFlagship = /tenergy|dignics|zyre|hybrid\s*k3|jekyll|omega\s*vii\s*(pro|asia)|rasanter\s*c53|dna\s*platinum\s*h|v>15|dynaryz\s*agr|bluestorm\s*z1/.test(n);
+    if (isFlagship || r.priceTry >= 4200 || (r.level && r.level.length === 1 && r.level[0] === 'advanced')) {
+      return 3;
+    }
+
+    var isUpper = /glayzer|rozena|hybrid\s*mk|evolution|fastarc|omega\s*vii|dna\s*platinum|mantra\s*pro|bluegrip|bluestorm|rasanter|nexxus|dynaryz|rakza\s*z|rakza\s*x|rakza\s*7(?!\s*soft)|vega\s*x|vega\s*pro|hurricane\s*3|hurricane\s*8|hammond\s*z2|baracuda|gold\s*arc/.test(n);
+    var perfSum = (r.speed || 0) + (r.spin || 0) + (r.control || 0);
+    if (isUpper || r.priceTry >= 2700 || perfSum >= 258) {
+      return 2;
+    }
+
+    return 1;
+  }
+
+  function getBladeTier(b) {
+    if (!b || !b.priceTry || b.id.indexOf('premade') === 0 || b.id.indexOf('unknown-') === 0) return 0;
+    if (b.priceTry < 1600) return 0;
+
+    var n = String(b.name || '').toLowerCase();
+    var isFlagship = /viscaria|fan\s*zhendong|harimoto|innerforce|zhang\s*jike|ovtcharov\s*innerforce|lin\s*yun|franziska|timo\s*boll\s*alc|long\s*5|cybershape\s*carbon|hugo\s*hal|acoustic\s*carbon|ice\s*cream|carbonado|hyper\s*carbon|super\s*alc|super\s*zlc/.test(n);
+    if (isFlagship || b.priceTry >= 6500) {
+      return 3;
+    }
+
+    var isCarbon = b.composition === 'inner_carbon' || b.composition === 'outer_carbon';
+    var isPremiumWood = /acoustic|violin|gauzy\s*sl|korbel|infinity\s*vps|rosewood|diode\s*v|koji\s*matsushita/.test(n);
+    if (b.priceTry >= 3300 || isCarbon || isPremiumWood) {
+      return 2;
+    }
+
+    return 1;
+  }
+
   function recommendUpgrade(input) {
     var curBlade = findBladeOrVirtual(input.currentBladeId);
     var curFh = findRubberOrVirtual(input.currentFhId);
     var curBh = findRubberOrVirtual(input.currentBhId);
     var curMetrics = computeComboMetrics(curBlade, curFh, curBh);
 
+    var curBladeTier = getBladeTier(curBlade);
+    var curFhTier = getRubberTier(curFh);
+    var curBhTier = getRubberTier(curBh);
+    var curMaxTier = Math.max(curBladeTier, curFhTier, curBhTier);
+
     var goals = Array.isArray(input.goals) && input.goals.length ? input.goals : ['more_spin'];
     var scope = input.scope || 'rubbers_only';
-    var level = input.level || 'developing';
+    var level = input.level || 'intermediate';
+    var effectiveLevel = level;
+    if ((level === 'beginner' || level === 'developing') && curMaxTier >= 3) {
+      effectiveLevel = 'intermediate';
+    } else if (level === 'intermediate' && curBladeTier >= 3 && curFhTier >= 3 && curBhTier >= 3) {
+      effectiveLevel = 'advanced';
+    }
+
     var budgetMax = Number(input.budget) || 5000;
 
     var wantsSpeed = goals.indexOf('more_speed') !== -1;
@@ -375,10 +425,10 @@ window.RaketPusula.Engine = (function () {
     var wantsShort = goals.indexOf('short_game') !== -1;
     var wantsPipsBh = goals.indexOf('pips_anti_bh') !== -1;
 
-    // Hedef delta hesaplama
-    var targetSpeed = curMetrics.speed + (wantsSpeed ? 14 : 0) - (wantsControl ? 8 : 0);
-    var targetSpin = curMetrics.spin + (wantsSpin ? 12 : 4);
-    var targetControl = curMetrics.control + (wantsControl ? 12 : (wantsSpeed ? -4 : 2));
+    // Hedef delta hesaplama (üst segmentte hız çökmesini önle)
+    var targetSpeed = curMetrics.speed + (wantsSpeed ? 12 : 0) - (wantsControl ? (curMaxTier >= 2 ? 4 : 8) : 0);
+    var targetSpin = curMetrics.spin + (wantsSpin ? 10 : (wantsControl && curMaxTier >= 2 ? 0 : 3));
+    var targetControl = curMetrics.control + (wantsControl ? (curMaxTier >= 2 ? 6 : 12) : (wantsSpeed ? -4 : 2));
 
     var replaceBlade = (scope === 'blade_only' || scope === 'full' || curBlade.id === 'premade-generic');
     var replaceFh = (scope === 'rubbers_only' || scope === 'fh_only' || scope === 'full' || curFh.id === 'premade-rubber');
@@ -394,12 +444,29 @@ window.RaketPusula.Engine = (function () {
 
     function scoreUpgradeBlade(b) {
       if (b.id === curBlade.id) return -999;
-      if (level === 'beginner' && (b.composition === 'outer_carbon' || b.speedClass === 'OFF+')) return -999;
-      if (level === 'developing' && b.composition === 'outer_carbon') return -300;
+      if (effectiveLevel === 'beginner' && (b.composition === 'outer_carbon' || b.speedClass === 'OFF+')) return -999;
+      if (effectiveLevel === 'developing' && b.composition === 'outer_carbon') return -300;
+
+      var candTier = getBladeTier(b);
+      if (curBladeTier >= 2) {
+        if (candTier < curBladeTier - 1) return -999;
+        if (curBladeTier === 2 && candTier < 2) return -45;
+      }
+
       var s = 0;
-      if (b.level.indexOf(level) !== -1) s += 30;
-      if (wantsSpeed) s += (b.speed - curBlade.speed) > 0 && (b.speed - curBlade.speed) <= 22 ? 28 : (b.speed > curBlade.speed ? 10 : -20);
-      if (wantsControl) s += (b.control - curBlade.control) >= 0 ? 28 : -15;
+      if (b.level.indexOf(effectiveLevel) !== -1) s += 28;
+      if (candTier >= curBladeTier) s += 12;
+      if (b.brand === curBlade.brand) s += 6;
+
+      if (wantsSpeed) {
+        s += (b.speed - curBlade.speed) > 0 && (b.speed - curBlade.speed) <= 22 ? 28 : (b.speed > curBlade.speed ? 10 : -20);
+      }
+      if (wantsControl) {
+        var ctlDiff = b.control - curBlade.control;
+        s += ctlDiff > 0 ? Math.min(14, ctlDiff) * 3.5 : (ctlDiff === 0 ? 4 : -25);
+        if (curBlade.composition === 'outer_carbon' && b.composition === 'inner_carbon') s += 12;
+        if (b.speed < curBlade.speed - 14 && curBladeTier >= 2) s -= (curBlade.speed - 14 - b.speed) * 2.5;
+      }
       if (wantsSpin) s += (b.feel || 80) * 0.35;
       if (wantsLight) s += Math.max(0, 92 - (b.weightG || 87)) * 3;
       if (wantsShort && b.composition !== 'outer_carbon') s += 15;
@@ -411,33 +478,71 @@ window.RaketPusula.Engine = (function () {
       var isSpecial = r.type === 'short_pips' || r.type === 'long_pips' || r.type === 'anti';
       if (side === 'fh' && isSpecial) return -999;
       if (side === 'bh' && wantsPipsBh) {
-        if (!isSpecial) return -200;
+        if (!isSpecial) return -999;
         return 60 + r.control * 0.5;
       }
       if (side === 'bh' && !wantsPipsBh && isSpecial) return -999;
-      if (level === 'beginner' && PRO_ONLY_RUBBERS[r.id]) return -999;
+      if (effectiveLevel === 'beginner' && PRO_ONLY_RUBBERS[r.id]) return -999;
+
+      var curTier = getRubberTier(curR);
+      var candTier = getRubberTier(r);
+      if (curTier >= 2) {
+        if (candTier < curTier - 1) return -999;
+        if (curTier === 2 && candTier === 1) return -45;
+      }
 
       var s = 0;
-      if (r.level.indexOf(level) !== -1) s += 26;
-      if (r.idealSide.indexOf(side) !== -1) s += 10;
+      if (r.level.indexOf(effectiveLevel) !== -1) s += 24;
+      if (r.idealSide.indexOf(side) !== -1) s += 8;
+      if (candTier >= curTier) s += 10;
+      if (r.brand === curR.brand && curTier >= 2) s += 8;
 
-      if (wantsSpin) s += (r.spin - curR.spin) > 0 ? 28 + (r.spin - curR.spin) * 0.6 : 0;
-      if (wantsSpeed) s += (r.speed - curR.speed) > 0 && (r.speed - curR.speed) <= 22 ? 24 : (r.speed > curR.speed ? 8 : -18);
-      if (wantsControl) s += (r.control - curR.control) >= 0 ? 28 : -18;
-      if (wantsShort && (r.type === 'hybrid' || r.type === 'chinese_tacky' || r.control >= 84)) s += 20;
+      if (wantsSpin) {
+        s += (r.spin - curR.spin) > 0 ? 28 + (r.spin - curR.spin) * 0.6 : (r.spin === curR.spin ? 6 : -12);
+      }
+      if (wantsSpeed) {
+        s += (r.speed - curR.speed) > 0 && (r.speed - curR.speed) <= 22 ? 24 : (r.speed > curR.speed ? 8 : -18);
+      }
+      if (wantsControl) {
+        var rCtlDiff = r.control - curR.control;
+        if (rCtlDiff > 0) {
+          s += Math.min(10, rCtlDiff) * 4;
+        } else if (goals.length === 1) {
+          s -= 25;
+        }
+        // Üst seviye lastikte sadece kontrol için spin ve hız tabanından aşırı ödün vermeyi engelle
+        if (curTier >= 2) {
+          if (r.spin < curR.spin - 4) s -= (curR.spin - 4 - r.spin) * 5;
+          if (r.speed < curR.speed - 8) s -= (curR.speed - 8 - r.speed) * 3;
+          var perfDiff = (r.speed + r.spin + r.control) - (curR.speed + curR.spin + curR.control);
+          s += Math.max(-20, Math.min(18, perfDiff));
+        }
+      }
+      if (wantsShort && (r.type === 'hybrid' || r.type === 'chinese_tacky' || r.control >= 82)) s += 20;
       if (wantsLight && r.hardnessDeg && r.hardnessDeg <= 43) s += 12;
       return s;
     }
 
-    var candBlades = replaceBlade
+    var sortedBlades = replaceBlade
       ? allBlades.slice().sort(function (a, b) { return scoreUpgradeBlade(b) - scoreUpgradeBlade(a); })
       : [curBlade];
-    var candFh = replaceFh
+    var sortedFh = replaceFh
       ? allRubbers.slice().sort(function (a, b) { return scoreUpgradeRubber(b, 'fh', curFh) - scoreUpgradeRubber(a, 'fh', curFh); })
       : [curFh];
-    var candBh = replaceBh
+    var sortedBh = replaceBh
       ? allRubbers.slice().sort(function (a, b) { return scoreUpgradeRubber(b, 'bh', curBh) - scoreUpgradeRubber(a, 'bh', curBh); })
       : [curBh];
+
+    var validBlades = replaceBlade ? sortedBlades.filter(function (b) { return scoreUpgradeBlade(b) > -500; }) : [curBlade];
+    if (!validBlades.length) validBlades = sortedBlades;
+    var validFh = replaceFh ? sortedFh.filter(function (r) { return scoreUpgradeRubber(r, 'fh', curFh) > -500; }) : [curFh];
+    if (!validFh.length) validFh = sortedFh;
+    var validBh = replaceBh ? sortedBh.filter(function (r) { return scoreUpgradeRubber(r, 'bh', curBh) > -500; }) : [curBh];
+    if (!validBh.length) validBh = sortedBh;
+
+    var candBlades = validBlades.slice(0, 8);
+    var candFh = validFh.slice(0, 8);
+    var candBh = validBh.slice(0, 8);
 
     function makeCandidate(blade, fh, bh, tag, whyPrefix) {
       var m = computeComboMetrics(blade, fh, bh);
@@ -449,8 +554,8 @@ window.RaketPusula.Engine = (function () {
       if (fh.id !== curFh.id) changedParts.push('Forehand');
       if (bh.id !== curBh.id) changedParts.push('Backhand');
 
-      var fhT = clampThickness(fh, (fh.recommendedThickness && fh.recommendedThickness[level]) || '2.0 mm', level);
-      var bhT = clampThickness(bh, (bh.recommendedThickness && bh.recommendedThickness[level]) || '2.0 mm', level);
+      var fhT = clampThickness(fh, (fh.recommendedThickness && fh.recommendedThickness[effectiveLevel]) || '2.0 mm', effectiveLevel);
+      var bhT = clampThickness(bh, (bh.recommendedThickness && bh.recommendedThickness[effectiveLevel]) || '2.0 mm', effectiveLevel);
 
       return {
         tagLabel: tag,
@@ -474,53 +579,70 @@ window.RaketPusula.Engine = (function () {
       };
     }
 
-    // Bütçeye uygun aday havuzu oluştur
+    // Segment ve kalite puanını koruyan aday havuzu oluştur
     var pairs = [];
-    for (var i = 0; i < Math.min(5, candBlades.length); i++) {
-      for (var j = 0; j < Math.min(6, candFh.length); j++) {
-        for (var k = 0; k < Math.min(6, candBh.length); k++) {
+    for (var i = 0; i < candBlades.length; i++) {
+      for (var j = 0; j < candFh.length; j++) {
+        for (var k = 0; k < candBh.length; k++) {
           var b = candBlades[i], f = candFh[j], bh = candBh[k];
           var cost = (b.id !== curBlade.id ? b.priceTry : 0) + (f.id !== curFh.id ? f.priceTry : 0) + (bh.id !== curBh.id ? bh.priceTry : 0);
           if (cost === 0) continue;
           var m = computeComboMetrics(b, f, bh);
           var dist = Math.abs(m.speed - targetSpeed) + Math.abs(m.spin - targetSpin) + Math.abs(m.control - targetControl);
+          var qualityScore = (replaceBlade ? scoreUpgradeBlade(b) : 0) +
+                             (replaceFh ? scoreUpgradeRubber(f, 'fh', curFh) : 0) +
+                             (replaceBh ? scoreUpgradeRubber(bh, 'bh', curBh) : 0);
+          var pairScore = qualityScore - dist * 1.4;
           var withinBudget = cost <= budgetMax * 1.15;
-          pairs.push({ blade: b, fh: f, bh: bh, cost: cost, metrics: m, dist: dist, withinBudget: withinBudget });
+          pairs.push({ blade: b, fh: f, bh: bh, cost: cost, metrics: m, dist: dist, pairScore: pairScore, withinBudget: withinBudget });
         }
       }
     }
 
     pairs.sort(function (a, b) {
       if (a.withinBudget !== b.withinBudget) return a.withinBudget ? -1 : 1;
-      return a.dist - b.dist;
+      return b.pairScore - a.pairScore;
     });
 
-    var best = pairs[0] || { blade: candBlades[0], fh: candFh[0], bh: candBh[0], cost: 0 };
-    // Kontrollü geçiş (en yüksek kontrol)
+    var best = pairs[0] || { blade: candBlades[0], fh: candFh[0], bh: candBh[0], cost: 0, metrics: computeComboMetrics(candBlades[0], candFh[0], candBh[0]) };
     var safePool = pairs.filter(function (p) { return p.withinBudget; });
+    var budgetAdjusted = !safePool.length && pairs.length > 0;
     if (!safePool.length) safePool = pairs;
-    var safe = safePool.slice().sort(function (a, b) { return b.metrics.control - a.metrics.control; })[0] || best;
-    // İddialı geçiş (en yüksek hedef hız/spin)
-    var bold = safePool.slice().sort(function (a, b) { return (b.metrics.speed + b.metrics.spin) - (a.metrics.speed + a.metrics.spin); })[0] || best;
 
-    // Farklı seçenekler çıkarmaya çalış
-    if (safe.blade.id === best.blade.id && safe.fh.id === best.fh.id && safe.bh.id === best.bh.id && safePool.length > 1) {
-      safe = safePool[1];
+    function isSamePair(a, b) {
+      return a.blade.id === b.blade.id && a.fh.id === b.fh.id && a.bh.id === b.bh.id;
     }
-    if (bold.blade.id === best.blade.id && bold.fh.id === best.fh.id && bold.bh.id === best.bh.id && safePool.length > 2) {
-      bold = safePool[2];
-    }
+
+    var safeSorted = safePool.slice().sort(function (a, b) {
+      if (b.metrics.control !== a.metrics.control) return b.metrics.control - a.metrics.control;
+      return b.pairScore - a.pairScore;
+    });
+    var safe = safeSorted.find(function (p) { return !isSamePair(p, best); }) || safeSorted[0] || best;
+
+    var boldSorted = safePool.slice().sort(function (a, b) {
+      var valDiff = (b.metrics.speed + b.metrics.spin) - (a.metrics.speed + a.metrics.spin);
+      if (valDiff !== 0) return valDiff;
+      return b.pairScore - a.pairScore;
+    });
+    var bold = boldSorted.find(function (p) { return !isSamePair(p, best) && !isSamePair(p, safe); }) ||
+               boldSorted.find(function (p) { return !isSamePair(p, best); }) ||
+               boldSorted[0] || best;
 
     var recommendations = [
-      makeCandidate(best.blade, best.fh, best.bh, 'Hedef Odaklı İdeal Yükseltme', 'Seçtiğin hedeflere ve bütçene en dengeli uyumu sağlayan kurulum.'),
+      makeCandidate(best.blade, best.fh, best.bh, 'Hedef Odaklı İdeal Yükseltme', 'Seçtiğin hedeflere ve segmentine en dengeli uyumu sağlayan kurulum.'),
       makeCandidate(safe.blade, safe.fh, safe.bh, 'Kontrollü / Güvenli Geçiş', 'Alışma sürecini en kısa tutarak hata oranını koruyan geçiş.'),
-      makeCandidate(bold.blade, bold.fh, bold.bh, 'Üst Vites / İddialı Geçiş', 'Bir basamak daha yüksek tempo ve tavan performans sunan seçenek.')
+      makeCandidate(bold.blade, bold.fh, bold.bh, 'Üst Vites / İddialı Geçiş', 'Aynı kalite sınıfında bir basamak daha yüksek tempo ve tavan performans sunan seçenek.')
     ];
 
     // Antrenör Tavsiyesi
     var coachAdvice = null;
     var solidWoodIds = ['yasaka-sweden-extra', 'stiga-allround-classic', 'donic-appelgren-allplay', 'butterfly-primorac', 'nittaku-acoustic', 'tibhar-stratus-pw', 'butterfly-korbel'];
-    if (solidWoodIds.indexOf(curBlade.id) !== -1 && (scope === 'full' || scope === 'blade_only') && !wantsSpeed) {
+    if (budgetAdjusted && curMaxTier >= 2) {
+      coachAdvice = {
+        title: 'Bütçe / Segment Uyum Notu',
+        body: 'Mevcut ekipmanının seviyesini koruyup performansından ödün vermemek için öneriler bütçe kaydırıcının üzerinde kaldı; kaliteden düşmeyen alternatifleri aşağıda görebilir veya bütçe sınırını artırabilirsin.'
+      };
+    } else if (solidWoodIds.indexOf(curBlade.id) !== -1 && (scope === 'full' || scope === 'blade_only') && !wantsSpeed) {
       coachAdvice = {
         title: 'Antrenör İpucu: Tahtan Zaten Çok İyi!',
         body: curBlade.name + ' yıllarca kullanılabilecek kaliteli bir doğal ağaç şasi. Eğer amacın daha fazla spin veya kontrolse tüm raketi değiştirmek yerine kapsamı “Sadece Lastikleri Yenile” yaparak bütçenden binlerce TL tasarruf edebilirsin.'
