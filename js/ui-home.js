@@ -43,7 +43,7 @@ window.RaketPusula.UIHome = (function () {
             '<a href="#karsilastir" class="pillar-card mission-3">' +
               '<span class="badge badge-sky">Misyon 03 • Kararsızım (VS)</span>' +
               '<h3>Modelleri Derin Kıyasla</h3>' +
-              '<p>Ekipmandan anlıyorsun ama 2–3 tahta veya lastik arasında kararsızsın. Resmi verileri, Revspin/forum puanlarını ve antrenör notlarını yan yana gör.</p>' +
+              '<p>Ekipmandan anlıyorsun ama 2–4 tahta veya lastik arasında kararsızsın. Resmi verileri, Revspin/forum puanlarını ve antrenör notlarını yan yana gör.</p>' +
               '<span class="btn btn-secondary btn-sm" style="align-self:flex-start;">VS Arenasına Gir →</span>' +
             '</a>' +
           '</div>' +

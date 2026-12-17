@@ -25,21 +25,51 @@ window.RaketPusula.UICompare = (function () {
     ]
   };
 
+  var MAX_SLOTS = 4;
+
   var state = {
     kind: 'blades', // 'blades' | 'rubbers'
-    selectedIds: ['butterfly-viscaria', 'butterfly-innerforce-alc', 'dhs-hurricane-long-5']
+    selectedIds: ['', '', '', '']
   };
+
+  function padIds(ids) {
+    var out = [];
+    for (var i = 0; i < MAX_SLOTS; i++) {
+      out.push((ids && ids[i]) ? String(ids[i]) : '');
+    }
+    return out;
+  }
 
   function openWith(kind, ids) {
     state.kind = (kind === 'blade' || kind === 'blades') ? 'blades' : 'rubbers';
-    state.selectedIds = (ids || []).slice(0, 3);
-    while (state.selectedIds.length < 3) state.selectedIds.push('');
-    window.location.hash = '#karsilastir';
+    var cleanIds = (ids || []).filter(Boolean).slice(0, MAX_SLOTS);
+    state.selectedIds = padIds(cleanIds);
+    if (window.location.hash === '#karsilastir') {
+      var root = document.getElementById('app-root');
+      if (root) render(root);
+    } else {
+      window.location.hash = '#karsilastir';
+    }
   }
 
-  function renderSelectOptions(pool, currentId, allowNone) {
+  function normalizeSelection(ids, pool) {
+    var out = padIds(ids);
+    var seen = {};
+    for (var i = 0; i < MAX_SLOTS; i++) {
+      var id = out[i];
+      if (!id) continue;
+      if (seen[id] || !pool.some(function (x) { return x.id === id; })) {
+        out[i] = '';
+      } else {
+        seen[id] = true;
+      }
+    }
+    return out;
+  }
+
+  function renderSelectOptions(pool, currentId, placeholderText, disabledIds) {
     var V = window.RaketPusula.Visuals;
-    var html = allowNone ? '<option value="">— 3. Ürün Seçme (İsteğe Bağlı) —</option>' : '';
+    var html = '<option value=""' + (!currentId ? ' selected' : '') + '>' + V.escapeHtml(placeholderText) + '</option>';
     var byBrand = {};
     pool.forEach(function (it) {
       if (!byBrand[it.brand]) byBrand[it.brand] = [];
@@ -48,7 +78,10 @@ window.RaketPusula.UICompare = (function () {
     Object.keys(byBrand).sort().forEach(function (brand) {
       html += '<optgroup label="' + V.escapeHtml(brand) + '">';
       byBrand[brand].forEach(function (it) {
-        html += '<option value="' + V.escapeHtml(it.id) + '"' + (currentId === it.id ? ' selected' : '') + '>' +
+        var isDisabled = disabledIds && disabledIds.indexOf(it.id) !== -1 && it.id !== currentId;
+        html += '<option value="' + V.escapeHtml(it.id) + '"' +
+          (currentId === it.id ? ' selected' : '') +
+          (isDisabled ? ' disabled' : '') + '>' +
           V.escapeHtml(it.name) + ' (~' + it.priceTry + ' ₺)</option>';
       });
       html += '</optgroup>';
@@ -152,26 +185,56 @@ window.RaketPusula.UICompare = (function () {
 
     var isBlade = state.kind === 'blades';
     var pool = isBlade ? Store.getBlades() : Store.getRubbers();
+    var noun = isBlade ? 'Tahta' : 'Lastik';
+    var nounLower = isBlade ? 'tahta' : 'lastik';
 
-    // Geçerli ID kontrolü
-    var validSelected = state.selectedIds.map(function (id, idx) {
-      if (!id) return '';
-      return pool.some(function (x) { return x.id === id; }) ? id : (idx < 2 ? pool[idx].id : '');
-    });
-    if (!validSelected[0] && pool[0]) validSelected[0] = pool[0].id;
-    if (!validSelected[1] && pool[1]) validSelected[1] = pool[1].id;
+    // Geçerli ID kontrolü (asla otomatik model doldurmaz)
+    var validSelected = normalizeSelection(state.selectedIds, pool);
     state.selectedIds = validSelected;
+
+    var visibleCount = 2;
+    if (validSelected[0] && validSelected[1]) visibleCount = 3;
+    if (validSelected[0] && validSelected[1] && validSelected[2]) visibleCount = 4;
 
     var items = validSelected.filter(Boolean).map(function (id) {
       return pool.find(function (x) { return x.id === id; });
     }).filter(Boolean);
 
-    var analysis = Engine.analyzeHeadToHead(items, state.kind);
+    var analysis = items.length >= 2 ? Engine.analyzeHeadToHead(items, state.kind) : null;
     var presets = PRESETS[state.kind] || [];
 
     var presetsHtml = presets.map(function (pr, idx) {
       return '<button type="button" class="preset-pill" data-vs-preset="' + idx + '">' + V.escapeHtml(pr.label) + '</button>';
     }).join('');
+
+    var slotMeta = [
+      { label: '1. Seçenek', placeholder: '— 1. ' + noun + ' Seç —' },
+      { label: '2. Seçenek', placeholder: '— 2. ' + noun + ' Seç —' },
+      { label: '3. Seçenek (Opsiyonel)', placeholder: '— 3. ' + noun + ' Ekle (İsteğe Bağlı) —' },
+      { label: '4. Seçenek (Opsiyonel)', placeholder: '— 4. ' + noun + ' Ekle (İsteğe Bağlı) —' }
+    ];
+
+    var selectorsHtml = '';
+    for (var sIdx = 0; sIdx < visibleCount; sIdx++) {
+      var curId = validSelected[sIdx] || '';
+      var otherIds = validSelected.filter(function (id, j) { return id && j !== sIdx; });
+      selectorsHtml +=
+        '<div class="form-group">' +
+          '<label class="form-label" for="vs-sel-' + sIdx + '">' + slotMeta[sIdx].label + '</label>' +
+          '<select class="select-control" id="vs-sel-' + sIdx + '">' +
+            renderSelectOptions(pool, curId, slotMeta[sIdx].placeholder, otherIds) +
+          '</select>' +
+        '</div>';
+    }
+
+    var selectorHeaderHtml = items.length > 0
+      ? '<div class="vs-selector-header">' +
+          '<span><strong>' + items.length + ' / ' + MAX_SLOTS + '</strong> model seçili' +
+            (items.length === 2 ? ' • İstersen 3. modeli ekleyebilirsin' : (items.length === 3 ? ' • İstersen 4. modeli de ekleyebilirsin' : '')) +
+          '</span>' +
+          '<button type="button" class="btn btn-ghost btn-sm" id="vs-clear-all">Seçimleri Temizle</button>' +
+        '</div>'
+      : '';
 
     var verdictHtml = analysis
       ? '<section class="vs-verdict-box">' +
@@ -182,13 +245,37 @@ window.RaketPusula.UICompare = (function () {
         '</section>'
       : '';
 
-    var colsClass = items.length === 3 ? 'cols-3' : 'cols-2';
+    var comparisonBodyHtml = '';
+    if (items.length === 0) {
+      comparisonBodyHtml =
+        '<div class="vs-empty-state">' +
+          '<span class="badge badge-sky">Karşılaştırma Hazır</span>' +
+          '<h3>Başlamak İçin Yukarıdan 2 ' + noun + ' Seç</h3>' +
+          '<p>İlk 2 ' + nounLower + ' modelini seçtiğinde kafa kafaya analiz başlar ve 3. seçenek kutusu otomatik açılır; 3. modeli seçtiğinde ise 4. seçenek eklenir. Dilersen üstteki popüler eşleşmelerden tek tıkla da yükleyebilirsin.</p>' +
+        '</div>';
+    } else if (items.length === 1) {
+      comparisonBodyHtml =
+        '<div class="vs-columns cols-2">' +
+          renderItemColumn(items[0], isBlade, null) +
+          '<div class="vs-placeholder-card">' +
+            '<span class="badge badge-amber">1 / 2 Hazır</span>' +
+            '<h3>2. Seçenek Bekleniyor</h3>' +
+            '<p>Yukarıdaki diğer kutudan bir ' + nounLower + ' daha seçtiğinde resmi veriler, Revspin/forum puanları ve kafa kafaya fark analizi burada açılır; ayrıca 3. seçenek kutusu da belirir.</p>' +
+          '</div>' +
+        '</div>';
+    } else {
+      var colsClass = 'cols-' + Math.min(MAX_SLOTS, Math.max(2, items.length));
+      comparisonBodyHtml =
+        '<div class="vs-columns ' + colsClass + '">' +
+          items.map(function (it) { return renderItemColumn(it, isBlade, analysis); }).join('') +
+        '</div>';
+    }
 
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
           '<h1>Karşılaştırma Arenası (VS)</h1>' +
-          '<p>Aklındaki 2 veya 3 tahtayı ya da lastiği seç; resmi üretici verilerini, Revspin/forum puanlarını ve antrenör eşleşmelerini yan yana kıyasla.</p>' +
+          '<p>Aklındaki 2, 3 veya 4 tahtayı ya da lastiği seç; resmi üretici verilerini, Revspin/forum puanlarını ve antrenör eşleşmelerini yan yana kıyasla.</p>' +
         '</div>' +
       '</div>' +
 
@@ -203,29 +290,26 @@ window.RaketPusula.UICompare = (function () {
           presetsHtml +
         '</div>' +
 
-        '<div class="vs-selector-bar">' +
-          '<div class="form-group"><label class="form-label" for="vs-sel-0">1. Seçenek</label><select class="select-control" id="vs-sel-0">' + renderSelectOptions(pool, validSelected[0], false) + '</select></div>' +
-          '<div class="form-group"><label class="form-label" for="vs-sel-1">2. Seçenek</label><select class="select-control" id="vs-sel-1">' + renderSelectOptions(pool, validSelected[1], false) + '</select></div>' +
-          '<div class="form-group"><label class="form-label" for="vs-sel-2">3. Seçenek (Opsiyonel)</label><select class="select-control" id="vs-sel-2">' + renderSelectOptions(pool, validSelected[2] || '', true) + '</select></div>' +
+        selectorHeaderHtml +
+
+        '<div class="vs-selector-bar slots-' + visibleCount + '">' +
+          selectorsHtml +
         '</div>' +
 
         verdictHtml +
-
-        '<div class="vs-columns ' + colsClass + '">' +
-          items.map(function (it) { return renderItemColumn(it, isBlade, analysis); }).join('') +
-        '</div>' +
+        comparisonBodyHtml +
       '</div>';
 
-    bindEvents(container, presets);
+    bindEvents(container, presets, visibleCount);
   }
 
-  function bindEvents(container, presets) {
+  function bindEvents(container, presets, visibleCount) {
     container.querySelectorAll('[data-vs-kind]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var nk = btn.getAttribute('data-vs-kind');
         if (state.kind !== nk) {
           state.kind = nk;
-          state.selectedIds = PRESETS[nk][0].ids.slice();
+          state.selectedIds = ['', '', '', ''];
           render(container);
         }
       });
@@ -235,21 +319,46 @@ window.RaketPusula.UICompare = (function () {
       btn.addEventListener('click', function () {
         var idx = Number(btn.getAttribute('data-vs-preset'));
         if (presets[idx]) {
-          state.selectedIds = presets[idx].ids.slice();
+          state.selectedIds = padIds(presets[idx].ids.slice(0, MAX_SLOTS));
           render(container);
         }
       });
     });
 
-    [0, 1, 2].forEach(function (idx) {
-      var el = container.querySelector('#vs-sel-' + idx);
-      if (el) {
+    var clearBtn = container.querySelector('#vs-clear-all');
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function () {
+        state.selectedIds = ['', '', '', ''];
+        render(container);
+      });
+    }
+
+    for (var i = 0; i < visibleCount; i++) {
+      (function (idx) {
+        var el = container.querySelector('#vs-sel-' + idx);
+        if (!el) return;
         el.addEventListener('change', function () {
-          state.selectedIds[idx] = el.value;
+          var val = el.value;
+          state.selectedIds[idx] = val;
+          if (!val) {
+            if (idx === 2 && state.selectedIds[3]) {
+              state.selectedIds[2] = state.selectedIds[3];
+              state.selectedIds[3] = '';
+            } else if ((idx === 0 || idx === 1) && (state.selectedIds[2] || state.selectedIds[3])) {
+              if (state.selectedIds[2]) {
+                state.selectedIds[idx] = state.selectedIds[2];
+                state.selectedIds[2] = state.selectedIds[3];
+                state.selectedIds[3] = '';
+              } else {
+                state.selectedIds[idx] = state.selectedIds[3];
+                state.selectedIds[3] = '';
+              }
+            }
+          }
           render(container);
         });
-      }
-    });
+      })(i);
+    }
 
     container.querySelectorAll('[data-inspect-pair]').forEach(function (btn) {
       btn.addEventListener('click', function () {

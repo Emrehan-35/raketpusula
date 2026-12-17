@@ -318,8 +318,8 @@ window.RaketPusula.UICatalog = (function () {
     if (idx !== -1) {
       state.compareIds.splice(idx, 1);
     } else {
-      if (state.compareIds.length >= 3) {
-        window.RaketPusula.App.showToast('Aynı anda en fazla 3 ekipmanı VS Arenasına gönderebilirsin.');
+      if (state.compareIds.length >= 4) {
+        window.RaketPusula.App.showToast('Aynı anda en fazla 4 ekipmanı VS Arenasına gönderebilirsin.');
         return;
       }
       state.compareIds.push(id);
@@ -347,7 +347,7 @@ window.RaketPusula.UICatalog = (function () {
     tray.classList.add('visible');
     tray.innerHTML =
       '<div class="compare-tray-items">' +
-        '<span style="font-size:0.85rem;font-weight:700;color:#FDBA74;">VS Sepeti (' + selected.length + '/3):</span>' +
+        '<span style="font-size:0.85rem;font-weight:700;color:#FDBA74;">VS Sepeti (' + selected.length + '/4):</span>' +
         selected.map(function (item) {
           return '<span class="compare-chip">' + V.escapeHtml(item.name) +
             '<button type="button" data-remove-compare="' + V.escapeHtml(item.id) + '" aria-label="Kaldır">×</button></span>';
