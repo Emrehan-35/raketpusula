@@ -415,6 +415,7 @@ window.RaketPusula.Engine = (function () {
 
     var goals = Array.isArray(input.goals) && input.goals.length ? input.goals : ['more_spin'];
     var scope = input.scope || 'rubbers_only';
+    var brandPref = input.brandPref || 'any';
     var level = input.level || 'intermediate';
     var effectiveLevel = level;
     if ((level === 'beginner' || level === 'developing') && curMaxTier >= 3) {
@@ -463,7 +464,6 @@ window.RaketPusula.Engine = (function () {
       var s = 0;
       if (b.level.indexOf(effectiveLevel) !== -1) s += 28;
       if (candTier >= curBladeTier) s += 12;
-      if (b.brand === curBlade.brand) s += 6;
 
       if (wantsSpeed) {
         s += (b.speed - curBlade.speed) > 0 && (b.speed - curBlade.speed) <= 22 ? 28 : (b.speed > curBlade.speed ? 10 : -20);
@@ -502,7 +502,19 @@ window.RaketPusula.Engine = (function () {
       if (r.level.indexOf(effectiveLevel) !== -1) s += 24;
       if (r.idealSide.indexOf(side) !== -1) s += 8;
       if (candTier >= curTier) s += 10;
-      if (r.brand === curR.brand && curTier >= 2) s += 8;
+
+      // Marka bağımsız teknik karakter ve sünger sertliği sürekliliği
+      if (r.type === curR.type) {
+        s += 4;
+      } else if (curR.type === 'chinese_tacky' && r.type === 'hybrid') {
+        s += 6;
+      } else if (curR.type === 'esn' && r.type === 'hybrid' && wantsSpin) {
+        s += 4;
+      }
+      if (!wantsLight && curR.hardnessDeg && r.hardnessDeg) {
+        var hardDiff = Math.abs(r.hardnessDeg - curR.hardnessDeg);
+        if (hardDiff <= 3.5) s += 4;
+      }
 
       if (wantsSpin) {
         s += (r.spin - curR.spin) > 0 ? 28 + (r.spin - curR.spin) * 0.6 : (r.spin === curR.spin ? 6 : -12);
@@ -547,9 +559,44 @@ window.RaketPusula.Engine = (function () {
     var validBh = replaceBh ? sortedBh.filter(function (r) { return scoreUpgradeRubber(r, 'bh', curBh) > -500; }) : [curBh];
     if (!validBh.length) validBh = sortedBh;
 
-    var candBlades = validBlades.slice(0, 8);
-    var candFh = validFh.slice(0, 8);
-    var candBh = validBh.slice(0, 8);
+    var brandFallbackUsed = false;
+    function applyBrandFilter(list, curItem, isSlotReplaced) {
+      if (!isSlotReplaced || brandPref === 'any') return list;
+      var targetBrand = brandPref === 'same' ? curItem.brand : brandPref;
+      if (!targetBrand || targetBrand === 'Hazır' || targetBrand === 'Genel') return list;
+      var matched = list.filter(function (x) { return x.brand === targetBrand; });
+      var minReq = brandPref === 'same' ? 2 : 1;
+      if (matched.length >= minReq) return matched;
+      brandFallbackUsed = true;
+      return list;
+    }
+
+    validBlades = applyBrandFilter(validBlades, curBlade, replaceBlade);
+    validFh = applyBrandFilter(validFh, curFh, replaceFh);
+    validBh = applyBrandFilter(validBh, curBh, replaceBh);
+
+    function diverseSlice(list, limit, maxPerBrand) {
+      if (brandPref !== 'any' || list.length <= limit) return list.slice(0, limit);
+      var out = [];
+      var usedIdx = {};
+      var brandCounts = {};
+      for (var d = 0; d < list.length && out.length < limit; d++) {
+        var br = list[d].brand || 'Diğer';
+        if ((brandCounts[br] || 0) < maxPerBrand) {
+          out.push(list[d]);
+          usedIdx[d] = true;
+          brandCounts[br] = (brandCounts[br] || 0) + 1;
+        }
+      }
+      for (var rIdx = 0; rIdx < list.length && out.length < limit; rIdx++) {
+        if (!usedIdx[rIdx]) out.push(list[rIdx]);
+      }
+      return out;
+    }
+
+    var candBlades = diverseSlice(validBlades, 14, 2);
+    var candFh = diverseSlice(validFh, 14, 2);
+    var candBh = diverseSlice(validBh, 14, 2);
 
     function makeCandidate(blade, fh, bh, tag, whyPrefix) {
       var m = computeComboMetrics(blade, fh, bh);
@@ -620,18 +667,49 @@ window.RaketPusula.Engine = (function () {
       return a.blade.id === b.blade.id && a.fh.id === b.fh.id && a.bh.id === b.bh.id;
     }
 
+    function pairSignatureBrand(p) {
+      var brands = [];
+      if (replaceBlade && p.blade && p.blade.brand) brands.push(p.blade.brand);
+      if (replaceFh && p.fh && p.fh.brand) brands.push(p.fh.brand);
+      if (replaceBh && p.bh && p.bh.brand && brands.indexOf(p.bh.brand) === -1) brands.push(p.bh.brand);
+      return brands.join('|');
+    }
+
+    function sharesChangedBrand(p, ref) {
+      if (!ref) return false;
+      var pSig = pairSignatureBrand(p);
+      var refSig = pairSignatureBrand(ref);
+      if (pSig && refSig && pSig === refSig) return true;
+      var pBrands = [];
+      if (replaceFh && p.fh) pBrands.push(p.fh.brand);
+      if (replaceBh && p.bh) pBrands.push(p.bh.brand);
+      if (replaceBlade && p.blade) pBrands.push(p.blade.brand);
+      var refBrands = [];
+      if (replaceFh && ref.fh) refBrands.push(ref.fh.brand);
+      if (replaceBh && ref.bh) refBrands.push(ref.bh.brand);
+      if (replaceBlade && ref.blade) refBrands.push(ref.blade.brand);
+      if (pBrands.length && refBrands.length) {
+        return pBrands.every(function (br) { return refBrands.indexOf(br) !== -1; });
+      }
+      return false;
+    }
+
     var safeSorted = safePool.slice().sort(function (a, b) {
       if (b.metrics.control !== a.metrics.control) return b.metrics.control - a.metrics.control;
       return b.pairScore - a.pairScore;
     });
-    var safe = safeSorted.find(function (p) { return !isSamePair(p, best); }) || safeSorted[0] || best;
+    var safe = (brandPref === 'any' && safeSorted.find(function (p) { return !isSamePair(p, best) && !sharesChangedBrand(p, best); })) ||
+               safeSorted.find(function (p) { return !isSamePair(p, best); }) ||
+               safeSorted[0] || best;
 
     var boldSorted = safePool.slice().sort(function (a, b) {
       var valDiff = (b.metrics.speed + b.metrics.spin) - (a.metrics.speed + a.metrics.spin);
       if (valDiff !== 0) return valDiff;
       return b.pairScore - a.pairScore;
     });
-    var bold = boldSorted.find(function (p) { return !isSamePair(p, best) && !isSamePair(p, safe); }) ||
+    var bold = (brandPref === 'any' && boldSorted.find(function (p) { return !isSamePair(p, best) && !isSamePair(p, safe) && !sharesChangedBrand(p, best) && !sharesChangedBrand(p, safe); })) ||
+               (brandPref === 'any' && boldSorted.find(function (p) { return !isSamePair(p, best) && !isSamePair(p, safe) && !sharesChangedBrand(p, best); })) ||
+               boldSorted.find(function (p) { return !isSamePair(p, best) && !isSamePair(p, safe); }) ||
                boldSorted.find(function (p) { return !isSamePair(p, best); }) ||
                boldSorted[0] || best;
 
@@ -644,7 +722,12 @@ window.RaketPusula.Engine = (function () {
     // Antrenör Tavsiyesi
     var coachAdvice = null;
     var solidWoodIds = ['yasaka-sweden-extra', 'stiga-allround-classic', 'donic-appelgren-allplay', 'butterfly-primorac', 'nittaku-acoustic', 'tibhar-stratus-pw', 'butterfly-korbel'];
-    if (budgetAdjusted && curMaxTier >= 2) {
+    if (brandFallbackUsed && brandPref !== 'any') {
+      coachAdvice = {
+        title: 'Marka Tercihi Genişletildi',
+        body: 'Seçtiğin marka tercihinde (' + (brandPref === 'same' ? 'mevcut markan' : brandPref) + ') hedeflerine veya seçtiğin özel lastik türüne uygun yeterli aday bulunmadığı için diğer markalardan en uygun alternatifler de eklendi.'
+      };
+    } else if (budgetAdjusted && curMaxTier >= 2) {
       coachAdvice = {
         title: 'Bütçe / Segment Uyum Notu',
         body: 'Mevcut ekipmanının seviyesini koruyup performansından ödün vermemek için öneriler bütçe kaydırıcının üzerinde kaldı; kaliteden düşmeyen alternatifleri aşağıda görebilir veya bütçe sınırını artırabilirsin.'

@@ -21,6 +21,7 @@ window.RaketPusula.UIUpgrade = (function () {
     currentBhId: '',
     goals: ['more_spin'],
     scope: 'rubbers_only',
+    brandPref: 'any',
     level: 'intermediate',
     budget: 5500
   };
@@ -127,6 +128,19 @@ window.RaketPusula.UIUpgrade = (function () {
     var isReady = !!(curBlade && curFh && curBh);
     var hasAnySelected = !!(state.currentBladeId || state.currentFhId || state.currentBhId);
     var result = isReady ? Engine.recommendUpgrade(state) : null;
+
+    var brandSeen = {};
+    var curatedBrands = [];
+    blades.concat(rubbers).forEach(function (x) {
+      if (!x.isNewlySynced && x.brand && !brandSeen[x.brand]) {
+        brandSeen[x.brand] = true;
+        curatedBrands.push(x.brand);
+      }
+    });
+    curatedBrands.sort();
+    var brandOptionsHtml = curatedBrands.map(function (br) {
+      return '<option value="' + V.escapeHtml(br) + '"' + (state.brandPref === br ? ' selected' : '') + '>' + V.escapeHtml(br) + '</option>';
+    }).join('');
 
     var goalsHtml = GOALS.map(function (g) {
       var active = state.goals.indexOf(g.id) !== -1 ? ' active' : '';
@@ -265,6 +279,15 @@ window.RaketPusula.UIUpgrade = (function () {
             '</div>' +
 
             '<div class="form-group">' +
+              '<label class="form-label" for="upg-brand-pref">Marka Tercihi</label>' +
+              '<select class="select-control" id="upg-brand-pref">' +
+                '<option value="any"' + (state.brandPref === 'any' ? ' selected' : '') + '>Tüm Markalar (Marka Bağımsız + Çeşitli)</option>' +
+                '<option value="same"' + (state.brandPref === 'same' ? ' selected' : '') + '>Mevcut Markamdan Devam Et</option>' +
+                '<optgroup label="Belirli Bir Marka Seç">' + brandOptionsHtml + '</optgroup>' +
+              '</select>' +
+            '</div>' +
+
+            '<div class="form-group">' +
               '<label class="form-label" for="upg-level">Şu Anki Seviyen</label>' +
               '<select class="select-control" id="upg-level">' +
                 '<option value="beginner"' + (state.level === 'beginner' ? ' selected' : '') + '>Yeni Başlayan (0–6 Ay)</option>' +
@@ -301,6 +324,7 @@ window.RaketPusula.UIUpgrade = (function () {
         state.currentBladeId = '';
         state.currentFhId = '';
         state.currentBhId = '';
+        state.brandPref = 'any';
         render(container);
       });
     }
@@ -337,6 +361,9 @@ window.RaketPusula.UIUpgrade = (function () {
 
     var scopeEl = container.querySelector('#upg-scope');
     if (scopeEl) scopeEl.addEventListener('change', function () { state.scope = scopeEl.value; render(container); });
+
+    var brandPrefEl = container.querySelector('#upg-brand-pref');
+    if (brandPrefEl) brandPrefEl.addEventListener('change', function () { state.brandPref = brandPrefEl.value; render(container); });
 
     var levelEl = container.querySelector('#upg-level');
     if (levelEl) levelEl.addEventListener('change', function () { state.level = levelEl.value; render(container); });
