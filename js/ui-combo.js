@@ -161,7 +161,7 @@ window.RaketPusula.UICombo = (function () {
       '<section class="combo-empty-state">' +
         '<span class="badge badge-sky">' + doneCount + ' / 3 Parça Seçili</span>' +
         '<h2>Raketini Kurmak İçin Parçaları Seç</h2>' +
-        '<p>Sol taraftan 1 tahta ve 2 lastik seçtiğinde gerçek katman kesit şeması, 0–100 uyum puanı, uygun seviye/oyun tarzları, artı/eksiler ve mağaza linkleri burada açılır. İstersen üstteki en popüler hazır şablonlardan biriyle de hemen başlayabilirsin.</p>' +
+        '<p>Sol taraftan 1 tahta ve 2 lastik seçtiğinde uyum puanı, katman kesiti, artı/eksiler ve mağaza linkleri burada açılır.</p>' +
         '<div class="combo-checklist">' +
           steps.map(function (s) {
             return (
@@ -328,8 +328,8 @@ window.RaketPusula.UICombo = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Raketini Tasarla &amp; Uyumunu Test Et</h1>' +
-          '<p>1 tahta ve 2 lastiği kendin seç; her lastiğin gerçek üretilen sünger kalınlıklarıyla uyum puanını, katman kesitini, artı/eksilerini ve hangi oyunlara uygun olduğunu gör.</p>' +
+          '<h1>Raketini Tasarla</h1>' +
+          '<p>1 tahta ve 2 lastiği gerçek sünger kalınlıklarıyla birleştir, uyumunu test et.</p>' +
         '</div>' +
       '</div>' +
 

@@ -129,7 +129,7 @@ window.RaketPusula.UIWizard = (function () {
       '<div class="page-banner">' +
         '<div class="container">' +
           '<h1>Raket Seçim Sihirbazı</h1>' +
-          '<p>Yeni başlayandan turnuva oyuncusuna: 6 kısa adımda seviyene, oyun tarzına ve bütçene özel tahta + forehand/backhand lastik reçeteni oluştur. Mevcut raketinden parça parça geçiş yapmak istersen <a href="#yukselt" style="text-decoration:underline;color:#FDBA74;">Raket Yükseltme Motorunu</a> kullanabilirsin.</p>' +
+          '<p>6 kısa soruda seviyene, oyun tarzına ve bütçene uygun raket önerini al.</p>' +
         '</div>' +
       '</div>' +
       '<div class="container">' +

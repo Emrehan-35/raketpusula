@@ -81,8 +81,8 @@ window.RaketPusula.UIGuides = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Masa Tenisi Ekipman Rehberi &amp; Sözlük</h1>' +
-          '<p>Tahta ve lastik seçiminin temel mantığını görselli anlatımlarla 5 dakikada kavra; yanlış efsanelere kanma.</p>' +
+          '<h1>Raketler Hakkında Her Şey</h1>' +
+          '<p>Tahta sınıfları, katmanlar, sünger kalınlıkları, salon efsaneleri ve terimler sözlüğü.</p>' +
         '</div>' +
       '</div>' +
 

@@ -89,7 +89,7 @@ window.RaketPusula.UIUpgrade = (function () {
       '<section class="combo-empty-state">' +
         '<span class="badge badge-sky">' + doneCount + ' / 3 Mevcut Parça Seçili</span>' +
         '<h2>Yükseltme Analizi İçin Mevcut Raketini Seç</h2>' +
-        '<p>Sol taraftan şu an elinde bulunan tahtayı ve iki yüzün lastiklerini seç; gelişim hedeflerini belirle. Eğer hazır raketin veya modelini bilmediğin bir kurulumun varsa açılır listedeki <strong>“Genel / Hazır Raket”</strong> grubunu seçebilirsin.</p>' +
+        '<p>Sol taraftan mevcut tahta ve lastiklerini seç; hazırsa “Genel / Hazır Raket” grubunu kullanabilirsin.</p>' +
         '<div class="combo-checklist">' +
           steps.map(function (s) {
             return (
@@ -225,8 +225,8 @@ window.RaketPusula.UIUpgrade = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Raketimi Yükseltiyorum (Geçiş Motoru)</h1>' +
-          '<p>Elindeki mevcut tahta ve lastikleri seç; oyununda neyi geliştirmek istediğini işaretle, gereksiz parça değiştirmeden en doğru yükseltmeyi hesaplayalım.</p>' +
+          '<h1>Raketimi Yükseltiyorum</h1>' +
+          '<p>Mevcut raketini seç, geliştirmek istediğin yönü işaretle.</p>' +
         '</div>' +
       '</div>' +
 

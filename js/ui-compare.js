@@ -252,7 +252,7 @@ window.RaketPusula.UICompare = (function () {
         '<div class="vs-empty-state">' +
           '<span class="badge badge-sky">Karşılaştırma Hazır</span>' +
           '<h3>Başlamak İçin Yukarıdan 2 ' + noun + ' Seç</h3>' +
-          '<p>İlk 2 ' + nounLower + ' modelini seçtiğinde kafa kafaya analiz başlar ve 3. seçenek kutusu otomatik açılır; 3. modeli seçtiğinde ise 4. seçenek eklenir. Dilersen üstteki popüler eşleşmelerden tek tıkla da yükleyebilirsin.</p>' +
+          '<p>İlk 2 modeli seçtiğinde analiz başlar; 3. ve 4. kutular sırayla açılır.</p>' +
         '</div>';
     } else if (items.length === 1) {
       comparisonBodyHtml =
@@ -261,7 +261,7 @@ window.RaketPusula.UICompare = (function () {
           '<div class="vs-placeholder-card">' +
             '<span class="badge badge-amber">1 / 2 Hazır</span>' +
             '<h3>2. Seçenek Bekleniyor</h3>' +
-            '<p>Yukarıdaki diğer kutudan bir ' + nounLower + ' daha seçtiğinde resmi veriler, Revspin/forum puanları ve kafa kafaya fark analizi burada açılır; ayrıca 3. seçenek kutusu da belirir.</p>' +
+            '<p>Bir ' + nounLower + ' daha seçtiğinde yan yana analiz burada açılır.</p>' +
           '</div>' +
         '</div>';
     } else {
@@ -276,7 +276,7 @@ window.RaketPusula.UICompare = (function () {
       '<div class="page-banner">' +
         '<div class="container">' +
           '<h1>Karşılaştırma Arenası (VS)</h1>' +
-          '<p>Aklındaki 2, 3 veya 4 tahtayı ya da lastiği seç; resmi üretici verilerini, Revspin/forum puanlarını ve antrenör eşleşmelerini yan yana kıyasla.</p>' +
+          '<p>2–4 tahta veya lastiği seçip verileri yan yana kıyasla.</p>' +
         '</div>' +
       '</div>' +
 

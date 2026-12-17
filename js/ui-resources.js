@@ -105,8 +105,8 @@ window.RaketPusula.UIResources = (function () {
     container.innerHTML =
       '<div class="page-banner">' +
         '<div class="container">' +
-          '<h1>Güvenilir Mağazalar, Forumlar &amp; Resmi Kaynaklar</h1>' +
-          '<p>Türkiye’de en çok tercih edilen 3 güvenilir masa tenisi mağazasında hangi ürünün gerçekten satıldığını kontrol et; forum, inceleme ve federasyon kaynaklarına tek yerden ulaş.</p>' +
+          '<h1>Mağazalar &amp; Kaynaklar</h1>' +
+          '<p>Güvenilir 3 Türkiye mağazası, forumlar ve resmi üretici bağlantıları.</p>' +
         '</div>' +
       '</div>' +
 

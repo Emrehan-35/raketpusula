@@ -161,23 +161,6 @@ main#app-root {
   color: var(--color-amber-hover);
 }
 
-.nav-link-featured {
-  background-color: var(--color-emerald-soft);
-  color: var(--color-emerald);
-  border: 1px solid var(--color-emerald-border);
-}
-
-.nav-link-featured:hover {
-  background-color: #D1FAE5;
-  color: #065F46;
-}
-
-.nav-link-featured.active {
-  background-color: var(--color-amber-soft);
-  color: var(--color-amber-hover);
-  border-color: var(--color-amber-border);
-}
-
 .nav-actions {
   display: flex;
   align-items: center;
@@ -378,86 +361,44 @@ main#app-root {
 
 /* Sayfa Başlık Şeridi */
 .page-banner {
-  background: linear-gradient(135deg, var(--color-navy) 0%, #162B4D 100%);
-  color: #FFFFFF;
-  padding: var(--space-8) 0;
-  margin-bottom: var(--space-8);
-  position: relative;
-  overflow: hidden;
-}
-
-.page-banner::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
-                    linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
-  background-size: 40px 40px;
-  pointer-events: none;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-slate-deep);
+  padding: var(--space-6) 0;
+  margin-bottom: var(--space-6);
 }
 
 .page-banner .container {
   position: relative;
-  z-index: 1;
 }
 
 .page-banner h1 {
-  color: #FFFFFF;
-  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  color: var(--color-navy);
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
 }
 
 .page-banner p {
-  color: #CBD5E1;
-  margin-top: var(--space-2);
+  color: var(--color-slate-muted);
+  margin-top: 6px;
+  font-size: 0.94rem;
   max-width: 66ch;
 }
 
 /* ==========================================================================
-   Ana Sayfa (Hero, İstatistikler, 3 Hata, 4 Modül)
+   Ana Sayfa (Sade, Aydınlık ve Odaklı)
    ========================================================================== */
 .hero {
-  background: linear-gradient(145deg, #0B1629 0%, var(--color-navy) 55%, #1A3358 100%);
-  color: #FFFFFF;
-  padding: var(--space-12) 0 var(--space-12);
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-court-bg {
-  position: absolute;
-  inset: 0;
-  opacity: 0.14;
-  pointer-events: none;
-}
-
-.hero-grid {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: var(--space-8);
-  align-items: center;
-}
-
-.hero-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border-radius: var(--radius-pill);
-  background: rgba(249, 115, 22, 0.16);
-  border: 1px solid rgba(249, 115, 22, 0.4);
-  color: #FDBA74;
-  font-size: 0.82rem;
-  font-weight: 700;
-  margin-bottom: var(--space-4);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-slate-deep);
+  padding: var(--space-10) 0 var(--space-10);
 }
 
 .hero h1 {
-  color: #FFFFFF;
-  font-size: clamp(2rem, 4.2vw, 3rem);
+  color: var(--color-navy);
+  font-size: clamp(1.75rem, 3.4vw, 2.45rem);
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.18;
 }
 
 .hero h1 .highlight {
@@ -465,10 +406,10 @@ main#app-root {
 }
 
 .hero-desc {
-  margin-top: var(--space-4);
-  color: #CBD5E1;
-  font-size: 1.08rem;
-  max-width: 56ch;
+  margin-top: var(--space-3);
+  color: var(--color-slate-muted);
+  font-size: 1.02rem;
+  max-width: 60ch;
 }
 
 .hero-cta-row {
@@ -1591,10 +1532,11 @@ main#app-root {
    Alt Bilgi (Footer)
    ========================================================================== */
 .site-footer {
-  background: var(--color-navy);
-  color: #CBD5E1;
-  padding: var(--space-8) 0;
-  font-size: 0.88rem;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-slate-muted);
+  padding: var(--space-6) 0;
+  font-size: 0.86rem;
 }
 
 .footer-inner {
@@ -1715,42 +1657,58 @@ main#app-root {
    ========================================================================== */
 .pillar-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-5);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
   margin-top: var(--space-8);
 }
 
 .pillar-card {
-  background: var(--color-surface);
+  background: var(--color-bg-canvas);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-xl);
-  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--space-2);
   color: var(--color-slate-deep);
-  box-shadow: var(--shadow-md);
-  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
 }
 
 .pillar-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--color-amber);
-  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+  background: var(--color-surface);
+  border-color: var(--color-navy);
+  box-shadow: var(--shadow-sm);
 }
 
-.pillar-card.mission-1 { border-top: 5px solid var(--color-emerald); }
-.pillar-card.mission-2 { border-top: 5px solid var(--color-amber); }
-.pillar-card.mission-3 { border-top: 5px solid var(--color-sky); }
+.pillar-card.mission-1 { border-top: 3px solid var(--color-emerald); }
+.pillar-card.mission-2 { border-top: 3px solid var(--color-amber); }
+.pillar-card.mission-3 { border-top: 3px solid var(--color-sky); }
+.pillar-card.mission-4 { border-top: 3px solid var(--color-navy); }
 
 .pillar-card h3 {
-  font-size: 1.2rem;
+  font-size: 1.08rem;
 }
 
 .pillar-card p {
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   color: var(--color-slate-muted);
   flex: 1;
+}
+
+.pillar-cta {
+  font-family: var(--font-heading);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-amber-hover);
+  margin-top: 4px;
+}
+
+.home-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
 }
 
 .layers-strip {
@@ -2042,8 +2000,13 @@ main#app-root {
   }
 }
 
+@media (max-width: 1024px) {
+  .pillar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 960px) {
-  .pillar-grid,
   .layers-strip,
   .upgrade-layout,
   .vs-columns.cols-3,
@@ -2053,10 +2016,17 @@ main#app-root {
 }
 
 @media (max-width: 768px) {
+  .home-tools-grid,
   .vs-columns.cols-2,
   .vs-columns.cols-4,
   .vs-selector-bar.slots-2,
   .vs-selector-bar.slots-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .pillar-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -2111,7 +2081,7 @@ main#app-root {
 
 .multi-search-card {
   background: var(--color-surface);
-  border: 2px solid var(--color-navy);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
   padding: var(--space-6);
   box-shadow: var(--shadow-sm);
@@ -2493,79 +2463,6 @@ main#app-root {
   text-align: center;
   font-size: 0.86rem;
   color: var(--color-slate-muted);
-}
-
-/* ==========================================================================
-   Ana Sayfa Rehber Vitrini (Guide Spotlight)
-   ========================================================================== */
-.guide-spotlight-section {
-  background: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
-  padding: var(--space-10) 0;
-  margin-top: 0;
-}
-
-.guide-spotlight-header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: var(--space-4);
-  margin-bottom: var(--space-6);
-}
-
-.guide-spotlight-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-4);
-}
-
-.guide-spotlight-card {
-  text-align: left;
-  background: var(--color-bg-canvas);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-5);
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
-  cursor: pointer;
-  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
-}
-
-.guide-spotlight-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-navy);
-  box-shadow: var(--shadow-md);
-}
-
-.guide-spotlight-card h3 {
-  font-size: 1.05rem;
-}
-
-.guide-spotlight-card p {
-  font-size: 0.88rem;
-  color: var(--color-slate-muted);
-  flex: 1;
-}
-
-.guide-spot-cta {
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: var(--color-amber-hover);
-}
-
-@media (max-width: 960px) {
-  .guide-spotlight-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 640px) {
-  .guide-spotlight-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 
