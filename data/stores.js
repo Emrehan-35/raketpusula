@@ -69,7 +69,7 @@ window.RaketPusula.Stores = (function () {
       url: 'https://revspin.net',
       desc: 'Dünyanın en büyük ekipman inceleme veritabanı. Binlerce oyuncunun Hız, Spin, Kontrol ve Sertlik puan ortalamaları.',
       searchBuilder: function (q) {
-        return 'https://revspin.net/search/?q=' + encodeURIComponent(q);
+        return buildRevspinSearchUrl(q);
       }
     },
     {
@@ -122,23 +122,40 @@ window.RaketPusula.Stores = (function () {
     });
   }
 
+  function buildRevspinSearchUrl(query) {
+    return 'https://revspin.net/search.php?q=' + encodeURIComponent(query) + '&cx=002787641644311981793:bb2nbpwlnz0&cof=FORID:10&ie=UTF-8';
+  }
+
+  function cleanReviewQuery(item) {
+    var raw = item && item.name ? String(item.name) : '';
+    var cleaned = raw
+      .replace(/masa\s*tenisi/gi, ' ')
+      .replace(/raket\s*tahtas[ıiİ]/gi, ' ')
+      .replace(/raket\s*lasti[ğg]i/gi, ' ')
+      .replace(/\b(tahtas[ıiİ]|lasti[ğg]i|dolu\s*sap)\b/gi, ' ')
+      .replace(/\([^)]*sap[^)]*\)/gi, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    return cleaned || raw;
+  }
+
   function getProductReviewLinks(item) {
-    var name = item && item.name ? item.name : '';
+    var q = cleanReviewQuery(item);
     return [
       {
         id: 'revspin',
         name: 'Revspin Yorumları',
-        url: 'https://revspin.net/search/?q=' + encodeURIComponent(name)
+        url: buildRevspinSearchUrl(q)
       },
       {
         id: 'forum',
         name: 'masatenisi.org Forum',
-        url: 'https://www.masatenisi.org/forums/search/?q=' + encodeURIComponent(name)
+        url: 'https://www.masatenisi.org/forums/search/?q=' + encodeURIComponent(q)
       },
       {
         id: 'youtube',
         name: 'YouTube Test',
-        url: 'https://www.youtube.com/results?search_query=' + encodeURIComponent(name + ' table tennis review')
+        url: 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q + ' table tennis review')
       }
     ];
   }
