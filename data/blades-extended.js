@@ -149,8 +149,8 @@
     }),
     b({
       id: 'butterfly-diode-v', name: 'Butterfly Diode V', brand: 'Butterfly',
-      speedClass: 'DEF', composition: '5_wood', compositionLabel: '5 Katman Geniş Savunma Ağacı',
-      weightG: 90, thicknessMm: 5.7, speed: 54, control: 94, feel: 91, hardness: 'Orta-Yumuşak',
+      speedClass: 'DEF', composition: '5_wood', compositionLabel: '5 Katman Geniş Savunma Ağacı', plies: 5,
+      weightG: 95, thicknessMm: 5.7, speed: 54, control: 94, feel: 91, hardness: 'Orta-Yumuşak',
       level: ['developing', 'intermediate', 'advanced'], styles: ['defensive', 'control_block'], handles: ['FL', 'ST'], priceTry: 4950,
       summary: 'Joo Sae Hyuk çizgisinde modern kesme ve karşı-atak savunma tahtası.',
       pros: ['Geniş kafa ile yüksek kesme kontrolü', 'Forehand ile ani atak çıkarmaya yetecek sertlik'],
@@ -207,9 +207,9 @@
     }),
     b({
       id: 'tibhar-samsonov-alpha', name: 'Tibhar Samsonov Alpha', brand: 'Tibhar',
-      speedClass: 'ALL+', composition: '5_wood', compositionLabel: '5 Katman Doğal Ağaç',
-      weightG: 83, thicknessMm: 5.7, speed: 71, control: 89, feel: 90, hardness: 'Orta-Yumuşak',
-      level: ['beginner', 'developing', 'intermediate'], styles: ['allround', 'control_block', 'off_spin'], handles: ['FL', 'ST', 'AN'], priceTry: 2150,
+      speedClass: 'OFF-', composition: '5_wood', compositionLabel: '5 Katman Doğal Ağaç',
+      weightG: 84, thicknessMm: 5.7, speed: 77, control: 86, feel: 89, hardness: 'Orta',
+      level: ['developing', 'intermediate'], styles: ['allround', 'control_block', 'off_spin'], handles: ['FL', 'ST', 'AN'], priceTry: 2150,
       summary: 'Kompakt kafa boyutu ve hafif gövdesiyle hızlı el hareketlerini kolaylaştıran klasik kontrol-hücum tahtası.',
       pros: ['Hafif ve çok dengeli kafa ağırlığı', 'Yumuşak top hissi ve kolay blok', 'Ekonomik Avrupa tahtası'],
       cons: ['Uzak mesafe rallilerde gücü sınırlıdır'],
@@ -265,8 +265,8 @@
     // --- XIOM (4) ---
     b({
       id: 'xiom-offensive-s', name: 'Xiom Offensive S', brand: 'Xiom',
-      speedClass: 'OFF-', composition: '5_wood', compositionLabel: '5 Katman Doğal Ağaç (Limba Dış)',
-      weightG: 86, thicknessMm: 6.1, speed: 79, control: 84, feel: 88, hardness: 'Orta',
+      speedClass: 'OFF', composition: '5_wood', compositionLabel: '5 Katman Doğal Ağaç (Limba Dış)',
+      weightG: 86, thicknessMm: 6.1, speed: 83, control: 81, feel: 87, hardness: 'Orta',
       level: ['developing', 'intermediate'], styles: ['off_spin', 'allround'], handles: ['FL', 'ST'], priceTry: 2450,
       summary: 'Türkiye’deki kulüp oyuncularının en çok tercih ettiği fiyat/performans 5 katman hücum tahtalarından.',
       pros: ['Korbel karakterinde ama daha uygun fiyatlı', 'Vega serisi lastiklerle fabrika uyumu', 'Yumuşak ve net spin hissi'],
@@ -423,8 +423,8 @@
     }),
     b({
       id: 'donic-persson-powerplay', name: 'Donic Persson Powerplay', brand: 'Donic',
-      speedClass: 'OFF-', composition: '7_wood', compositionLabel: '7 Katman (Foil / Ağaç)',
-      weightG: 88, thicknessMm: 6.2, speed: 80, control: 84, feel: 85, hardness: 'Orta',
+      speedClass: 'OFF', composition: '7_wood', compositionLabel: '7 Katman (Foil / Ağaç)', plies: 7,
+      weightG: 86, thicknessMm: 6.2, speed: 83, control: 81, feel: 85, hardness: 'Orta',
       level: ['developing', 'intermediate'], styles: ['off_speed', 'control_block', 'allround'], handles: ['FL', 'ST', 'AN'], priceTry: 2300,
       summary: 'İçindeki özel sert kâğıt katmanı sayesinde bloklarda ve düz şutlarda çok yüksek netlik sunan 7 katman klasik.',
       pros: ['Mükemmel blok kararlılığı ve doğrusal hız', 'Ekonomik fiyatlı İsveç üretimi'],

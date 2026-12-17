@@ -1,6 +1,6 @@
 /* ==========================================================================
    RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
-   Güncelleme: 2026-12-17 | Toplam Kayıt: 1000
+   Güncelleme: 2026-12-17 | Toplam Kayıt: 1000 | Doğrulanmış Teknik Özellikli: 992
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
@@ -24,7 +24,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5640,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-gauzy-hl-co-off"
+                      "url":  "https://www.masatenisi.com/andro-gauzy-hl-co-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Kevlar carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-gauzy-sl-off",
@@ -35,7 +49,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8760,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-gauzy-sl-off"
+                      "url":  "https://www.masatenisi.com/andro-gauzy-sl-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  92,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-inizio-off",
@@ -46,7 +73,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2160,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-inizio-off"
+                      "url":  "https://www.masatenisi.com/andro-inizio-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-kanter-co-off",
@@ -57,7 +94,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-kanter-co-off"
+                      "url":  "https://www.masatenisi.com/andro-kanter-co-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  68,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-kanter-fo-all-s",
@@ -68,7 +119,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5400,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-kanter-fo-alls"
+                      "url":  "https://www.masatenisi.com/andro-kanter-fo-alls",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  70,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-kanter-fo-off",
@@ -79,7 +144,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5400,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-kanter-fo-off"
+                      "url":  "https://www.masatenisi.com/andro-kanter-fo-off",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  68,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-novacell-all-s",
@@ -90,7 +169,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-novacell-all/s"
+                      "url":  "https://www.masatenisi.com/andro-novacell-all/s",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-novacell-off-s",
@@ -101,7 +194,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3720,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-novacell-off/s"
+                      "url":  "https://www.masatenisi.com/andro-novacell-off/s",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-timber-5-all-black",
@@ -112,7 +219,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-timber-5-all-black"
+                      "url":  "https://www.masatenisi.com/andro-timber-5-all-black",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  83,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-timber-5-def",
@@ -123,7 +244,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3588,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-timber-5-def"
+                      "url":  "https://www.masatenisi.com/andro-timber-5-def",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  79,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-timber-5-off",
@@ -134,7 +265,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3180,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-timber-5-off"
+                      "url":  "https://www.masatenisi.com/andro-timber-5-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  83,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-timber-7-off",
@@ -145,7 +290,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-timber-7-off"
+                      "url":  "https://www.masatenisi.com/andro-timber-7-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-timber-7-off-s",
@@ -156,7 +315,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-timber-7-offs"
+                      "url":  "https://www.masatenisi.com/andro-timber-7-offs",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-tp-ligna-all",
@@ -167,7 +340,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  7560,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-tp-ligna-all"
+                      "url":  "https://www.masatenisi.com/andro-tp-ligna-all",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-tp-ligna-ci-off",
@@ -178,7 +364,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10500,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-tp-ligna-ci-off"
+                      "url":  "https://www.masatenisi.com/andro-tp-ligna-ci-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-tp-ligna-co-off",
@@ -189,7 +388,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-tp-ligna-co-off"
+                      "url":  "https://www.masatenisi.com/andro-tp-ligna-co-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-tp-ligna-def",
@@ -200,7 +412,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  9000,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-tp-ligna-def"
+                      "url":  "https://www.masatenisi.com/andro-tp-ligna-def",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-treiber-ci-off",
@@ -211,7 +433,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6840,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-treiber-ci-off"
+                      "url":  "https://www.masatenisi.com/andro-treiber-ci-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Kevlar carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-treiber-co-off-s",
@@ -222,7 +457,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6840,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-treiber-co-offs"
+                      "url":  "https://www.masatenisi.com/andro-treiber-co-offs",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Kevlar carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-treiber-fi-off",
@@ -233,7 +482,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-treiber-fi-off"
+                      "url":  "https://www.masatenisi.com/andro-treiber-fi-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon/Fiber",
+                                    "katmanRaw":  "5+2 Texalium",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-andro-treiber-fo-off-s",
@@ -244,7 +507,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-treiber-fo-off/s"
+                      "url":  "https://www.masatenisi.com/andro-treiber-fo-off/s",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5+2 Texalium",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-apolonia-zlc",
@@ -255,7 +532,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  25080,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-apolonia-zlc"
+                      "url":  "https://www.masatenisi.com/butterfly-apolonia-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-balsa-carbo-x7",
@@ -266,7 +557,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-balsa-carbo-x7"
+                      "url":  "https://www.masatenisi.com/butterfly-balsa-carbo-x7",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  82,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-balsa-carbon-x5",
@@ -277,7 +581,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4920,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-balsa-carbon-x5"
+                      "url":  "https://www.masatenisi.com/butterfly-balsa-carbon-x5",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  80,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-boll-forte-iii",
@@ -288,7 +606,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5028,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-boll-forte-iii"
+                      "url":  "https://www.masatenisi.com/butterfly-boll-forte-iii",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-boll-fortissimo",
@@ -299,7 +627,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5580,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-boll-fortissimo"
+                      "url":  "https://www.masatenisi.com/butterfly-boll-fortissimo",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-boll-mezzoforte",
@@ -310,7 +652,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4620,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-boll-mezzoforte"
+                      "url":  "https://www.masatenisi.com/butterfly-boll-mezzoforte",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-diode-v",
@@ -321,7 +677,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8040,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/butterfly-diode-v-"
+                      "url":  "https://www.masatenisi.com/butterfly-diode-v-",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  95,
+                                    "hardness":  "Orta",
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-fan-zhendong-alc",
@@ -332,7 +698,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  19188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-fan-zhandong-alc"
+                      "url":  "https://www.masatenisi.com/butterfly-fan-zhandong-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 ALC Carbon",
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-fan-zhendong-super-alc",
@@ -343,7 +721,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  21120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-fan-zhendong-super-alc"
+                      "url":  "https://www.masatenisi.com/butterfly-fan-zhendong-super-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Super ALC",
+                                    "katmanRaw":  "5+2 Süper ALC",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-fan-zhendong-super-zlc",
@@ -354,7 +745,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  35400,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-fan-zhendong-super-zlc"
+                      "url":  "https://www.masatenisi.com/butterfly-fan-zhendong-super-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Super ZLC",
+                                    "katmanRaw":  "5+2 Süper ZLC",
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-fan-zhendong-zlc",
@@ -365,7 +768,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  24180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-fan-zhendong-zlc"
+                      "url":  "https://www.masatenisi.com/butterfly-fan-zhendong-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 ZL Carbon",
+                                    "weightG":  86,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-franziska-innerforce-zlc",
@@ -376,7 +792,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  25188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-franziska-innerforce-zlc"
+                      "url":  "https://www.masatenisi.com/butterfly-franziska-innerforce-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ZLC Karbon",
+                                    "katmanRaw":  "5+2 Zylon carbon",
+                                    "weightG":  88,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-freitas-alc",
@@ -387,7 +816,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  18180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-freitas-alc"
+                      "url":  "https://www.masatenisi.com/butterfly-freitas-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-hadraw-5",
@@ -398,7 +841,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8040,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-hadraw-5"
+                      "url":  "https://www.masatenisi.com/butterfly-hadraw-5",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  87,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-harimoto-innerforce-alc",
@@ -409,7 +865,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  17988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-harimoto-innerforce-alc1"
+                      "url":  "https://www.masatenisi.com/butterfly-harimoto-innerforce-alc1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-harimoto-innerforce-super-al",
@@ -420,7 +889,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  21120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-harimoto-innerforce-super-alc1"
+                      "url":  "https://www.masatenisi.com/butterfly-harimoto-innerforce-super-alc1",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-harimoto-innerforce-super-zl",
@@ -431,7 +906,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  35400,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/harimoto-su"
+                      "url":  "https://www.masatenisi.com/harimoto-su",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ZLC Karbon",
+                                    "katmanRaw":  "5+2 Zylon carbon",
+                                    "weightG":  90,
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-harimoto-innerforce-zlc",
@@ -442,7 +930,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  26388,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-harimoto-innerforce-zlc"
+                      "url":  "https://www.masatenisi.com/butterfly-harimoto-innerforce-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ZLC Karbon",
+                                    "katmanRaw":  "5+2 Zylon carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-innerforce-layer-alc",
@@ -453,7 +954,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  15120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-innerforce-layer-alc"
+                      "url":  "https://www.masatenisi.com/butterfly-innerforce-layer-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-innerforce-layer-alc-penhold",
@@ -464,7 +979,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  15120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-innerforce-layer-alc-penhold"
+                      "url":  "https://www.masatenisi.com/butterfly-innerforce-layer-alc-penhold",
+                      "specs":  {
+                                    "handles":  ["PEN"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-innerforce-layer-zlc",
@@ -475,7 +993,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  22200,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-innerforce-layer-zlc"
+                      "url":  "https://www.masatenisi.com/butterfly-innerforce-layer-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ZLC Karbon",
+                                    "katmanRaw":  "5+2 Zylon carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-innershield-layer-zlf",
@@ -486,7 +1018,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  17988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-innershield-layer-zlf"
+                      "url":  "https://www.masatenisi.com/butterfly-innershield-layer-zlf",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Fiber carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-jun-mizutani",
@@ -497,7 +1042,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  23988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-"
+                      "url":  "https://www.masatenisi.com/butterfly-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ZLC Karbon",
+                                    "katmanRaw":  "5+2 Zylon carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-jun-mizutani-super-zlc",
@@ -508,7 +1067,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  35400,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-jun-mizutani-super-zlc"
+                      "url":  "https://www.masatenisi.com/butterfly-jun-mizutani-super-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Super carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-lin-yun-ju-super-zlc",
@@ -519,7 +1092,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  35160,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-lin-yun-ju-super-zlc"
+                      "url":  "https://www.masatenisi.com/butterfly-lin-yun-ju-super-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Super ALC",
+                                    "katmanRaw":  "5+2 Süper ALC",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-ovtcharov-innerforce-alc",
@@ -530,7 +1116,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  18180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-ovtcharov-innerforce-alc"
+                      "url":  "https://www.masatenisi.com/butterfly-ovtcharov-innerforce-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-petr-korbel",
@@ -541,7 +1140,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-petr-korbel"
+                      "url":  "https://www.masatenisi.com/butterfly-petr-korbel",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-petr-korbel-japan",
@@ -552,7 +1165,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8640,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/butterfly-petr-korbel-japan"
+                      "url":  "https://www.masatenisi.com/butterfly-petr-korbel-japan",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-petr-korbel-sk7",
@@ -563,7 +1182,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8100,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/butterfly-petr-korbel-sk7"
+                      "url":  "https://www.masatenisi.com/butterfly-petr-korbel-sk7",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  92,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-primorac-off",
@@ -574,7 +1206,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/butterfly-11"
+                      "url":  "https://www.masatenisi.com/butterfly-11",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  84,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-sk-carbon",
@@ -585,7 +1231,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10080,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-sk-carbon"
+                      "url":  "https://www.masatenisi.com/butterfly-sk-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  78,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-tamca-primorac-carbon",
@@ -596,7 +1255,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-13"
+                      "url":  "https://www.masatenisi.com/butterfly-13",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  92,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-timo-boll-30th-anniversary-e",
@@ -607,7 +1279,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  40200,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-timo-boll-30th-anniversary-edition"
+                      "url":  "https://www.masatenisi.com/butterfly-timo-boll-30th-anniversary-edition",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-timo-boll-alc",
@@ -618,7 +1303,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  17160,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-15"
+                      "url":  "https://www.masatenisi.com/butterfly-15",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-timo-boll-caf-off",
@@ -629,7 +1328,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10080,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-timo-boll-caf-off"
+                      "url":  "https://www.masatenisi.com/butterfly-timo-boll-caf-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-timo-boll-tj",
@@ -640,7 +1349,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10080,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/butterfly-timo-boll-tj"
+                      "url":  "https://www.masatenisi.com/butterfly-timo-boll-tj",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Tamca Karbon",
+                                    "katmanRaw":  "5+2 Tamca carbon",
+                                    "weightG":  82,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-timo-boll-zlc",
@@ -651,7 +1374,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  19188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-20"
+                      "url":  "https://www.masatenisi.com/butterfly-20",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ZLC Karbon",
+                                    "katmanRaw":  "5+2 Zylon carbon",
+                                    "weightG":  87,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-viscaria",
@@ -662,7 +1399,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  17100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly9"
+                      "url":  "https://www.masatenisi.com/butterfly9",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-viscaria-super-alc",
@@ -673,7 +1423,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  21120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-viscaria-super-alc"
+                      "url":  "https://www.masatenisi.com/butterfly-viscaria-super-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-butterfly-viscaria-super-alc-penhold",
@@ -684,7 +1447,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  21120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-viscaria-super-alc-penhold"
+                      "url":  "https://www.masatenisi.com/butterfly-viscaria-super-alc-penhold",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  ["PEN"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-cw-c-carbon",
@@ -695,7 +1468,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1860,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-cw-c-carbon"
+                      "url":  "https://www.masatenisi.com/dhs-cw-c-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-dipper-rosewood",
@@ -706,7 +1489,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-dipper-rosewood"
+                      "url":  "https://www.masatenisi.com/dhs-dipper-rosewood",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-fang-bo-7",
@@ -717,7 +1510,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4200,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-"
+                      "url":  "https://www.masatenisi.com/dhs-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  87,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-fang-bo-carbon",
@@ -728,7 +1531,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5400,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-fang-bo-carbon"
+                      "url":  "https://www.masatenisi.com/dhs-fang-bo-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-fang-bo-carbon-ch-pen",
@@ -739,7 +1552,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5400,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-fang-bo-carbon-ch.pen"
+                      "url":  "https://www.masatenisi.com/dhs-fang-bo-carbon-ch.pen",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["PEN"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-hurricane-long-5",
@@ -750,7 +1573,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  22800,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-long-5"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-long-5",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-pg7",
@@ -761,7 +1594,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2820,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-1"
+                      "url":  "https://www.masatenisi.com/dhs-1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-pg7-penhold",
@@ -772,7 +1618,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2820,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-pg7-penhold"
+                      "url":  "https://www.masatenisi.com/dhs-pg7-penhold",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  82,
+                                    "handles":  ["PEN"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-w1030",
@@ -783,7 +1638,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1068,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-w1030"
+                      "url":  "https://www.masatenisi.com/dhs-w1030",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dhs-w3010",
@@ -794,7 +1659,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1068,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-w3010"
+                      "url":  "https://www.masatenisi.com/dhs-w3010",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-alligator-combi",
@@ -805,7 +1680,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/Donic-Alligator-Combi1"
+                      "url":  "https://www.masatenisi.com/Donic-Alligator-Combi1",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-appelgren-exclusive-ar",
@@ -816,7 +1701,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2250,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/Donic-Appelgreen-Exclusive-AR"
+                      "url":  "https://www.masatenisi.com/Donic-Appelgreen-Exclusive-AR",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-balsa-carbo-certran-fibre",
@@ -827,7 +1722,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4914,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-balsa-carbo-certran-fibre"
+                      "url":  "https://www.masatenisi.com/donic-balsa-carbo-certran-fibre",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Fiberglass carbon",
+                                    "weightG":  75,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-balsa-carbo-fibre",
@@ -838,7 +1746,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4914,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/Donic-Balsa-Carbo-Fibre"
+                      "url":  "https://www.masatenisi.com/Donic-Balsa-Carbo-Fibre",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-balsa-carbo-fleece",
@@ -849,7 +1770,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4914,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/Donic-Balsa-Carbo-Fleece"
+                      "url":  "https://www.masatenisi.com/Donic-Balsa-Carbo-Fleece",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  75,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-baum-espirit",
@@ -860,7 +1794,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-"
+                      "url":  "https://www.masatenisi.com/donic-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Aramid carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-black-devil",
@@ -871,7 +1815,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-black-devil"
+                      "url":  "https://www.masatenisi.com/donic-black-devil",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  80,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-cayman",
@@ -882,7 +1840,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/DONIC-CAYMAN"
+                      "url":  "https://www.masatenisi.com/DONIC-CAYMAN",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  70,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-original-carbo-speed",
@@ -893,7 +1865,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-original-carbo-speed"
+                      "url":  "https://www.masatenisi.com/donic-original-carbo-speed",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-original-senso-carbon",
@@ -904,7 +1889,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4320,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-original-senso-carbon"
+                      "url":  "https://www.masatenisi.com/donic-original-senso-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-original-true-carbon-inner",
@@ -915,7 +1910,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4752,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-original-true-carbon-inner"
+                      "url":  "https://www.masatenisi.com/donic-original-true-carbon-inner",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Aramid carbon",
+                                    "weightG":  84,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-orijinal-true-carbon",
@@ -926,7 +1934,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  7170,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-orijinal-true-carbon"
+                      "url":  "https://www.masatenisi.com/donic-orijinal-true-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-ovtcharov-dotec-all",
@@ -937,7 +1955,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/Donic-Ovtcharov-Dotec-ALL"
+                      "url":  "https://www.masatenisi.com/Donic-Ovtcharov-Dotec-ALL",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Orta"
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-ovtcharov-dotec-off",
@@ -948,7 +1975,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/Donic-Ovtcharov-Dotec-Off"
+                      "url":  "https://www.masatenisi.com/Donic-Ovtcharov-Dotec-Off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Orta"
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-persson-exclusive-off",
@@ -959,7 +1995,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2250,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-5"
+                      "url":  "https://www.masatenisi.com/donic-5",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-persson-seven",
@@ -970,7 +2016,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic65554"
+                      "url":  "https://www.masatenisi.com/donic65554",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-waldner-exclusive-ar",
@@ -981,7 +2037,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2250,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-6"
+                      "url":  "https://www.masatenisi.com/donic-6",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-waldner-legend-carbon",
@@ -992,7 +2058,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4200,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-7"
+                      "url":  "https://www.masatenisi.com/donic-7",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-waldner-offensive",
@@ -1003,7 +2079,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/Donic-Waldner-Offensive"
+                      "url":  "https://www.masatenisi.com/Donic-Waldner-Offensive",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-donic-waldner-ultra-senso-carbon",
@@ -1014,7 +2103,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5190,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-9"
+                      "url":  "https://www.masatenisi.com/donic-9",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-barricade-def",
@@ -1025,7 +2124,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5100,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr-neubauer6"
+                      "url":  "https://www.masatenisi.com/dr-neubauer6",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-bulldog",
@@ -1036,7 +2147,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5100,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr-neubauer5"
+                      "url":  "https://www.masatenisi.com/dr-neubauer5",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  68,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-firewall-plus",
@@ -1047,7 +2171,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr-neubauer-"
+                      "url":  "https://www.masatenisi.com/dr-neubauer-",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  65,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-grand-master",
@@ -1058,7 +2195,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4380,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-grand-master"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-grand-master",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  68,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-high-tech-cypress-carbon",
@@ -1069,7 +2219,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-high-tech-cypress-carbon"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-high-tech-cypress-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  74,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-jackpot",
@@ -1080,7 +2243,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4380,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr-neubauer-1"
+                      "url":  "https://www.masatenisi.com/dr-neubauer-1",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-kung-fu",
@@ -1091,7 +2267,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5100,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr-neubauer7"
+                      "url":  "https://www.masatenisi.com/dr-neubauer7",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  70,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-magical-touch",
@@ -1102,7 +2291,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-magical-touch"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-magical-touch",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-matador",
@@ -1113,7 +2315,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5700,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr-neubauer-2"
+                      "url":  "https://www.masatenisi.com/dr-neubauer-2",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  79,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-matador-texa-balsa",
@@ -1124,7 +2339,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.-neubauer-matador-texa-balsa"
+                      "url":  "https://www.masatenisi.com/dr.-neubauer-matador-texa-balsa",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  9,
+                                    "composition":  "9_wood",
+                                    "compositionLabel":  "9 Katman Doğal Ağaç",
+                                    "katmanRaw":  "9",
+                                    "weightG":  82,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-matador-texa-carbon",
@@ -1135,7 +2363,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6360,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-matador-texa-carbon"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-matador-texa-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  9,
+                                    "composition":  "9_wood",
+                                    "compositionLabel":  "9 Katman Doğal Ağaç",
+                                    "katmanRaw":  "9",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-world-champion-carbon",
@@ -1146,7 +2387,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr-neubauer-world-champion-"
+                      "url":  "https://www.masatenisi.com/dr-neubauer-world-champion-",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  80,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-colossus",
@@ -1157,7 +2411,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  16200,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-colossus"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-colossus",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "weightG":  65,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-gladiator",
@@ -1168,7 +2431,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8160,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-gladiator1"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-gladiator1",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5+2 Titanium",
+                                    "weightG":  76,
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-dr-neubauer-matador-hybrid-carbon",
@@ -1179,7 +2454,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  7080,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-matador-hybrid-carbon"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-matador-hybrid-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  9,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "7 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "7+2 Carbon",
+                                    "weightG":  87,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-friendship-729-carbon-king",
@@ -1190,7 +2478,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2640,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship6"
+                      "url":  "https://www.masatenisi.com/friendship6",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  84,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-friendship-729-super-carbon",
@@ -1201,7 +2499,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2760,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-729-super-carbon"
+                      "url":  "https://www.masatenisi.com/friendship-729-super-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ZLC Karbon",
+                                    "katmanRaw":  "5+2 Zylon carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-friendship-black-coffee",
@@ -1212,7 +2520,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2520,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-black-coffe"
+                      "url":  "https://www.masatenisi.com/friendship-black-coffe",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-friendship-black-whrilwind",
@@ -1223,7 +2544,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1800,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/friendship-1"
+                      "url":  "https://www.masatenisi.com/friendship-1",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-friendship-instinct",
@@ -1234,7 +2565,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1068,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/friendship-"
+                      "url":  "https://www.masatenisi.com/friendship-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-friendship-will-power",
@@ -1245,7 +2586,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-4"
+                      "url":  "https://www.masatenisi.com/friendship-4",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-balat-all",
@@ -1256,7 +2607,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1776,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/kbs-balat-all"
+                      "url":  "https://www.masatenisi.com/kbs-balat-all",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  84,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-balat-all-wood",
@@ -1267,7 +2628,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/kbs-balat-all-wood"
+                      "url":  "https://www.masatenisi.com/kbs-balat-all-wood",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  79,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-balat-cc",
@@ -1278,7 +2649,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2388,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/kbs-balat-cc"
+                      "url":  "https://www.masatenisi.com/kbs-balat-cc",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon/Fiber (5 Katman)",
+                                    "katmanRaw":  "5",
+                                    "weightG":  84,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-balat-pro-alc",
@@ -1289,7 +2670,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3990,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/kbs-balat-pro-alc"
+                      "url":  "https://www.masatenisi.com/kbs-balat-pro-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  87,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-balat-pro-alc-cp",
@@ -1300,7 +2694,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/kbs-balat-pro-alc-cp"
+                      "url":  "https://www.masatenisi.com/kbs-balat-pro-alc-cp",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 ALC Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-balat-pro-pbo",
@@ -1311,7 +2715,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  9900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/kbs-balat-pro-pbo"
+                      "url":  "https://www.masatenisi.com/kbs-balat-pro-pbo",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 PBO Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-hitit-5",
@@ -1322,7 +2736,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1776,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/kbs-hitit-5"
+                      "url":  "https://www.masatenisi.com/kbs-hitit-5",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  86,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-hitit-7",
@@ -1333,7 +2757,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2388,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/kbs-hitit-7"
+                      "url":  "https://www.masatenisi.com/kbs-hitit-7",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  86,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-kbs-hitit-7c",
@@ -1344,7 +2777,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2982,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/kbs-hitit-7c"
+                      "url":  "https://www.masatenisi.com/kbs-hitit-7c",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-nittaku-shake-defance",
@@ -1355,7 +2798,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  7440,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/nittaku-shake-defance"
+                      "url":  "https://www.masatenisi.com/nittaku-shake-defance",
+                      "specs":  {
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-7-6-carbon-wrb",
@@ -1366,7 +2812,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-7.6-carbon-wrb"
+                      "url":  "https://www.masatenisi.com/stiga-7.6-carbon-wrb",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "7 Katman Ağaç + Karbon Kristal",
+                                    "katmanRaw":  "7+6 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-allround-classic",
@@ -1377,7 +2833,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2970,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-allround-classic"
+                      "url":  "https://www.masatenisi.com/stiga-allround-classic",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-allround-evolution",
@@ -1388,7 +2854,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3594,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-allround-evolution"
+                      "url":  "https://www.masatenisi.com/stiga-allround-evolution",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-carbon-soft-touch",
@@ -1399,7 +2875,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6588,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-carbon-soft-touch"
+                      "url":  "https://www.masatenisi.com/stiga-carbon-soft-touch",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  75,
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-clipper-dolu-sap",
@@ -1410,7 +2898,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4554,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-clipper-dolu-sap"
+                      "url":  "https://www.masatenisi.com/stiga-clipper-dolu-sap",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-clipper-cr-dolu-sap",
@@ -1421,7 +2922,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4794,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-11"
+                      "url":  "https://www.masatenisi.com/stiga-11",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-clipper-cr-wrb",
@@ -1432,7 +2946,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4794,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-12"
+                      "url":  "https://www.masatenisi.com/stiga-12",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-cybershape-carbon",
@@ -1443,7 +2967,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  17700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-cybershape-carbon"
+                      "url":  "https://www.masatenisi.com/stiga-cybershape-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-cybershape-carbon-cwt",
@@ -1454,7 +2988,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  20220,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-cybershape-carbon-cwt"
+                      "url":  "https://www.masatenisi.com/stiga-cybershape-carbon-cwt",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-cybershape-carbon-cwt-truls-edit",
@@ -1465,7 +3012,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  22500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-cybershape-carbon-cwt-truls-edition"
+                      "url":  "https://www.masatenisi.com/stiga-cybershape-carbon-cwt-truls-edition",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-cybershape-clipper",
@@ -1476,7 +3036,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-cybershape-clipper"
+                      "url":  "https://www.masatenisi.com/stiga-cybershape-clipper",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-cybershape-wood-off",
@@ -1487,7 +3060,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  9234,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-cybershape-wood-off"
+                      "url":  "https://www.masatenisi.com/stiga-cybershape-wood-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-cybershape-wood-off-cwt",
@@ -1498,7 +3084,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10740,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-cybershape-wood-off-cwt"
+                      "url":  "https://www.masatenisi.com/stiga-cybershape-wood-off-cwt",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-energy-wood-v2",
@@ -1509,7 +3105,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5754,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-energy-wood-v2"
+                      "url":  "https://www.masatenisi.com/stiga-energy-wood-v2",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-infinity-vps-v",
@@ -1520,7 +3125,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-22"
+                      "url":  "https://www.masatenisi.com/stiga-22",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-stiga-offensive-classic",
@@ -1531,7 +3149,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-offensive-classic"
+                      "url":  "https://www.masatenisi.com/stiga-offensive-classic",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-alexis-lebrun-all",
@@ -1542,7 +3170,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-alexis-lebrun-all"
+                      "url":  "https://www.masatenisi.com/tibhar-alexis-lebrun-all",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  83,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-alexis-lebrun-krypto-carbon",
@@ -1553,7 +3191,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  13440,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-alexis-lebrun-krypto-carbon"
+                      "url":  "https://www.masatenisi.com/tibhar-alexis-lebrun-krypto-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Krypto Carbon",
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-alexis-lebrun-off",
@@ -1564,7 +3214,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-alexis-lebrun-off"
+                      "url":  "https://www.masatenisi.com/tibhar-alexis-lebrun-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Hybrid Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-allround-classic",
@@ -1575,7 +3239,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3060,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/allround-clasic"
+                      "url":  "https://www.masatenisi.com/allround-clasic",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-alvaro-robles-estoque",
@@ -1586,7 +3260,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11460,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-alvaro-robles-estoque"
+                      "url":  "https://www.masatenisi.com/tibhar-alvaro-robles-estoque",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Energy carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-balsa-allround-50",
@@ -1597,7 +3284,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3540,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/TIBHAR-allround50"
+                      "url":  "https://www.masatenisi.com/TIBHAR-allround50",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  74,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-balsa-def-25",
@@ -1608,7 +3309,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3900,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/tibhar-balsa-def-25"
+                      "url":  "https://www.masatenisi.com/tibhar-balsa-def-25",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  79,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-balsa-fibre-off-60",
@@ -1619,7 +3330,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-balsa-fibre-off-60"
+                      "url":  "https://www.masatenisi.com/tibhar-balsa-fibre-off-60",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Fiber carbon",
+                                    "weightG":  74,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-balsa-fibre-tec-75",
@@ -1630,7 +3355,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-59"
+                      "url":  "https://www.masatenisi.com/tibhar-59",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon/Fiber (5 Katman)",
+                                    "katmanRaw":  "3+2 Selüloz",
+                                    "weightG":  75,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-balsa-sgs",
@@ -1641,7 +3380,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2820,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/tibhar-balsa-sgs"
+                      "url":  "https://www.masatenisi.com/tibhar-balsa-sgs",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-bernadette-szocs-signature-1",
@@ -1652,7 +3404,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4260,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-"
+                      "url":  "https://www.masatenisi.com/tibhar-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  84,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-black-carbon",
@@ -1663,7 +3428,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4980,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-black-carbon"
+                      "url":  "https://www.masatenisi.com/tibhar-black-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Energy carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-carbon-shot",
@@ -1674,7 +3453,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2220,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/tibhar-carbon-shot"
+                      "url":  "https://www.masatenisi.com/tibhar-carbon-shot",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  79,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-chila-off",
@@ -1685,7 +3474,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-chila-off"
+                      "url":  "https://www.masatenisi.com/tibhar-chila-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-co-s-3",
@@ -1696,7 +3499,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2580,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-co-s-3"
+                      "url":  "https://www.masatenisi.com/tibhar-co-s-3",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  3,
+                                    "composition":  "3_wood",
+                                    "compositionLabel":  "3 Katman Doğal Ağaç",
+                                    "katmanRaw":  "3",
+                                    "weightG":  85,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-defence-plus",
@@ -1707,7 +3520,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-defence-plus"
+                      "url":  "https://www.masatenisi.com/tibhar-defence-plus",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-drinkhall-allround",
@@ -1718,7 +3541,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4260,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-dirink"
+                      "url":  "https://www.masatenisi.com/tibhar-dirink",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-drinkhall-offensive",
@@ -1729,7 +3566,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-drinkhall-offensive"
+                      "url":  "https://www.masatenisi.com/tibhar-drinkhall-offensive",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-drinkhall-power-spin-carbon",
@@ -1740,7 +3591,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  9960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-drinkhall-power-spin-carbon"
+                      "url":  "https://www.masatenisi.com/tibhar-drinkhall-power-spin-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-dynamic-j7",
@@ -1751,7 +3615,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-dynamic-j7"
+                      "url":  "https://www.masatenisi.com/tibhar-dynamic-j7",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-dynamic-jc",
@@ -1762,7 +3639,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  9540,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-dynamic-jc"
+                      "url":  "https://www.masatenisi.com/tibhar-dynamic-jc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Dyneema carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-felix-lebrun-all",
@@ -1773,7 +3663,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-felix-lebrun-all"
+                      "url":  "https://www.masatenisi.com/tibhar-felix-lebrun-all",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-felix-lebrun-off",
@@ -1784,7 +3684,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4980,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-felix-lebrun-off-"
+                      "url":  "https://www.masatenisi.com/tibhar-felix-lebrun-off-",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5+2 Sentetik fiber",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-h-1-9",
@@ -1795,7 +3709,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  22680,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/tibhar-h-1-9"
+                      "url":  "https://www.masatenisi.com/tibhar-h-1-9",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  1,
+                                    "composition":  "1_wood",
+                                    "compositionLabel":  "1 Katman Tek Parça Hinoki",
+                                    "katmanRaw":  "1",
+                                    "weightG":  83,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-h-3-9",
@@ -1806,7 +3730,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  22680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-h-3-9"
+                      "url":  "https://www.masatenisi.com/tibhar-h-3-9",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  3,
+                                    "composition":  "3_wood",
+                                    "compositionLabel":  "3 Katman Doğal Ağaç",
+                                    "katmanRaw":  "3",
+                                    "weightG":  83,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-iv-l-light-contact",
@@ -1817,7 +3751,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-iv-l-light-contact"
+                      "url":  "https://www.masatenisi.com/tibhar-iv-l-light-contact",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  4,
+                                    "composition":  "4_wood",
+                                    "compositionLabel":  "4 Katman Doğal Ağaç",
+                                    "katmanRaw":  "4",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-lebesson",
@@ -1828,7 +3772,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-lebesson"
+                      "url":  "https://www.masatenisi.com/tibhar-lebesson",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-li-qian",
@@ -1839,7 +3796,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  7080,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-li-qian"
+                      "url":  "https://www.masatenisi.com/tibhar-li-qian",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  90,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-match",
@@ -1850,7 +3817,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-match"
+                      "url":  "https://www.masatenisi.com/tibhar-match",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-mk-7",
@@ -1861,7 +3838,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4980,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-mk-7"
+                      "url":  "https://www.masatenisi.com/tibhar-mk-7",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-mk-all",
@@ -1872,7 +3863,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3540,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-mk-all"
+                      "url":  "https://www.masatenisi.com/tibhar-mk-all",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-mk-carbon",
@@ -1883,7 +3884,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  13800,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-mk-carbon"
+                      "url":  "https://www.masatenisi.com/tibhar-mk-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Krypto Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-samsonov-alpha",
@@ -1894,7 +3908,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2160,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-samsonov-alpha"
+                      "url":  "https://www.masatenisi.com/tibhar-samsonov-alpha",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-samsonov-alpha-sgs",
@@ -1905,7 +3932,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2340,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/tibhar-samsonov-alpha-sgs"
+                      "url":  "https://www.masatenisi.com/tibhar-samsonov-alpha-sgs",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-samsonov-force-pro",
@@ -1916,7 +3957,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4200,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-samsonov-force-pro"
+                      "url":  "https://www.masatenisi.com/tibhar-samsonov-force-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-samsonov-force-pro-black",
@@ -1927,7 +3982,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-samsonov-force-pro-black"
+                      "url":  "https://www.masatenisi.com/tibhar-samsonov-force-pro-black",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-samsonov-premium-junior",
@@ -1938,7 +4007,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-samsonov-premium-"
+                      "url":  "https://www.masatenisi.com/tibhar-samsonov-premium-",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-samsonov-premium-contact",
@@ -1949,7 +4028,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2760,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-samsonov-rpremium-contact"
+                      "url":  "https://www.masatenisi.com/tibhar-samsonov-rpremium-contact",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-samsonov-stratus-carbon",
@@ -1960,7 +4052,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5640,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-samsonov-stratus-carbon"
+                      "url":  "https://www.masatenisi.com/tibhar-samsonov-stratus-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Kevlar carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-samsonov-stratus-power-wood",
@@ -1971,7 +4076,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-samsonov-stratus-"
+                      "url":  "https://www.masatenisi.com/tibhar-samsonov-stratus-",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-smash",
@@ -1982,7 +4100,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/smash"
+                      "url":  "https://www.masatenisi.com/smash",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  4,
+                                    "composition":  "4_wood",
+                                    "compositionLabel":  "4 Katman Doğal Ağaç",
+                                    "katmanRaw":  "4",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-triple-carbon",
@@ -1993,7 +4121,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5388,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-trible-carbon"
+                      "url":  "https://www.masatenisi.com/tibhar-trible-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  11,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "8 Ağaç + 3 Dış Karbon",
+                                    "katmanRaw":  "8+3 Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-v1-carbon",
@@ -2004,7 +4145,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-v-1-carbon"
+                      "url":  "https://www.masatenisi.com/tibhar-v-1-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-tibhar-v2",
@@ -2015,7 +4166,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1800,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-v-2"
+                      "url":  "https://www.masatenisi.com/tibhar-v-2",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  70,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-werk-nors",
@@ -2026,7 +4187,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3288,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/werk-nors"
+                      "url":  "https://www.masatenisi.com/werk-nors",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  6,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 1 Dış Karbon",
+                                    "katmanRaw":  "5+1 Carbon",
+                                    "weightG":  78,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-werk-odin",
@@ -2037,7 +4208,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2400,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/werk-odin"
+                      "url":  "https://www.masatenisi.com/werk-odin",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-werk-skol",
@@ -2048,7 +4229,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1680,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/werk-skol"
+                      "url":  "https://www.masatenisi.com/werk-skol",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-lss-alx-lite",
@@ -2059,7 +4250,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-lss-alx-lite"
+                      "url":  "https://www.masatenisi.com/xiom-lss-alx-lite",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Axylium / X - Carbon",
+                                    "weightG":  80,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-36-5-alx",
@@ -2070,7 +4274,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  9360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-365-alx"
+                      "url":  "https://www.masatenisi.com/xiom-365-alx",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Axylium / Zephylium / X-Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-36-5-alxi",
@@ -2081,7 +4298,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-365-alxi"
+                      "url":  "https://www.masatenisi.com/xiom-365-alxi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Axylium / Zephylium / X-Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-aigis",
@@ -2092,7 +4322,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4380,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-"
+                      "url":  "https://www.masatenisi.com/xiom-",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-ajh-tmxi",
@@ -2103,7 +4346,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-ajh-tmxi1"
+                      "url":  "https://www.masatenisi.com/xiom-ajh-tmxi1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Axylium / Zephylium / X-Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-ajh-tmxi-pro",
@@ -2114,7 +4370,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  17988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-ajh-tmxi-pro1"
+                      "url":  "https://www.masatenisi.com/xiom-ajh-tmxi-pro1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Axylium / Zephylium / X-Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-allround-s",
@@ -2125,7 +4394,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3420,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-1"
+                      "url":  "https://www.masatenisi.com/xiom-1",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-artemis-alx",
@@ -2136,7 +4415,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-artemis-alx"
+                      "url":  "https://www.masatenisi.com/xiom-artemis-alx",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Axylium Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-artemis-alxi",
@@ -2147,7 +4439,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-artemis-alxi"
+                      "url":  "https://www.masatenisi.com/xiom-artemis-alxi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Axylium Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-axelo",
@@ -2158,7 +4463,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-2"
+                      "url":  "https://www.masatenisi.com/xiom-2",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3 Kiso+2 Energy Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-chrome-xaxi",
@@ -2169,7 +4487,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-chrome-xaxi"
+                      "url":  "https://www.masatenisi.com/xiom-chrome-xaxi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Aramid carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-diva",
@@ -2180,7 +4511,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-diva1"
+                      "url":  "https://www.masatenisi.com/xiom-diva1",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-extreme-s",
@@ -2191,7 +4532,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-3"
+                      "url":  "https://www.masatenisi.com/xiom-3",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-fuga",
@@ -2202,7 +4556,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-fuga"
+                      "url":  "https://www.masatenisi.com/xiom-fuga",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-hayabusa-arx",
@@ -2213,7 +4580,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-hayabusa-arx"
+                      "url":  "https://www.masatenisi.com/xiom-hayabusa-arx",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Aramid carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-hayabusa-hx-pro",
@@ -2224,7 +4604,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-hayabusa-hx-pro"
+                      "url":  "https://www.masatenisi.com/xiom-hayabusa-hx-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-hayabusa-off-pro",
@@ -2235,7 +4628,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4440,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-hayabusa-off-pro"
+                      "url":  "https://www.masatenisi.com/xiom-hayabusa-off-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-hayabusa-zl-pro",
@@ -2246,7 +4652,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6720,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-hayabusa-zl-pro"
+                      "url":  "https://www.masatenisi.com/xiom-hayabusa-zl-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Zephylium carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-hayabusa-zlx",
@@ -2257,7 +4676,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  7800,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-hayabusa-zlx"
+                      "url":  "https://www.masatenisi.com/xiom-hayabusa-zlx",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Zephylium carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-hugo-alx-pro",
@@ -2268,7 +4700,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-hugo-alx-pro"
+                      "url":  "https://www.masatenisi.com/xiom-hugo-alx-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Axylium Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-hugo-calderano-hal",
@@ -2279,7 +4724,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-hugo-calderano-hal"
+                      "url":  "https://www.masatenisi.com/xiom-hugo-calderano-hal",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Axylium Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-hugo-tmxi-pro",
@@ -2290,7 +4748,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  14388,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-hugo-tmxi-pro"
+                      "url":  "https://www.masatenisi.com/xiom-hugo-tmxi-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Axylium / Zephylium / X-Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-ignito",
@@ -2301,7 +4772,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-12"
+                      "url":  "https://www.masatenisi.com/xiom-12",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  87,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-indeed-zlx",
@@ -2312,7 +4796,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-indeed-zlx"
+                      "url":  "https://www.masatenisi.com/xiom-indeed-zlx",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Zephylium carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-indeed-zlxi",
@@ -2323,7 +4820,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-indeed-zlxi"
+                      "url":  "https://www.masatenisi.com/xiom-indeed-zlxi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Zephylium carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-offensive-s",
@@ -2334,7 +4844,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3540,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-offensive-s1"
+                      "url":  "https://www.masatenisi.com/xiom-offensive-s1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-paltida",
@@ -2345,7 +4868,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1800,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-paltida"
+                      "url":  "https://www.masatenisi.com/xiom-paltida",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-solo",
@@ -2356,7 +4889,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-solo"
+                      "url":  "https://www.masatenisi.com/xiom-solo",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-stradivarius",
@@ -2367,7 +4913,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-15"
+                      "url":  "https://www.masatenisi.com/xiom-15",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Aramid carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-stradivarius-super-axl",
@@ -2378,7 +4937,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6300,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-stradivarius-super-axl"
+                      "url":  "https://www.masatenisi.com/xiom-stradivarius-super-axl",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+ 2 Axylite Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert"
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-stradivarius-super-zxl",
@@ -2389,7 +4957,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6300,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-stradivarius-super-zxl"
+                      "url":  "https://www.masatenisi.com/xiom-stradivarius-super-zxl",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Zephylite Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert"
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-strato",
@@ -2400,7 +4977,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-16"
+                      "url":  "https://www.masatenisi.com/xiom-16",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3 Kiso+2 Energy Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-tetra-tmx",
@@ -2411,7 +5001,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-tetra-tmx"
+                      "url":  "https://www.masatenisi.com/xiom-tetra-tmx",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Axylium / Zephylium / X-Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-xiom-tetra-tmxi",
@@ -2422,7 +5025,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  10680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-tetra-tmxi"
+                      "url":  "https://www.masatenisi.com/xiom-tetra-tmxi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Axylium / Zephylium / X-Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-falck-carbon",
@@ -2433,7 +5049,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11220,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-falck-carbon"
+                      "url":  "https://www.masatenisi.com/yasaka-falck-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-falck-w7",
@@ -2444,7 +5073,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-falck-w7"
+                      "url":  "https://www.masatenisi.com/yasaka-falck-w7",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-goiabao-5",
@@ -2455,7 +5097,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-"
+                      "url":  "https://www.masatenisi.com/yasaka-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-ma-lin-carbon",
@@ -2466,7 +5122,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/yasaka-1"
+                      "url":  "https://www.masatenisi.com/yasaka-1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  88,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-ma-lin-extra-off",
@@ -2477,7 +5147,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2640,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/yasaka-2"
+                      "url":  "https://www.masatenisi.com/yasaka-2",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  88,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-ma-lin-extra-special",
@@ -2488,7 +5171,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3840,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-ma-lin-extra-special"
+                      "url":  "https://www.masatenisi.com/yasaka-ma-lin-extra-special",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  88,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-ma-lin-soft-carbon",
@@ -2499,7 +5195,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2640,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/yasaka-4"
+                      "url":  "https://www.masatenisi.com/yasaka-4",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-max-carbon-3d",
@@ -2510,7 +5220,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4380,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-5"
+                      "url":  "https://www.masatenisi.com/yasaka-5",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  92,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-max-wood",
@@ -2521,7 +5244,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2640,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-6"
+                      "url":  "https://www.masatenisi.com/yasaka-6",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  93,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yasaka-sweden-ek-carbon",
@@ -2532,7 +5265,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-7"
+                      "url":  "https://www.masatenisi.com/yasaka-7",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-alc-off",
@@ -2543,7 +5290,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  7620,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-alc-off"
+                      "url":  "https://www.masatenisi.com/yinhe-alc-off",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-balsa-6",
@@ -2554,7 +5311,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-balsa-6"
+                      "url":  "https://www.masatenisi.com/yinhe-balsa-6",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  68,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-cn-1s",
@@ -2565,7 +5332,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/YINHE-"
+                      "url":  "https://www.masatenisi.com/YINHE-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-def-5",
@@ -2576,7 +5353,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-def-5"
+                      "url":  "https://www.masatenisi.com/yinhe-def-5",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  3,
+                                    "composition":  "3_wood",
+                                    "compositionLabel":  "3 Katman Doğal Ağaç",
+                                    "katmanRaw":  "3",
+                                    "weightG":  65,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-ec-11-carbon",
@@ -2587,7 +5377,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1920,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-ec-11-carbon"
+                      "url":  "https://www.masatenisi.com/yinhe-ec-11-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  84,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-kiso-hinoki",
@@ -2598,7 +5398,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-kiso-hinoki"
+                      "url":  "https://www.masatenisi.com/yinhe-kiso-hinoki",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  9,
+                                    "composition":  "9_wood",
+                                    "compositionLabel":  "9 Katman Doğal Ağaç",
+                                    "katmanRaw":  "9",
+                                    "weightG":  87,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-klc-off",
@@ -2609,7 +5419,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  6420,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-klc-off"
+                      "url":  "https://www.masatenisi.com/yinhe-klc-off",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Kevlar carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-n-10s",
@@ -2620,7 +5440,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  948,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-n-10s-"
+                      "url":  "https://www.masatenisi.com/yinhe-n-10s-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  88,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-n-11s",
@@ -2631,7 +5461,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  948,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/YINHE-1"
+                      "url":  "https://www.masatenisi.com/YINHE-1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  86,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-n-12",
@@ -2642,7 +5482,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  948,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-n-12"
+                      "url":  "https://www.masatenisi.com/yinhe-n-12",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-n-2s",
@@ -2653,7 +5503,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1560,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-n-2"
+                      "url":  "https://www.masatenisi.com/yinhe-n-2",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-n-4s",
@@ -2664,7 +5524,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1320,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-n-4s"
+                      "url":  "https://www.masatenisi.com/yinhe-n-4s",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  84,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-n-9s",
@@ -2675,7 +5545,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  996,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-n-9s"
+                      "url":  "https://www.masatenisi.com/yinhe-n-9s",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  86,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-pd-437s",
@@ -2686,7 +5566,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-pd-437s"
+                      "url":  "https://www.masatenisi.com/yinhe-pd-437s",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-pd-537s",
@@ -2697,7 +5587,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3588,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-pd-537s"
+                      "url":  "https://www.masatenisi.com/yinhe-pd-537s",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  86,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-qiu-yike-soft-carbon-rosewood",
@@ -2708,7 +5608,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-qiu-yike-soft-carbon-rosewood"
+                      "url":  "https://www.masatenisi.com/yinhe-qiu-yike-soft-carbon-rosewood",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  83,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-t-10-s-carbon",
@@ -2719,7 +5629,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3420,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-t-10-s-carbon"
+                      "url":  "https://www.masatenisi.com/yinhe-t-10-s-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-vf-7",
@@ -2730,7 +5650,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-vf-7"
+                      "url":  "https://www.masatenisi.com/yinhe-vf-7",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Fiberglass carbon",
+                                    "weightG":  88,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-t-11-s-carbon",
@@ -2741,7 +5671,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2820,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-t-11-s-carbon"
+                      "url":  "https://www.masatenisi.com/yinhe-t-11-s-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-t-7-s-carbon",
@@ -2752,7 +5692,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-t-7-s-carbon"
+                      "url":  "https://www.masatenisi.com/yinhe-t-7-s-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Aramid-Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Kevlar",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-y1-carbon",
@@ -2763,7 +5713,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1800,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/yinhe-y1-carbon"
+                      "url":  "https://www.masatenisi.com/yinhe-y1-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  83,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-t-2-s-carbon",
@@ -2774,7 +5734,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2820,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-t-2-s-carbon"
+                      "url":  "https://www.masatenisi.com/yinhe-t-2-s-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-y13-fiber",
@@ -2785,7 +5755,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-Y11"
+                      "url":  "https://www.masatenisi.com/yinhe-Y11",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5+2 Fiberglass",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-t-8-s-carbon",
@@ -2796,7 +5776,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-t-8-s-carbon1"
+                      "url":  "https://www.masatenisi.com/yinhe-t-8-s-carbon1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Kevlar carbon",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-blade-yinhe-y4",
@@ -2807,7 +5797,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/YINHE-Y4"
+                      "url":  "https://www.masatenisi.com/YINHE-Y4",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Carbon",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-hexer",
@@ -2818,7 +5818,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-2"
+                      "url":  "https://www.masatenisi.com/andro-2",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-hexer-duro",
@@ -2829,7 +5837,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-hexer-du"
+                      "url":  "https://www.masatenisi.com/andro-hexer-du",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-hexer-grip",
@@ -2840,7 +5856,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-hexer-grip"
+                      "url":  "https://www.masatenisi.com/andro-hexer-grip",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-hexer-grip-sfx",
@@ -2851,7 +5875,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-hexer-grip-sfx"
+                      "url":  "https://www.masatenisi.com/andro-hexer-grip-sfx",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-hexer-powergrip",
@@ -2862,7 +5894,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-hexer-powergrip"
+                      "url":  "https://www.masatenisi.com/andro-hexer-powergrip",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-hexer-powergrip-sfx",
@@ -2873,7 +5913,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-hexer-powergrip-sfx"
+                      "url":  "https://www.masatenisi.com/andro-hexer-powergrip-sfx",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-hexer-powersponge",
@@ -2884,7 +5932,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-4"
+                      "url":  "https://www.masatenisi.com/andro-4",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-nuzn-45",
@@ -2895,7 +5951,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4284,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-nuzn-45"
+                      "url":  "https://www.masatenisi.com/andro-nuzn-45",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-nuzn-48",
@@ -2906,7 +5970,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4284,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-nuzn-481"
+                      "url":  "https://www.masatenisi.com/andro-nuzn-481",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-nuzn-50",
@@ -2917,7 +5989,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5040,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-nuzn-50"
+                      "url":  "https://www.masatenisi.com/andro-nuzn-50",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-nuzn-55",
@@ -2928,7 +6008,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5040,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-nuzn-55"
+                      "url":  "https://www.masatenisi.com/andro-nuzn-55",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-power-3",
@@ -2939,7 +6027,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1320,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/andro-power-3"
+                      "url":  "https://www.masatenisi.com/andro-power-3",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["1.8 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-c-48",
@@ -2950,7 +6043,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4320,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-rasanter-c-48"
+                      "url":  "https://www.masatenisi.com/andro-rasanter-c-48",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-c-53",
@@ -2961,7 +6062,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4320,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-rasanter-"
+                      "url":  "https://www.masatenisi.com/andro-rasanter-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-c45",
@@ -2972,7 +6081,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4320,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-rasanter-c45"
+                      "url":  "https://www.masatenisi.com/andro-rasanter-c45",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-r-37",
@@ -2983,7 +6100,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-8"
+                      "url":  "https://www.masatenisi.com/andro-8",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-r-42",
@@ -2994,7 +6119,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-9"
+                      "url":  "https://www.masatenisi.com/andro-9",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-r-45",
@@ -3005,7 +6138,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4320,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-rasanter-r45"
+                      "url":  "https://www.masatenisi.com/andro-rasanter-r45",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-r-47",
@@ -3016,7 +6157,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-10"
+                      "url":  "https://www.masatenisi.com/andro-10",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-r-48",
@@ -3027,7 +6176,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3672,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-rasanter-r-48"
+                      "url":  "https://www.masatenisi.com/andro-rasanter-r-48",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-r-50",
@@ -3038,7 +6195,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-rasanter-r-50"
+                      "url":  "https://www.masatenisi.com/andro-rasanter-r-50",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-r-53",
@@ -3049,7 +6214,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3672,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-rasanter-r-53"
+                      "url":  "https://www.masatenisi.com/andro-rasanter-r-53",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-v-42",
@@ -3060,7 +6233,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-11"
+                      "url":  "https://www.masatenisi.com/andro-11",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-andro-rasanter-v-47",
@@ -3071,7 +6252,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/andro-12"
+                      "url":  "https://www.masatenisi.com/andro-12",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-arbalest-a-901",
@@ -3082,7 +6271,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/arbalest-a-901"
+                      "url":  "https://www.masatenisi.com/arbalest-a-901",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-arbalest-z-601",
@@ -3093,7 +6287,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/arbalest-z-601"
+                      "url":  "https://www.masatenisi.com/arbalest-z-601",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-dignics-05",
@@ -3104,7 +6303,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-dignics-05"
+                      "url":  "https://www.masatenisi.com/butterfly-dignics-05",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-dignics-09c",
@@ -3115,7 +6322,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-dignics-09c"
+                      "url":  "https://www.masatenisi.com/butterfly-dignics-09c",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-dignics-64",
@@ -3126,7 +6341,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-dignics-64"
+                      "url":  "https://www.masatenisi.com/butterfly-dignics-64",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-dignics-80",
@@ -3137,7 +6357,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-dignics-80"
+                      "url":  "https://www.masatenisi.com/butterfly-dignics-80",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-glayzer",
@@ -3148,7 +6376,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4788,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-glayzer"
+                      "url":  "https://www.masatenisi.com/butterfly-glayzer",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-glayzer-09c",
@@ -3159,7 +6395,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4788,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-glayzer-09c"
+                      "url":  "https://www.masatenisi.com/butterfly-glayzer-09c",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-rozena",
@@ -3170,7 +6414,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-25"
+                      "url":  "https://www.masatenisi.com/butterfly-25",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tackiness-chop",
@@ -3181,7 +6433,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/butterfly-tackiness-chop"
+                      "url":  "https://www.masatenisi.com/butterfly-tackiness-chop",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak"
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-05",
@@ -3192,7 +6448,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-28"
+                      "url":  "https://www.masatenisi.com/butterfly-28",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-05-fx",
@@ -3203,7 +6468,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-29"
+                      "url":  "https://www.masatenisi.com/butterfly-29",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-05-hard",
@@ -3214,7 +6488,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-tenergy-05-hard"
+                      "url":  "https://www.masatenisi.com/butterfly-tenergy-05-hard",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-19",
@@ -3225,7 +6504,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-tenergy-19"
+                      "url":  "https://www.masatenisi.com/butterfly-tenergy-19",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-25",
@@ -3236,7 +6523,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-30"
+                      "url":  "https://www.masatenisi.com/butterfly-30",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-25-fx",
@@ -3247,7 +6539,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-31"
+                      "url":  "https://www.masatenisi.com/butterfly-31",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-64",
@@ -3258,7 +6558,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-32"
+                      "url":  "https://www.masatenisi.com/butterfly-32",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-64-fx",
@@ -3269,7 +6577,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-33"
+                      "url":  "https://www.masatenisi.com/butterfly-33",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-80",
@@ -3280,7 +6596,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-34"
+                      "url":  "https://www.masatenisi.com/butterfly-34",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-tenergy-80-fx",
@@ -3291,7 +6615,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-35"
+                      "url":  "https://www.masatenisi.com/butterfly-35",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-butterfly-zyre-03",
@@ -3302,7 +6634,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  9588,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-zyre-03"
+                      "url":  "https://www.masatenisi.com/butterfly-zyre-03",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.5 mm",
+                                                        "2.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-gold-arc-9",
@@ -3313,7 +6653,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-gold-arc-9"
+                      "url":  "https://www.masatenisi.com/dhs-gold-arc-9",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-2",
@@ -3324,7 +6669,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-2"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-2",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-2-neo",
@@ -3335,7 +6685,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2340,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-4"
+                      "url":  "https://www.masatenisi.com/dhs-4",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-3-national-edition-39",
@@ -3346,7 +6701,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-national-edition-39-"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-national-edition-39-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-3-neo",
@@ -3357,7 +6717,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-5"
+                      "url":  "https://www.masatenisi.com/dhs-5",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-3-neo-national-edition-3",
@@ -3368,7 +6733,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  7800,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-neo-national-edition-391"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-neo-national-edition-391",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-3-neo-national-edition-b",
@@ -3379,7 +6749,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  8880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-national-edition-blue-sponge"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-national-edition-blue-sponge",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-3-player-edition-ma-long",
@@ -3390,7 +6765,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-player-edition-ma-long-forehand"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-player-edition-ma-long-forehand",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-3-player-edition-wang-ch",
@@ -3401,7 +6781,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-player-edition-wang-chuqin-backhand"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-player-edition-wang-chuqin-backhand",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-3-player-edition-wang-ch",
@@ -3412,7 +6797,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  11880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-player-edition-wang-chuqin-forehand"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-player-edition-wang-chuqin-forehand",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-3-provincial-blue-sponge",
@@ -3423,7 +6813,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5400,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-provincial-blue-sponge"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-3-provincial-blue-sponge",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-8-80",
@@ -3434,7 +6829,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-8-801"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-8-801",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-9-mavi",
@@ -3445,7 +6845,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-9-mavi"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-9-mavi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.15 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-9-mor",
@@ -3456,7 +6864,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-9-mor"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-9-mor",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-9-pembe",
@@ -3467,7 +6880,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-9-pembe1"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-9-pembe1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.15 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-hurricane-9-yesil",
@@ -3478,7 +6899,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-hurricane-9-yesil"
+                      "url":  "https://www.masatenisi.com/dhs-hurricane-9-yesil",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-pf4-50",
@@ -3489,7 +6915,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  900,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-pf4-50"
+                      "url":  "https://www.masatenisi.com/dhs-pf4-50",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-skyline-3",
@@ -3500,7 +6931,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-skyline-3"
+                      "url":  "https://www.masatenisi.com/dhs-skyline-3",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.15 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-skyline-tg-2-neo",
@@ -3511,7 +6950,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs5"
+                      "url":  "https://www.masatenisi.com/dhs5",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dhs-skyline-tg-3-neo",
@@ -3522,7 +6966,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-9"
+                      "url":  "https://www.masatenisi.com/dhs-9",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-blue-fire-m1",
@@ -3533,7 +6982,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-12"
+                      "url":  "https://www.masatenisi.com/donic-12",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-blue-fire-m2",
@@ -3544,7 +6998,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-13"
+                      "url":  "https://www.masatenisi.com/donic-13",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-blue-fire-m3",
@@ -3555,7 +7014,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3180,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/donic-14"
+                      "url":  "https://www.masatenisi.com/donic-14",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-bluegrip-j1",
@@ -3566,7 +7033,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3510,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-bluegrip-j1"
+                      "url":  "https://www.masatenisi.com/donic-bluegrip-j1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-bluegrip-j2",
@@ -3577,7 +7049,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3510,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-bluegrip-j2"
+                      "url":  "https://www.masatenisi.com/donic-bluegrip-j2",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-bluestorm-turbo-z1",
@@ -3588,7 +7065,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-bluestorm-turbo-z1"
+                      "url":  "https://www.masatenisi.com/donic-bluestorm-turbo-z1",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-bluestorm-z1",
@@ -3599,7 +7079,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-15"
+                      "url":  "https://www.masatenisi.com/donic-15",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-bluestorm-z2",
@@ -3610,7 +7099,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-16"
+                      "url":  "https://www.masatenisi.com/donic-16",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-donic-bluestorm-z3",
@@ -3621,7 +7119,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-17"
+                      "url":  "https://www.masatenisi.com/donic-17",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dr-neubauer-defence-master",
@@ -3632,7 +7135,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-defence-master"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-defence-master",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "1.8 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dr-neubauer-dominance",
@@ -3643,7 +7154,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-dominance"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-dominance",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["1.8 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-dr-neubauer-dominance-spin-hard",
@@ -3654,7 +7170,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-dominance-spin-hard"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-dominance-spin-hard",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.2 mm",
+                                                        "1.8 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-729-fx-blue-sponge",
@@ -3665,7 +7190,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  756,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-7"
+                      "url":  "https://www.masatenisi.com/friendship-7",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-729-fx-for-beginners",
@@ -3676,7 +7206,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  672,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-8"
+                      "url":  "https://www.masatenisi.com/friendship-8",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-729-fx-super-soft",
@@ -3687,7 +7222,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  708,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-9"
+                      "url":  "https://www.masatenisi.com/friendship-9",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-729-geo-spin",
@@ -3698,7 +7241,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  864,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-10"
+                      "url":  "https://www.masatenisi.com/friendship-10",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-729-geo-spin-tacky",
@@ -3709,7 +7260,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  864,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-11"
+                      "url":  "https://www.masatenisi.com/friendship-11",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-focus-3",
@@ -3720,7 +7279,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1560,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-focus-3"
+                      "url":  "https://www.masatenisi.com/friendship-focus-3",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-fx-lightening",
@@ -3731,7 +7295,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  804,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-15"
+                      "url":  "https://www.masatenisi.com/friendship-15",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-ktl-rapid-soft",
@@ -3742,7 +7314,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  948,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-ktl-rapid-soft1"
+                      "url":  "https://www.masatenisi.com/friendship-ktl-rapid-soft1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-ktl-rapid-sound",
@@ -3753,7 +7334,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  948,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-17"
+                      "url":  "https://www.masatenisi.com/friendship-17",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-lkt-rapid-power",
@@ -3764,7 +7354,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  948,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-6"
+                      "url":  "https://www.masatenisi.com/friendship-6",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-lkt-rapid-speed",
@@ -3775,7 +7373,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  948,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-18"
+                      "url":  "https://www.masatenisi.com/friendship-18",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-pro-xp-light",
@@ -3786,7 +7392,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  864,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-20"
+                      "url":  "https://www.masatenisi.com/friendship-20",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-friendship-pro-xt-light",
@@ -3797,7 +7411,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  864,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-21"
+                      "url":  "https://www.masatenisi.com/friendship-21",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nano-flex-ft40",
@@ -3808,7 +7430,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-5"
+                      "url":  "https://www.masatenisi.com/gewo-5",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nano-flex-ft48",
@@ -3819,7 +7446,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-10"
+                      "url":  "https://www.masatenisi.com/gewo-10",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-neoflexx-eft-45",
@@ -3830,7 +7465,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2400,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-neoflexx-eft-45"
+                      "url":  "https://www.masatenisi.com/gewo-neoflexx-eft-45",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-neoflexx-eft-48",
@@ -3841,7 +7481,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2400,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/gewo-neoflexx-eft-48"
+                      "url":  "https://www.masatenisi.com/gewo-neoflexx-eft-48",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-48-super-select",
@@ -3852,7 +7497,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3850,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-48-super-select"
+                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-48-super-select",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-38",
@@ -3863,7 +7513,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3450,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/gewo-6"
+                      "url":  "https://www.masatenisi.com/gewo-6",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-43",
@@ -3874,7 +7532,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3450,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/gewo-7"
+                      "url":  "https://www.masatenisi.com/gewo-7",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-45-super-select",
@@ -3885,7 +7552,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3850,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-45-super-select-"
+                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-45-super-select-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-48",
@@ -3896,7 +7568,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3450,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/gewo-8"
+                      "url":  "https://www.masatenisi.com/gewo-8",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-50-hard",
@@ -3907,7 +7588,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3600,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-50-hard"
+                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-50-hard",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-50-super-select",
@@ -3918,7 +7607,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3850,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-50-super-select"
+                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-50-super-select",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-53-hard",
@@ -3929,7 +7623,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3600,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-53-hard"
+                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-53-hard",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-el-pro-53-super-select",
@@ -3940,7 +7642,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3850,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-53-super-select-"
+                      "url":  "https://www.masatenisi.com/gewo-nexxus-el-pro-53-super-select-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-xt-pro-48",
@@ -3951,7 +7661,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3450,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-9"
+                      "url":  "https://www.masatenisi.com/gewo-9",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-gewo-nexxus-xt-pro-50-hard",
@@ -3962,7 +7681,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3600,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/gewo-nexxus-xt-pro-50-hard"
+                      "url":  "https://www.masatenisi.com/gewo-nexxus-xt-pro-50-hard",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-joola-dynaryz-acc",
@@ -3973,7 +7700,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/joola-dynaryz-acc"
+                      "url":  "https://www.masatenisi.com/joola-dynaryz-acc",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-joola-dynaryz-agr",
@@ -3984,7 +7716,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/joola-dynaryz-agr"
+                      "url":  "https://www.masatenisi.com/joola-dynaryz-agr",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-joola-dynaryz-cmd",
@@ -3995,7 +7732,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/joola-dynaryz-cmd"
+                      "url":  "https://www.masatenisi.com/joola-dynaryz-cmd",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-joola-dynaryz-inferno",
@@ -4006,7 +7748,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3600,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/joola-dynaryz-inferno"
+                      "url":  "https://www.masatenisi.com/joola-dynaryz-inferno",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-joola-dynaryz-zgr",
@@ -4017,7 +7764,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/joola-dynaryz-zgr"
+                      "url":  "https://www.masatenisi.com/joola-dynaryz-zgr",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-joola-dynaryz-zgx",
@@ -4028,7 +7780,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/joola-dynaryz-zgx"
+                      "url":  "https://www.masatenisi.com/joola-dynaryz-zgx",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-kbs-assos-power",
@@ -4039,7 +7796,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2196,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/kbs-assos--power"
+                      "url":  "https://www.masatenisi.com/kbs-assos--power",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-kbs-assos-power-fx",
@@ -4050,7 +7812,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2196,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/kbs-assos-power-fx"
+                      "url":  "https://www.masatenisi.com/kbs-assos-power-fx",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-kbs-moliva",
@@ -4061,7 +7828,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1992,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/kbs-moliva"
+                      "url":  "https://www.masatenisi.com/kbs-moliva",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-kbs-rize-soft",
@@ -4072,7 +7844,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1068,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/kbs-rize-soft"
+                      "url":  "https://www.masatenisi.com/kbs-rize-soft",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-kbs-tarsus-spin",
@@ -4083,7 +7863,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2160,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/kbs-tarsus-spin"
+                      "url":  "https://www.masatenisi.com/kbs-tarsus-spin",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-nittaku-fastarc-c1",
@@ -4094,7 +7882,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/nittaku-fastarc-c1"
+                      "url":  "https://www.masatenisi.com/nittaku-fastarc-c1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-nittaku-fastarc-g1",
@@ -4105,7 +7898,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/nittaku-fastarac"
+                      "url":  "https://www.masatenisi.com/nittaku-fastarac",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-calibra-lt-sound",
@@ -4116,7 +7914,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-calibra-lt-sound"
+                      "url":  "https://www.masatenisi.com/stiga-calibra-lt-sound",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-dna-hybrid-h",
@@ -4127,7 +7930,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-dna-hybrid-h-"
+                      "url":  "https://www.masatenisi.com/stiga-dna-hybrid-h-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-dna-hybrid-m",
@@ -4138,7 +7946,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-dna-hybrid-m"
+                      "url":  "https://www.masatenisi.com/stiga-dna-hybrid-m",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-dna-hybrid-xh",
@@ -4149,7 +7962,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-dna-hybrid-xh"
+                      "url":  "https://www.masatenisi.com/stiga-dna-hybrid-xh",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-dna-platinum-h",
@@ -4160,7 +7978,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-dna-platinum-h"
+                      "url":  "https://www.masatenisi.com/stiga-dna-platinum-h",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-dna-platinum-m",
@@ -4171,7 +7997,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-dna-platinum-m"
+                      "url":  "https://www.masatenisi.com/stiga-dna-platinum-m",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-dna-platinum-s",
@@ -4182,7 +8016,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-dna-platinum-s1"
+                      "url":  "https://www.masatenisi.com/stiga-dna-platinum-s1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "2.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-dna-platinum-xh",
@@ -4193,7 +8035,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-dna-platinum-xh1"
+                      "url":  "https://www.masatenisi.com/stiga-dna-platinum-xh1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.3 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-helix-platinum-55",
@@ -4204,7 +8051,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4434,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-helix-platinum-55"
+                      "url":  "https://www.masatenisi.com/stiga-helix-platinum-55",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-helix-platinum-h",
@@ -4215,7 +8067,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4434,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-helix-platinum-h"
+                      "url":  "https://www.masatenisi.com/stiga-helix-platinum-h",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-helix-platinum-m",
@@ -4226,7 +8083,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4434,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/stiga-helix-platinum-m"
+                      "url":  "https://www.masatenisi.com/stiga-helix-platinum-m",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-helix-platinum-xh",
@@ -4237,7 +8099,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4434,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/stiga-helix-platinum-xh"
+                      "url":  "https://www.masatenisi.com/stiga-helix-platinum-xh",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-stiga-mantra-sound",
@@ -4248,7 +8115,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2154,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/stiga-mantra-sound"
+                      "url":  "https://www.masatenisi.com/stiga-mantra-sound",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-evolution-el-p",
@@ -4259,7 +8131,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-8"
+                      "url":  "https://www.masatenisi.com/tibhar-8",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-evolution-el-s",
@@ -4270,7 +8150,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-9"
+                      "url":  "https://www.masatenisi.com/tibhar-9",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-evolution-fx-p",
@@ -4281,7 +8169,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-10"
+                      "url":  "https://www.masatenisi.com/tibhar-10",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-evolution-fx-s",
@@ -4292,7 +8188,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-11"
+                      "url":  "https://www.masatenisi.com/tibhar-11",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-evolution-mx-d",
@@ -4303,7 +8207,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-evolution-mx-d"
+                      "url":  "https://www.masatenisi.com/tibhar-evolution-mx-d",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-evolution-mx-p",
@@ -4314,7 +8226,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-12"
+                      "url":  "https://www.masatenisi.com/tibhar-12",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-evolution-mx-p-50",
@@ -4325,7 +8245,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-evolution-mx-p-50"
+                      "url":  "https://www.masatenisi.com/tibhar-evolution-mx-p-50",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-evolution-mx-s",
@@ -4336,7 +8261,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-13"
+                      "url":  "https://www.masatenisi.com/tibhar-13",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-game",
@@ -4347,7 +8280,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2160,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-game"
+                      "url":  "https://www.masatenisi.com/tibhar-game",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-hybrid-mk",
@@ -4358,7 +8299,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-hybrid-mk"
+                      "url":  "https://www.masatenisi.com/tibhar-hybrid-mk",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-hybrid-mk-fx",
@@ -4369,7 +8318,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-hybrid-mk-fx"
+                      "url":  "https://www.masatenisi.com/tibhar-hybrid-mk-fx",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-hybrid-mk-pro",
@@ -4380,7 +8337,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-hybrid-mk-pro"
+                      "url":  "https://www.masatenisi.com/tibhar-hybrid-mk-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-infinity-mx-p",
@@ -4391,7 +8356,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4788,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-infinity-mx-p"
+                      "url":  "https://www.masatenisi.com/tibhar-infinity-mx-p",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-infinity-mx-s",
@@ -4402,7 +8372,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5508,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-infinity-mx-s"
+                      "url":  "https://www.masatenisi.com/tibhar-infinity-mx-s",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-k1-hybrid-european-version",
@@ -4413,7 +8388,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-k1-hybrid-european-version"
+                      "url":  "https://www.masatenisi.com/tibhar-k1-hybrid-european-version",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-k3-hybrid",
@@ -4424,7 +8404,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4620,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-k3-hybrid-"
+                      "url":  "https://www.masatenisi.com/tibhar-k3-hybrid-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-k3-hybrid-pro",
@@ -4435,7 +8423,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4620,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-k3-hybrid-pro"
+                      "url":  "https://www.masatenisi.com/tibhar-k3-hybrid-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-quantum-x-pro",
@@ -4446,7 +8442,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro"
+                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-quantum-x-pro-mavi",
@@ -4457,7 +8458,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-mavi"
+                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-mavi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-quantum-x-pro-mor",
@@ -4468,7 +8474,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-mor"
+                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-mor",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-quantum-x-pro-pembe",
@@ -4479,7 +8490,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-pembe"
+                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-pembe",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-quantum-x-pro-soft",
@@ -4490,7 +8506,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-soft"
+                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-soft",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-quantum-x-pro-soft-mavi",
@@ -4501,7 +8522,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-soft-mavi"
+                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-soft-mavi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-quantum-x-pro-soft-pembe",
@@ -4512,7 +8538,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-soft-pembe"
+                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-soft-pembe",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-quantum-x-pro-yesil",
@@ -4523,7 +8554,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4020,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-yesil"
+                      "url":  "https://www.masatenisi.com/tibhar-quantum-x-pro-yesil",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-rapid-soft",
@@ -4534,7 +8570,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar18"
+                      "url":  "https://www.masatenisi.com/tibhar18",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-super-defence-40",
@@ -4545,7 +8589,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-super-defence-40"
+                      "url":  "https://www.masatenisi.com/tibhar-super-defence-40",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-super-defence-40-soft",
@@ -4556,7 +8608,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-17"
+                      "url":  "https://www.masatenisi.com/tibhar-17",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.6 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-tibhar-volcano",
@@ -4567,7 +8627,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1068,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-18"
+                      "url":  "https://www.masatenisi.com/tibhar-18",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-jekyll-hyde-c52-5",
@@ -4578,7 +8646,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-c525"
+                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-c525",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-jekyll-hyde-c55",
@@ -4589,7 +8662,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-c55"
+                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-c55",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-jekyll-hyde-c57-5",
@@ -4600,7 +8678,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-c575"
+                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-c575",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-jekyll-hyde-v-47-5",
@@ -4611,7 +8694,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-v-475"
+                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-v-475",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-jekyll-hyde-v-52-5",
@@ -4622,7 +8713,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-v-525"
+                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-v-525",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-jekyll-hyde-z-52-5",
@@ -4633,7 +8732,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-z-525"
+                      "url":  "https://www.masatenisi.com/xiom-jekyll-hyde-z-525",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-musa",
@@ -4644,7 +8748,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1980,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-20"
+                      "url":  "https://www.masatenisi.com/xiom-20",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-iv-elite",
@@ -4655,7 +8767,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2760,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-21"
+                      "url":  "https://www.masatenisi.com/xiom-21",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-v-asia",
@@ -4666,7 +8786,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-25"
+                      "url":  "https://www.masatenisi.com/xiom-25",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-v-euro",
@@ -4677,7 +8802,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-26"
+                      "url":  "https://www.masatenisi.com/xiom-26",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-v-pro",
@@ -4688,7 +8818,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-27"
+                      "url":  "https://www.masatenisi.com/xiom-27",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-v-tour",
@@ -4699,7 +8834,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-28"
+                      "url":  "https://www.masatenisi.com/xiom-28",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-vii-asia",
@@ -4710,7 +8850,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3420,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiomomega7asia"
+                      "url":  "https://www.masatenisi.com/xiomomega7asia",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-vii-china-guang",
@@ -4721,7 +8869,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3420,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-omega-vii-china-guang"
+                      "url":  "https://www.masatenisi.com/xiom-omega-vii-china-guang",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-vii-euro",
@@ -4732,7 +8885,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3420,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/XIOM-OMEGA-VII-EURO"
+                      "url":  "https://www.masatenisi.com/XIOM-OMEGA-VII-EURO",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-vii-pro",
@@ -4743,7 +8904,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3420,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/XIOM-OMEGA-VII-PRO"
+                      "url":  "https://www.masatenisi.com/XIOM-OMEGA-VII-PRO",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-vii-tour",
@@ -4754,7 +8923,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-omega-vii-tour"
+                      "url":  "https://www.masatenisi.com/xiom-omega-vii-tour",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-viii-china",
@@ -4765,7 +8942,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-omega-viii-china"
+                      "url":  "https://www.masatenisi.com/xiom-omega-viii-china",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-viii-euro",
@@ -4776,7 +8958,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-omega-viii-euro"
+                      "url":  "https://www.masatenisi.com/xiom-omega-viii-euro",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-viii-hybrid",
@@ -4787,7 +8974,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-omega-viii-hybrid"
+                      "url":  "https://www.masatenisi.com/xiom-omega-viii-hybrid",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-omega-viii-pro",
@@ -4798,7 +8990,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-omega-viii-pro"
+                      "url":  "https://www.masatenisi.com/xiom-omega-viii-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-opera-euro",
@@ -4809,7 +9006,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3588,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-opera-euro"
+                      "url":  "https://www.masatenisi.com/xiom-opera-euro",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta"
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-opera-pro",
@@ -4820,7 +9021,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3588,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-opera-pro"
+                      "url":  "https://www.masatenisi.com/xiom-opera-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert"
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-tau-c-57-5",
@@ -4831,7 +9036,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-tau-c-575"
+                      "url":  "https://www.masatenisi.com/xiom-tau-c-575",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert"
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-asia",
@@ -4842,7 +9051,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2388,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-31"
+                      "url":  "https://www.masatenisi.com/xiom-31",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-asia-df",
@@ -4853,7 +9071,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-32"
+                      "url":  "https://www.masatenisi.com/xiom-32",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-asia-hybrid",
@@ -4864,7 +9090,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-vega-asia-hybrid"
+                      "url":  "https://www.masatenisi.com/xiom-vega-asia-hybrid",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-elite",
@@ -4875,7 +9109,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2388,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-33"
+                      "url":  "https://www.masatenisi.com/xiom-33",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-europe",
@@ -4886,7 +9129,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2388,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-34"
+                      "url":  "https://www.masatenisi.com/xiom-34",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-europe-df",
@@ -4897,7 +9149,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-35"
+                      "url":  "https://www.masatenisi.com/xiom-35",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-europe-hybrid",
@@ -4908,7 +9168,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-vega-europe-h"
+                      "url":  "https://www.masatenisi.com/xiom-vega-europe-h",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-intro",
@@ -4919,7 +9187,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2220,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/XIOM-VEGA-INTRO"
+                      "url":  "https://www.masatenisi.com/XIOM-VEGA-INTRO",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-japan",
@@ -4930,7 +9206,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-36"
+                      "url":  "https://www.masatenisi.com/xiom-36",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-korea",
@@ -4941,7 +9225,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-vega-korea"
+                      "url":  "https://www.masatenisi.com/xiom-vega-korea",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-pro",
@@ -4952,7 +9241,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2388,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-37"
+                      "url":  "https://www.masatenisi.com/xiom-37",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-pro-hybrid",
@@ -4963,7 +9260,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-vega-pro-hybrid"
+                      "url":  "https://www.masatenisi.com/xiom-vega-pro-hybrid",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-tour",
@@ -4974,7 +9279,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-vega-tour"
+                      "url":  "https://www.masatenisi.com/xiom-vega-tour",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-xiom-vega-x",
@@ -4985,7 +9298,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2580,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/xiom-vega-x"
+                      "url":  "https://www.masatenisi.com/xiom-vega-x",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yasaka-rakza-7",
@@ -4996,7 +9317,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-9"
+                      "url":  "https://www.masatenisi.com/yasaka-9",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yasaka-rakza-7-soft",
@@ -5007,7 +9336,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka3"
+                      "url":  "https://www.masatenisi.com/yasaka3",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yasaka-rakza-9",
@@ -5018,7 +9355,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-10"
+                      "url":  "https://www.masatenisi.com/yasaka-10",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yasaka-rakza-x",
@@ -5029,7 +9374,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-8"
+                      "url":  "https://www.masatenisi.com/yasaka-8",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yasaka-rakza-x-soft",
@@ -5040,7 +9393,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-11"
+                      "url":  "https://www.masatenisi.com/yasaka-11",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yasaka-rakza-xx",
@@ -5051,7 +9412,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-rakza-xx"
+                      "url":  "https://www.masatenisi.com/yasaka-rakza-xx",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yasaka-rakza-z",
@@ -5062,7 +9428,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-rakza-z"
+                      "url":  "https://www.masatenisi.com/yasaka-rakza-z",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yasaka-rakza-z-extra-hard",
@@ -5073,7 +9447,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yasaka-rakza-z-extra-hard"
+                      "url":  "https://www.masatenisi.com/yasaka-rakza-z-extra-hard",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-9000-mor-siyah-2-li-masa-tenisi-",
@@ -5084,7 +9463,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-9000-mor-siyah-2li-masa-tenisi-lastigi1"
+                      "url":  "https://www.masatenisi.com/yinhe-9000-mor-siyah-2li-masa-tenisi-lastigi1",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-apollo-5",
@@ -5095,7 +9479,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-apollo-5"
+                      "url":  "https://www.masatenisi.com/yinhe-apollo-5",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-apollo-iii",
@@ -5106,7 +9495,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-13"
+                      "url":  "https://www.masatenisi.com/yinhe-13",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-big-dipper",
@@ -5117,7 +9511,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1320,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/yinhe-14"
+                      "url":  "https://www.masatenisi.com/yinhe-14",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-big-dipper-iv",
@@ -5128,7 +9527,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1380,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-big-dipper-iv"
+                      "url":  "https://www.masatenisi.com/yinhe-big-dipper-iv",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-big-dipper-pro",
@@ -5139,7 +9543,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2580,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-big-dipper-pro"
+                      "url":  "https://www.masatenisi.com/yinhe-big-dipper-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-big-dipper-v",
@@ -5150,7 +9559,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1680,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-big-dipper-v"
+                      "url":  "https://www.masatenisi.com/yinhe-big-dipper-v",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-earth-ii",
@@ -5161,7 +9575,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/YINHE-5"
+                      "url":  "https://www.masatenisi.com/YINHE-5",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-jupiter-iii-euro",
@@ -5172,7 +9591,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-jupiter-iii-euro"
+                      "url":  "https://www.masatenisi.com/yinhe-jupiter-iii-euro",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-mars-ii",
@@ -5183,7 +9607,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-16"
+                      "url":  "https://www.masatenisi.com/yinhe-16",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-mercury-ii",
@@ -5194,7 +9623,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  540,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-17"
+                      "url":  "https://www.masatenisi.com/yinhe-17",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-moon",
@@ -5205,7 +9639,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1440,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-20"
+                      "url":  "https://www.masatenisi.com/yinhe-20",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-moon-12-blue",
@@ -5216,7 +9655,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1920,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-moon-12-blue"
+                      "url":  "https://www.masatenisi.com/yinhe-moon-12-blue",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-moon-pro",
@@ -5227,7 +9671,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1620,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-21"
+                      "url":  "https://www.masatenisi.com/yinhe-21",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-moon-speed",
@@ -5238,7 +9687,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1620,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-22"
+                      "url":  "https://www.masatenisi.com/yinhe-22",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-moon-speed-53-euro",
@@ -5249,7 +9703,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1800,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-moon-speed-53-euro"
+                      "url":  "https://www.masatenisi.com/yinhe-moon-speed-53-euro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-moon-speed-limited",
@@ -5260,7 +9719,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1740,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-moon-speed-limited"
+                      "url":  "https://www.masatenisi.com/yinhe-moon-speed-limited",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-smooth-yinhe-venus-iii",
@@ -5271,7 +9735,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/YINHE-7"
+                      "url":  "https://www.masatenisi.com/YINHE-7",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.15 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-butterfly-impartial-xb",
@@ -5282,7 +9751,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  5340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-impartial-xb"
+                      "url":  "https://www.masatenisi.com/butterfly-impartial-xb",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-dhs-sharping-2",
@@ -5293,7 +9767,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1500,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-sharping-2"
+                      "url":  "https://www.masatenisi.com/dhs-sharping-2",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-dr-neubauer-explosion",
@@ -5304,7 +9783,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-explosion"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-explosion",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-dr-neubauer-explosion-soft",
@@ -5359,7 +9843,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-killer-soft"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-killer-soft",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-friendship-dr-evil",
@@ -5381,7 +9874,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2880,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/nittaku-moristo-sp"
+                      "url":  "https://www.masatenisi.com/nittaku-moristo-sp",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-tibhar-speedy-soft-d-tecs",
@@ -5392,7 +9893,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-19"
+                      "url":  "https://www.masatenisi.com/tibhar-19",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-yasaka-rakza-po",
@@ -5403,7 +9912,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2425,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/yasaka-rakza-po"
+                      "url":  "https://www.masatenisi.com/yasaka-rakza-po",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-yinhe-pluto",
@@ -5414,7 +9931,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-24"
+                      "url":  "https://www.masatenisi.com/yinhe-24",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.5 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-short_pips-yinhe-uranus",
@@ -5425,7 +9947,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/YINHE-URANUS"
+                      "url":  "https://www.masatenisi.com/YINHE-URANUS",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-butterfly-feint-long-ii",
@@ -5436,7 +9963,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-feint-long-ii"
+                      "url":  "https://www.masatenisi.com/butterfly-feint-long-ii",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm",
+                                                        "1.1 mm",
+                                                        "1.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-butterfly-feint-long-iii",
@@ -5447,7 +9984,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-feint-long-iii1"
+                      "url":  "https://www.masatenisi.com/butterfly-feint-long-iii1",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "1.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-butterfly-feint-ox",
@@ -5458,7 +10003,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/butterfly-feint-ox"
+                      "url":  "https://www.masatenisi.com/butterfly-feint-ox",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["OX (Süngersiz)"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dhs-c7",
@@ -5469,7 +10019,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dhs-c7"
+                      "url":  "https://www.masatenisi.com/dhs-c7",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dhs-cloud-fog-3",
@@ -5480,7 +10035,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dhs-11"
+                      "url":  "https://www.masatenisi.com/dhs-11",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "1.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-donic-piranja-tec",
@@ -5491,7 +10054,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3234,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/donic-22333"
+                      "url":  "https://www.masatenisi.com/donic-22333",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "1.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-aggressor",
@@ -5502,7 +10073,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr-neubauer-aggressor"
+                      "url":  "https://www.masatenisi.com/dr-neubauer-aggressor",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "1.8 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-aggressor-pro",
@@ -5513,7 +10093,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-aggressor-pro"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-aggressor-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "1.8 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-allround-premium",
@@ -5524,7 +10113,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/drneubauer-allround-premium"
+                      "url":  "https://www.masatenisi.com/drneubauer-allround-premium",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["0.6 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-desperado-reloaded",
@@ -5535,7 +10129,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-desperado-reloaded"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-desperado-reloaded",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-fighter",
@@ -5546,7 +10148,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr-neubauer-fighter-"
+                      "url":  "https://www.masatenisi.com/dr-neubauer-fighter-",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-inferno-classic",
@@ -5557,7 +10164,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/drneubauer-inferno-classic"
+                      "url":  "https://www.masatenisi.com/drneubauer-inferno-classic",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-k-o",
@@ -5568,7 +10180,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr-neubauer-ko"
+                      "url":  "https://www.masatenisi.com/dr-neubauer-ko",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.3 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-k-o-pro",
@@ -5579,7 +10196,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-k.o.-pro"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-k.o.-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.5 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-punch",
@@ -5590,7 +10215,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-punch"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-punch",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.6 mm",
+                                                        "1.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-trouble-maker",
@@ -5601,7 +10235,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-trouble-maker"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-trouble-maker",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "1.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-trouble-maker-reloaded",
@@ -5612,7 +10254,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-trouble-maker-reloaded"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-trouble-maker-reloaded",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.6 mm",
+                                                        "1.3 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-dr-neubauer-viper",
@@ -5623,7 +10274,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/drneubauer-viper"
+                      "url":  "https://www.masatenisi.com/drneubauer-viper",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.6 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-friendship-ktl-stranger",
@@ -5634,7 +10293,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-38"
+                      "url":  "https://www.masatenisi.com/friendship-38",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["OX (Süngersiz)"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-friendship-ktl-stranger-attack",
@@ -5645,7 +10309,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1260,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/friendship-39"
+                      "url":  "https://www.masatenisi.com/friendship-39",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-kbs-truva-lp",
@@ -5656,7 +10325,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1950,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/kbs-truva-lp"
+                      "url":  "https://www.masatenisi.com/kbs-truva-lp",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm",
+                                                        "1.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-tibhar-grass-d-tecs",
@@ -5667,7 +10343,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-garss-d-tecs"
+                      "url":  "https://www.masatenisi.com/tibhar-garss-d-tecs",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm",
+                                                        "1.2 mm",
+                                                        "1.6 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-tibhar-grass-d-tecs-gs-yesil",
@@ -5678,7 +10364,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-grass-d-tecs-gs"
+                      "url":  "https://www.masatenisi.com/tibhar-grass-d-tecs-gs",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "thicknesses":  ["OX (Süngersiz)"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-tsp-victas-curl-p-1",
@@ -5689,7 +10379,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tspvictas-curl-p-1"
+                      "url":  "https://www.masatenisi.com/tspvictas-curl-p-1",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm",
+                                                        "1.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-tsp-victas-curl-p-2",
@@ -5700,7 +10399,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tspvictas-curl-p-2"
+                      "url":  "https://www.masatenisi.com/tspvictas-curl-p-2",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "0.5 mm",
+                                                        "1.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-tsp-victas-curl-p-3",
@@ -5711,7 +10418,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tspvictas-curl-p-3"
+                      "url":  "https://www.masatenisi.com/tspvictas-curl-p-3",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "0.5 mm",
+                                                        "1.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-xiom-vega-lpo",
@@ -5722,7 +10437,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2640,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/xiom-vega-lpo"
+                      "url":  "https://www.masatenisi.com/xiom-vega-lpo",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["1.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-yinhe-neptune",
@@ -5733,7 +10453,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/YINHE-NEPTUNE"
+                      "url":  "https://www.masatenisi.com/YINHE-NEPTUNE",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-yinhe-qing",
@@ -5744,7 +10472,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-qing1"
+                      "url":  "https://www.masatenisi.com/yinhe-qing1",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-yinhe-qing-soft",
@@ -5755,7 +10489,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-qing-soft"
+                      "url":  "https://www.masatenisi.com/yinhe-qing-soft",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["0.5 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-long_pips-yinhe-super-kim",
@@ -5766,7 +10505,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  1320,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/yinhe-super-kim"
+                      "url":  "https://www.masatenisi.com/yinhe-super-kim",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["OX (Süngersiz)"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-anti-butterfly-super-anti",
@@ -5777,7 +10521,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2220,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/butterfly-super-anti"
+                      "url":  "https://www.masatenisi.com/butterfly-super-anti",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.9 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-anti-dr-neubauer-a-b-s-2",
@@ -5788,7 +10537,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.-neubauer-a.b.s.-2"
+                      "url":  "https://www.masatenisi.com/dr.-neubauer-a.b.s.-2",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.3 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-anti-dr-neubauer-a-b-s-2-pro",
@@ -5799,7 +10553,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3960,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-a.b.s.-2-pro"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-a.b.s.-2-pro",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-anti-dr-neubauer-a-b-s-2-soft",
@@ -5810,7 +10569,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.-neubauer-a.b.s.-2-soft"
+                      "url":  "https://www.masatenisi.com/dr.-neubauer-a.b.s.-2-soft",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.1 mm",
+                                                        "2.5 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-anti-dr-neubauer-a-b-s-3",
@@ -5821,7 +10588,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-a.b.s.-3"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-a.b.s.-3",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-anti-dr-neubauer-a-b-s-3-pro",
@@ -5832,7 +10607,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  3960,
                       "inStock":  false,
-                      "url":  "https://www.masatenisi.com/dr.neubauer-a.b.s.-3-pro"
+                      "url":  "https://www.masatenisi.com/dr.neubauer-a.b.s.-3-pro",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-masatenisi_com-anti-tibhar-ellen",
@@ -5843,7 +10626,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Masatenisi.com",
                       "priceTry":  2160,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi.com/tibhar-ellen-"
+                      "url":  "https://www.masatenisi.com/tibhar-ellen-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-timo-boll-zlc",
@@ -5854,7 +10645,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  19188,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/timo-boll-zlc"
+                      "url":  "https://www.masatenisi-market.com/urun/timo-boll-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ZLC Karbon",
+                                    "katmanRaw":  "5+2ZylonCarbon",
+                                    "weightG":  87,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-viscaria-super-alc",
@@ -5865,7 +10669,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  21120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/viscaria-super-alc"
+                      "url":  "https://www.masatenisi-market.com/urun/viscaria-super-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-balsa-carbo-certran-fibre",
@@ -5876,7 +10690,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4914,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/balsa-carbo-certran-fibre"
+                      "url":  "https://www.masatenisi-market.com/urun/balsa-carbo-certran-fibre",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 FIBREGLASS CARBON",
+                                    "weightG":  75,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-defplay-classic-senso",
@@ -5887,7 +10711,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3510,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/defplay-classic-senso"
+                      "url":  "https://www.masatenisi-market.com/urun/defplay-classic-senso",
+                      "specs":  {
+                                    "handles":  ["ST"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-allround-classic-cybershape",
@@ -5898,7 +10725,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5274,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/allround-classic-cybershape"
+                      "url":  "https://www.masatenisi-market.com/urun/allround-classic-cybershape",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 KAT",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-legnos",
@@ -5909,7 +10746,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3894,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/legnos"
+                      "url":  "https://www.masatenisi-market.com/urun/legnos",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-classic-allround",
@@ -5920,7 +10760,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5220,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/classic-allround"
+                      "url":  "https://www.masatenisi-market.com/urun/classic-allround",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "6+3 SYNTHETIC Katmanlı Fiber",
+                                    "weightG":  85,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-persson-power-ar",
@@ -5931,7 +10780,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3474,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/persson-power-ar"
+                      "url":  "https://www.masatenisi-market.com/urun/persson-power-ar",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 KAT",
+                                    "weightG":  82,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-waldner-exclusive-ar",
@@ -5942,7 +10800,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2250,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/waldner-exclusive-ar"
+                      "url":  "https://www.masatenisi-market.com/urun/waldner-exclusive-ar",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 KAT",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-allround-evolution",
@@ -5953,7 +10821,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3594,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/allround-evolution"
+                      "url":  "https://www.masatenisi-market.com/urun/allround-evolution",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  76,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-fan-zhendong-super-alc",
@@ -5964,7 +10841,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  21120,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/fan-zhendong-super-alc"
+                      "url":  "https://www.masatenisi-market.com/urun/fan-zhendong-super-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 SUPER Arylatye Carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Orta-Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-zhang-jike-new-era-off",
@@ -5975,7 +10862,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  8610,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/zhang-jike-new-era-off"
+                      "url":  "https://www.masatenisi-market.com/urun/zhang-jike-new-era-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta"
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-acoustic-carbon-inner-g-revision",
@@ -5986,7 +10882,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  13350,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/acoustic-carbon-inner-g-revision"
+                      "url":  "https://www.masatenisi-market.com/urun/acoustic-carbon-inner-g-revision",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-pure-cybershape",
@@ -5997,7 +10896,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  7620,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/pure-cybershape"
+                      "url":  "https://www.masatenisi-market.com/urun/pure-cybershape",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7 KAT / Üst Yüzey Limba",
+                                    "weightG":  88,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "ST",
+                                                    "FL"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-cybershape-wood-cwt",
@@ -6019,7 +10931,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  6900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/clipper-cybershape"
+                      "url":  "https://www.masatenisi-market.com/urun/clipper-cybershape",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5+2 KAT",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "ST",
+                                                    "FL"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-ease-carbon",
@@ -6030,7 +10955,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4314,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/ease-carbon"
+                      "url":  "https://www.masatenisi-market.com/urun/ease-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-cybershape-carbon-cwt",
@@ -6041,7 +10969,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  20220,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/cybershape-cwt"
+                      "url":  "https://www.masatenisi-market.com/urun/cybershape-cwt",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 CARBON COMPOSIT KAT",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "ST",
+                                                    "FL"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-cybershape-wood-off",
@@ -6052,7 +10993,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  9234,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/cybershape-wood-off"
+                      "url":  "https://www.masatenisi-market.com/urun/cybershape-wood-off",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 KAT",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "ST",
+                                                    "FL"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-fan-zhendong-alc",
@@ -6063,7 +11017,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  16500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/fan-zhendong-alc"
+                      "url":  "https://www.masatenisi-market.com/urun/fan-zhendong-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5 KAT +2 ALC",
+                                    "weightG":  87,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-harimoto-innerforce-super-zlc",
@@ -6074,7 +11038,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  35100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/harimoto-innerforce-super-zlc-raket-tahtasi"
+                      "url":  "https://www.masatenisi-market.com/urun/harimoto-innerforce-super-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ZLC Karbon",
+                                    "katmanRaw":  "5+2 ZYLON CARBON",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-harimoto-innerforce-zlc",
@@ -6085,7 +11059,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  26280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/harimoto-innerforce-zlc"
+                      "url":  "https://www.masatenisi-market.com/urun/harimoto-innerforce-zlc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ZLC Karbon",
+                                    "katmanRaw":  "5+2 Zylon Carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-clipper-cr-dolu-sap",
@@ -6096,7 +11080,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4794,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/clipper-cr-dolu-sap"
+                      "url":  "https://www.masatenisi-market.com/urun/clipper-cr-dolu-sap",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7 KAT",
+                                    "weightG":  82,
+                                    "hardness":  "Sert",
+                                    "handles":  ["PEN"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-violin-off",
@@ -6107,7 +11101,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  12696,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/violin-ne-6757-off"
+                      "url":  "https://www.masatenisi-market.com/urun/violin-ne-6757-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-waldner-dicon",
@@ -6118,7 +11115,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3474,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/waldner-dicon"
+                      "url":  "https://www.masatenisi-market.com/urun/waldner-dicon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 KAT",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-original-senso-v-1",
@@ -6129,7 +11136,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4074,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/donic-original-senso-v-1"
+                      "url":  "https://www.masatenisi-market.com/urun/donic-original-senso-v-1",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-viscaria",
@@ -6140,7 +11150,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  17100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/viscaria"
+                      "url":  "https://www.masatenisi-market.com/urun/viscaria",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 ALC Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 Arylate Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-persson-powerplay",
@@ -6151,7 +11171,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3474,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/persson-powerplay-1"
+                      "url":  "https://www.masatenisi-market.com/urun/persson-powerplay-1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7 KAT",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-waldner-senso-carbon-v-1",
@@ -6162,7 +11192,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5190,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/waldner-senso-carbon-v-1"
+                      "url":  "https://www.masatenisi-market.com/urun/waldner-senso-carbon-v-1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  85,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-timo-boll-alc",
@@ -6173,7 +11212,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  17100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/timo-boll-alc"
+                      "url":  "https://www.masatenisi-market.com/urun/timo-boll-alc",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate Carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-zhang-jike-original-carbon",
@@ -6184,7 +11233,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  10050,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/zhanj-jike-original-carbon"
+                      "url":  "https://www.masatenisi-market.com/urun/zhanj-jike-original-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-wavy-ultra-fibre",
@@ -6195,7 +11247,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  8340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/wavy-ultra-fibre"
+                      "url":  "https://www.masatenisi-market.com/urun/wavy-ultra-fibre",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5+2 KAT / OUTER FIBER",
+                                    "weightG":  86,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-whiper-outer-carbon",
@@ -6206,7 +11268,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/whiper-outer-carbon"
+                      "url":  "https://www.masatenisi-market.com/urun/whiper-outer-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 KAT / HYRAMID CARBON",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-cybershape-carbon-cwt-truls-edition",
@@ -6217,7 +11289,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  22500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/cybershape-carbon-cwt-truls-edition"
+                      "url":  "https://www.masatenisi-market.com/urun/cybershape-carbon-cwt-truls-edition",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 (Wood +Carbon fiber CCF) Black Koto",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "ST",
+                                                    "FL"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-cybershape-carbon",
@@ -6228,7 +11313,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  17700,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/cybershape-carbon"
+                      "url":  "https://www.masatenisi-market.com/urun/cybershape-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 (Wood +Carbon fiber)",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-dynasty-carbon-xu-xin-edition",
@@ -6239,7 +11334,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  18474,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dynasty-carbon-xu-xin"
+                      "url":  "https://www.masatenisi-market.com/urun/dynasty-carbon-xu-xin",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 TEXTREME CARBON KATMAN",
+                                    "weightG":  86,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-jun-mizutani-super-zlc",
@@ -6250,7 +11355,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  35100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/jun-mizutani-super-zlc"
+                      "url":  "https://www.masatenisi-market.com/urun/jun-mizutani-super-zlc",
+                      "specs":  {
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Super ZLC",
+                                    "katmanRaw":  "5 wood + 2 Süper ZLC",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-original-true-carbon",
@@ -6261,7 +11378,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  7170,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/ovtcharov-true-carbon"
+                      "url":  "https://www.masatenisi-market.com/urun/ovtcharov-true-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "7 KAT",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-balsa-carbo-fleece",
@@ -6272,7 +11399,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4914,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/balsa-carbo-fleece"
+                      "url":  "https://www.masatenisi-market.com/urun/balsa-carbo-fleece",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "7 KAT",
+                                    "weightG":  72,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-carbonado-45",
@@ -6283,7 +11420,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  13740,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/carbonado-45"
+                      "url":  "https://www.masatenisi-market.com/urun/carbonado-45",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-epox-topspeed",
@@ -6294,7 +11434,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3600,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/epox-topspeed"
+                      "url":  "https://www.masatenisi-market.com/urun/epox-topspeed",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 KAT",
+                                    "weightG":  88,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-waldner-ultra-senso-carbon",
@@ -6305,7 +11455,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5190,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/waldner-ultra-senso-carbon"
+                      "url":  "https://www.masatenisi-market.com/urun/waldner-ultra-senso-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "7 Kat",
+                                    "weightG":  80,
+                                    "hardness":  "Orta-Sert",
+                                    "handles":  [
+                                                    "ST",
+                                                    "FL"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-persson-power-carbon-senso-v1",
@@ -6316,7 +11479,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4914,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/persson-senso-carbon"
+                      "url":  "https://www.masatenisi-market.com/urun/persson-senso-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-original-carbospeed",
@@ -6327,7 +11500,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/original-carbospeed"
+                      "url":  "https://www.masatenisi-market.com/urun/original-carbospeed",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5 + 2 CARBON",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-clipper-wood",
@@ -6338,7 +11521,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4554,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/clipper-wood"
+                      "url":  "https://www.masatenisi-market.com/urun/clipper-wood",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "handles":  ["PEN"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-whiper-inner-carbon",
@@ -6349,7 +11541,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/whiper-inner-carbon"
+                      "url":  "https://www.masatenisi-market.com/urun/whiper-inner-carbon",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon/Fiber",
+                                    "katmanRaw":  "5+2 KAT / Sentetik fiberli katman",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-energy-wood-v2",
@@ -6360,7 +11562,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5754,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/energy-wood-v2"
+                      "url":  "https://www.masatenisi-market.com/urun/energy-wood-v2",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 KAT",
+                                    "weightG":  85,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-burn-off",
@@ -6371,7 +11582,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3600,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/burn-off"
+                      "url":  "https://www.masatenisi-market.com/urun/burn-off",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 KAT",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-blade-offensive-classic",
@@ -6382,7 +11603,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4314,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/offensive-classic"
+                      "url":  "https://www.masatenisi-market.com/urun/offensive-classic",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  82,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-calibra-lt-sound",
@@ -6393,7 +11623,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/calibra-lt-sound"
+                      "url":  "https://www.masatenisi-market.com/urun/calibra-lt-sound",
+                      "specs":  {
+                                    "hardness":  "Yumuşak",
+                                    "hardnessDeg":  42,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-tenergy-05-fx",
@@ -6404,7 +11639,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/tenergy-05-fx"
+                      "url":  "https://www.masatenisi-market.com/urun/tenergy-05-fx",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-tenergy-05",
@@ -6415,7 +11655,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/tenergy-05"
+                      "url":  "https://www.masatenisi-market.com/urun/tenergy-05",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dna-platinum-xh",
@@ -6426,7 +11671,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dna-platinum-xh"
+                      "url":  "https://www.masatenisi-market.com/urun/dna-platinum-xh",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  52.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-tibhar-k3-hybrid",
@@ -6437,7 +11688,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4620,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/tibhar-k3-hybrid"
+                      "url":  "https://www.masatenisi-market.com/urun/tibhar-k3-hybrid",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-mantra-sound",
@@ -6448,7 +11704,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2154,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/mantra-sound"
+                      "url":  "https://www.masatenisi-market.com/urun/mantra-sound",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dna-platinum-s",
@@ -6459,7 +11720,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dna-platinum-s"
+                      "url":  "https://www.masatenisi-market.com/urun/dna-platinum-s",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "hardnessDeg":  43.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dignics-64",
@@ -6470,7 +11737,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dignics-64"
+                      "url":  "https://www.masatenisi-market.com/urun/dignics-64",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluestorm-big-slam",
@@ -6481,7 +11753,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-big-slam"
+                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-big-slam",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluestorm-z3",
@@ -6492,7 +11769,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-z3"
+                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-z3",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-mantra-s",
@@ -6503,7 +11785,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2874,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/mantra-s"
+                      "url":  "https://www.masatenisi-market.com/urun/mantra-s",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "hardnessDeg":  42,
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-desto-f-3-big-slam",
@@ -6514,7 +11802,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2790,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/desto-f-3-big-slam"
+                      "url":  "https://www.masatenisi-market.com/urun/desto-f-3-big-slam",
+                      "specs":  {
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-desto-f2",
@@ -6525,7 +11817,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2790,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/desto-f2"
+                      "url":  "https://www.masatenisi-market.com/urun/desto-f2",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-coppa-e1",
@@ -6536,7 +11831,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2394,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/coppa-e1"
+                      "url":  "https://www.masatenisi-market.com/urun/coppa-e1",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-coppa-e2",
@@ -6547,7 +11845,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2394,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/coppa-e2"
+                      "url":  "https://www.masatenisi-market.com/urun/coppa-e2",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-helix-hybrid-m",
@@ -6558,7 +11859,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4434,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/helix-hybrid-m"
+                      "url":  "https://www.masatenisi-market.com/urun/helix-hybrid-m",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta-Sert",
+                                    "hardnessDeg":  47.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluegrip-j3",
@@ -6569,7 +11876,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3510,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluegrip-j3"
+                      "url":  "https://www.masatenisi-market.com/urun/bluegrip-j3",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluegrip-j2",
@@ -6580,7 +11892,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3510,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluegrip-j2"
+                      "url":  "https://www.masatenisi-market.com/urun/bluegrip-j2",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  52.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dynaryz-acc",
@@ -6591,7 +11909,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dynaryz-acc-1"
+                      "url":  "https://www.masatenisi-market.com/urun/dynaryz-acc-1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "hardnessDeg":  47.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-mantra-control",
@@ -6602,7 +11926,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  1398,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/mantra-control"
+                      "url":  "https://www.masatenisi-market.com/urun/mantra-control",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Orta-Yumuşak",
+                                    "hardnessDeg":  45,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluestar-a3",
@@ -6613,7 +11943,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluestar-a3"
+                      "url":  "https://www.masatenisi-market.com/urun/bluestar-a3",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dna-hybrid-m",
@@ -6624,7 +11959,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dna-hybrid-m"
+                      "url":  "https://www.masatenisi-market.com/urun/dna-hybrid-m",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  52.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-mantra-pro-m",
@@ -6635,7 +11976,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2874,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/mantra-pro-m"
+                      "url":  "https://www.masatenisi-market.com/urun/mantra-pro-m",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "hardnessDeg":  47.5,
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluestorm-pro-am",
@@ -6646,7 +11993,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-pro-am"
+                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-pro-am",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-rasanter-r45",
@@ -6657,7 +12009,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/rasanter-r45"
+                      "url":  "https://www.masatenisi-market.com/urun/rasanter-r45",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dynaryz-agr",
@@ -6668,7 +12025,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dynaryz-agr"
+                      "url":  "https://www.masatenisi-market.com/urun/dynaryz-agr",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dignics-80",
@@ -6679,7 +12041,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dignics-80"
+                      "url":  "https://www.masatenisi-market.com/urun/dignics-80",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluestorm-z1-turbo",
@@ -6690,7 +12057,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-z1-turbo"
+                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-z1-turbo",
+                      "specs":  {
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluestorm-z1",
@@ -6701,7 +12072,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-z1"
+                      "url":  "https://www.masatenisi-market.com/urun/bluestorm-z1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-fastarc-g1",
@@ -6712,7 +12088,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3594,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/fastarc-g1"
+                      "url":  "https://www.masatenisi-market.com/urun/fastarc-g1",
+                      "specs":  {
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-desto-f1-plus",
@@ -6723,7 +12106,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2790,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/desto-f1-plus"
+                      "url":  "https://www.masatenisi-market.com/urun/desto-f1-plus",
+                      "specs":  {
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-liga",
@@ -6734,7 +12124,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  834,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/liga"
+                      "url":  "https://www.masatenisi-market.com/urun/liga",
+                      "specs":  {
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluefire-m-2",
@@ -6745,7 +12139,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3234,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluefire-m-2"
+                      "url":  "https://www.masatenisi-market.com/urun/bluefire-m-2",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta-Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-calibra-lt",
@@ -6756,7 +12155,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/calibra-lt"
+                      "url":  "https://www.masatenisi-market.com/urun/calibra-lt",
+                      "specs":  {
+                                    "hardness":  "Orta",
+                                    "hardnessDeg":  47.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-hybrid-mk-pro",
@@ -6767,7 +12171,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/hybrid-mk-pro"
+                      "url":  "https://www.masatenisi-market.com/urun/hybrid-mk-pro",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-evolution-mx-d",
@@ -6778,7 +12187,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/evolution-mx-d"
+                      "url":  "https://www.masatenisi-market.com/urun/evolution-mx-d",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-helix-hybrid-xh",
@@ -6789,7 +12203,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4434,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/helix-hybrid-xh"
+                      "url":  "https://www.masatenisi-market.com/urun/helix-hybrid-xh",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  52.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dna-dragon-power-52-5",
@@ -6800,7 +12220,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dna-dragon-power-52-5"
+                      "url":  "https://www.masatenisi-market.com/urun/dna-dragon-power-52-5",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  52.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dynaryz-inferno",
@@ -6811,7 +12237,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3600,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dynaryz-inferno"
+                      "url":  "https://www.masatenisi-market.com/urun/dynaryz-inferno",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-zyre-03",
@@ -6822,7 +12253,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  9480,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/zyre-03"
+                      "url":  "https://www.masatenisi-market.com/urun/zyre-03",
+                      "specs":  {
+                                    "thicknesses":  ["2.7 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-helix-platinum-55",
@@ -6833,7 +12267,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4434,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/helix-platinum-55"
+                      "url":  "https://www.masatenisi-market.com/urun/helix-platinum-55",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  55,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-helix-platinum-xh",
@@ -6844,7 +12284,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4434,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/helix-platinum-xh"
+                      "url":  "https://www.masatenisi-market.com/urun/helix-platinum-xh",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluegrip-j1",
@@ -6855,7 +12298,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3510,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluegrip-j1"
+                      "url":  "https://www.masatenisi-market.com/urun/bluegrip-j1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  55,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dynaryz-zgr",
@@ -6866,7 +12315,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dynaryz-zgr"
+                      "url":  "https://www.masatenisi-market.com/urun/dynaryz-zgr",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dna-dragon-power-55",
@@ -6877,7 +12331,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dragon-power-55"
+                      "url":  "https://www.masatenisi-market.com/urun/dragon-power-55",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  55,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluestar-a2",
@@ -6888,7 +12348,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/donic-bluestar-a2"
+                      "url":  "https://www.masatenisi-market.com/urun/donic-bluestar-a2",
+                      "specs":  {
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-v22-double-extra",
@@ -6899,7 +12363,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4074,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/v22-double-extra"
+                      "url":  "https://www.masatenisi-market.com/urun/v22-double-extra",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-mantra-pro-xh",
@@ -6910,7 +12377,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2874,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/mantra-pro-xh"
+                      "url":  "https://www.masatenisi-market.com/urun/mantra-pro-xh",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-mantra-pro-h",
@@ -6921,7 +12393,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2874,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/mantra-pro-h"
+                      "url":  "https://www.masatenisi-market.com/urun/mantra-pro-h",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  50,
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dna-hybrid-xh",
@@ -6932,7 +12410,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dna-hybrid-xh"
+                      "url":  "https://www.masatenisi-market.com/urun/dna-hybrid-xh",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  52.5,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dna-hybrid-h",
@@ -6943,7 +12427,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4194,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dna-hybrid-h"
+                      "url":  "https://www.masatenisi-market.com/urun/dna-hybrid-h",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  50,
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-bluestar-a-1",
@@ -6954,7 +12444,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/bluestar-a-1"
+                      "url":  "https://www.masatenisi-market.com/urun/bluestar-a-1",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dna-dragon-grip-55",
@@ -6965,7 +12460,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dna-dragon-grip-55"
+                      "url":  "https://www.masatenisi-market.com/urun/dna-dragon-grip-55",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  55,
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dignics-09c",
@@ -6976,7 +12477,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dignics-09c"
+                      "url":  "https://www.masatenisi-market.com/urun/dignics-09c",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-dignics-05",
@@ -6987,7 +12491,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/dignics-05"
+                      "url":  "https://www.masatenisi-market.com/urun/dignics-05",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-evolution-mx-s",
@@ -6998,7 +12507,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/evolution-mx-s"
+                      "url":  "https://www.masatenisi-market.com/urun/evolution-mx-s",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-moristo-sp",
@@ -7009,7 +12526,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/moristo-sp"
+                      "url":  "https://www.masatenisi-market.com/urun/moristo-sp",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-impartial-xb",
@@ -7020,7 +12542,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/impartial-xb"
+                      "url":  "https://www.masatenisi-market.com/urun/impartial-xb",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-symmetry",
@@ -7031,7 +12556,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2394,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/symmetry"
+                      "url":  "https://www.masatenisi-market.com/urun/symmetry",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta-Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-baxster-f1-a",
@@ -7042,7 +12572,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2754,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/baxster-f1-a"
+                      "url":  "https://www.masatenisi-market.com/urun/baxster-f1-a",
+                      "specs":  {
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-slice-cd",
@@ -7053,7 +12586,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2514,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/slice-cd"
+                      "url":  "https://www.masatenisi-market.com/urun/slice-cd",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["1.8 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-alligator-anti",
@@ -7064,18 +12602,28 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  1914,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/alligator-anti"
+                      "url":  "https://www.masatenisi-market.com/urun/alligator-anti",
+                      "specs":  {
+                                    "thicknesses":  ["1.5 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-vertical-55",
                       "name":  "VERTICAL 55",
                       "brand":  "Stıga",
-                      "category":  "smooth",
+                      "category":  "long_pips",
                       "storeId":  "detaspor",
                       "storeName":  "Deta Spor",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/vertical-55"
+                      "url":  "https://www.masatenisi-market.com/urun/vertical-55",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "0.6 mm",
+                                                        "1.3 mm",
+                                                        "1.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-killer-pro",
@@ -7086,40 +12634,62 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/killer-pro"
+                      "url":  "https://www.masatenisi-market.com/urun/killer-pro",
+                      "specs":  {
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-feint-long-3",
                       "name":  "FEINT Long 3",
                       "brand":  "Butterfly",
-                      "category":  "smooth",
+                      "category":  "long_pips",
                       "storeId":  "detaspor",
                       "storeName":  "Deta Spor",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/feint-long-3"
+                      "url":  "https://www.masatenisi-market.com/urun/feint-long-3",
+                      "specs":  {
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["1.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-piranja-formula-tec",
                       "name":  "PIRANJA Formula Tec",
                       "brand":  "Donıc",
-                      "category":  "smooth",
+                      "category":  "long_pips",
                       "storeId":  "detaspor",
                       "storeName":  "Deta Spor",
                       "priceTry":  3234,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/piranja-formula-tec"
+                      "url":  "https://www.masatenisi-market.com/urun/piranja-formula-tec",
+                      "specs":  {
+                                    "hardness":  "Orta-Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "1.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-smooth-feint-long-2",
                       "name":  "FEINT LONG 2",
                       "brand":  "Butterfly",
-                      "category":  "smooth",
+                      "category":  "long_pips",
                       "storeId":  "detaspor",
                       "storeName":  "Deta Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/feint-long-2"
+                      "url":  "https://www.masatenisi-market.com/urun/feint-long-2",
+                      "specs":  {
+                                    "thicknesses":  ["1.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-short_pips-moristo-sp",
@@ -7130,7 +12700,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2280,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/moristo-sp"
+                      "url":  "https://www.masatenisi-market.com/urun/moristo-sp",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-short_pips-impartial-xb",
@@ -7141,7 +12716,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  5340,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/impartial-xb"
+                      "url":  "https://www.masatenisi-market.com/urun/impartial-xb",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-short_pips-symmetry",
@@ -7152,7 +12730,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2394,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/symmetry"
+                      "url":  "https://www.masatenisi-market.com/urun/symmetry",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta-Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-short_pips-baxster-f1-a",
@@ -7163,7 +12746,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2754,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/baxster-f1-a"
+                      "url":  "https://www.masatenisi-market.com/urun/baxster-f1-a",
+                      "specs":  {
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-long_pips-vertical-55",
@@ -7174,7 +12760,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  2940,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/vertical-55"
+                      "url":  "https://www.masatenisi-market.com/urun/vertical-55",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "0.6 mm",
+                                                        "1.3 mm",
+                                                        "1.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-long_pips-killer-pro",
@@ -7185,7 +12778,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/killer-pro"
+                      "url":  "https://www.masatenisi-market.com/urun/killer-pro",
+                      "specs":  {
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-long_pips-feint-long-3",
@@ -7196,7 +12797,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/feint-long-3"
+                      "url":  "https://www.masatenisi-market.com/urun/feint-long-3",
+                      "specs":  {
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["1.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-long_pips-piranja-formula-tec",
@@ -7207,7 +12812,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3234,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/piranja-formula-tec"
+                      "url":  "https://www.masatenisi-market.com/urun/piranja-formula-tec",
+                      "specs":  {
+                                    "hardness":  "Orta-Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "1.2 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-long_pips-feint-long-2",
@@ -7218,7 +12830,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/feint-long-2"
+                      "url":  "https://www.masatenisi-market.com/urun/feint-long-2",
+                      "specs":  {
+                                    "thicknesses":  ["1.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-detaspor-anti-alligator-anti",
@@ -7229,7 +12844,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Deta Spor",
                       "priceTry":  1914,
                       "inStock":  true,
-                      "url":  "https://www.masatenisi-market.com/urun/alligator-anti"
+                      "url":  "https://www.masatenisi-market.com/urun/alligator-anti",
+                      "specs":  {
+                                    "thicknesses":  ["1.5 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-timo-boll-zlc-raket-tahtasi",
@@ -7240,7 +12858,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  19188,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/off-50/butterfly-timo-boll-zlc-raket-tahtasi-3"
+                      "url":  "https://spinspor.com.tr/off-50/butterfly-timo-boll-zlc-raket-tahtasi-3",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ZLC Karbon",
+                                    "katmanRaw":  "5 ağaç + 2 zylon carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-timo-boll-alc-raket-tahtasi",
@@ -7251,7 +12883,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  17160,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-timo-boll-alc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-timo-boll-alc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon/Fiber (5 Katman)",
+                                    "katmanRaw":  "5",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-innerforce-zlf-raket-tahtasi",
@@ -7262,7 +12908,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8280,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-innerforce-zlf-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-innerforce-zlf-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ZLC Karbon",
+                                    "katmanRaw":  "5 ağaç+ 2 zylon carbon",
+                                    "weightG":  86,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "AN",
+                                                    "ST",
+                                                    "FL"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-jun-mizutani-raket-tahtasi",
@@ -7273,7 +12933,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  23988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-jun-mizutani-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-jun-mizutani-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ZLC Karbon",
+                                    "katmanRaw":  "5 ağaç + 2 zylon karbon",
+                                    "weightG":  91,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-petr-korbel-sk7-raket-tahtas",
@@ -7284,7 +12958,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-petr-korbel-sk7-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-petr-korbel-sk7-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7 ağaç",
+                                    "weightG":  95,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-petr-korbel-raket-tahtasi",
@@ -7295,7 +12983,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-petr-korbel-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-petr-korbel-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 ağaç",
+                                    "weightG":  91,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-balsa-carbo-x5-raket-tahtasi",
@@ -7306,7 +13008,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4920,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-balsa-carbo-x5-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-balsa-carbo-x5-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5 ağaç + 2 carbon",
+                                    "weightG":  83,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-zoran-primorac-off-raket-tah",
@@ -7317,7 +13033,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-zoran-primorac-off-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-zoran-primorac-off-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 ağaç",
+                                    "weightG":  86,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-viscaria-raket-tahtasi",
@@ -7328,7 +13058,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  17100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-viscaria-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-viscaria-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-zhang-jike-zlc-raket-tahtasi",
@@ -7339,7 +13077,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  24180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-zhang-jike-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-zhang-jike-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5+2",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-jun-mizutani-super-zlc-raket",
@@ -7350,7 +13102,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  35400,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-jun-mizutani-super-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-jun-mizutani-super-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Super ZLC",
+                                    "katmanRaw":  "5 wood + 2 Süper ZLC",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-clipper-cr-wrb-raket-tahtasi",
@@ -7361,7 +13127,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4794,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/stiga-clipper-cr-wrb-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/stiga-clipper-cr-wrb-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-samsonov-alpha-sgs",
@@ -7372,7 +13152,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-samsonov-alpha-sgs"
+                      "url":  "https://spinspor.com.tr/tibhar-samsonov-alpha-sgs",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-zhang-jike-t5000-raket-tahta",
@@ -7383,7 +13177,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  16104,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-zhang-jike-t5000-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-zhang-jike-t5000-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5+2",
+                                    "weightG":  87,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-samsonov-alpha-raket-tahtasi",
@@ -7394,7 +13202,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2160,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-samsonov-alpha-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/tibhar-samsonov-alpha-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-friendship-l-1-pro-wood",
@@ -7405,7 +13227,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1260,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/friendship-l-1-pro-wood"
+                      "url":  "https://spinspor.com.tr/friendship-l-1-pro-wood",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5+2 Pro wood",
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-primorac-carbon-raket-tahtasi",
@@ -7416,7 +13247,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  11988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/primorac-carbon-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/primorac-carbon-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  86,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-garaydia-alc-off-raket-tahtasi",
@@ -7427,7 +13271,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  15120,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/garaydia-alc-off-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/garaydia-alc-off-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 ALC Karbon (5 Katman)",
+                                    "katmanRaw":  "3 Ağaç + 2 Arylate CARBON (ALC)",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-a-grubba-all-yeni",
@@ -7438,7 +13296,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/a-grubba-all-yeni"
+                      "url":  "https://spinspor.com.tr/a-grubba-all-yeni",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-innerforce-layer-zlc-raket-tahtasi",
@@ -7449,7 +13321,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  22200,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/innerforce-layer-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/innerforce-layer-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ZLC Karbon",
+                                    "katmanRaw":  "5 ağaç+ 2 zylon carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-freitas-alc-raket-tahtasi",
@@ -7460,7 +13346,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  18180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/freitas-alc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/freitas-alc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5+2 Arylate carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-new-logo-allround-raket-tahtasi",
@@ -7471,7 +13371,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1980,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/new-logo-allround-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/new-logo-allround-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Ağaç",
+                                    "weightG":  78,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-apolonia-zlc-raket-tahtasi",
@@ -7482,7 +13396,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  25080,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/apolonia-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/apolonia-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5+2 carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-new-logo-offensive-raket-tahtasi",
@@ -7493,7 +13421,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2220,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/new-logo-offensive-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/new-logo-offensive-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 ağaç",
+                                    "weightG":  80,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-sk-carbon-raket-tahtasi",
@@ -7504,7 +13446,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  10080,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/sk-carbon-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/sk-carbon-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Tamca Karbon (5 Katman)",
+                                    "katmanRaw":  "3 Ağaç + 2 TAMCA5000",
+                                    "weightG":  80,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-a-1",
@@ -7515,7 +13471,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1686,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/A-1"
+                      "url":  "https://spinspor.com.tr/A-1",
+                      "specs":  {
+                                    "weightG":  86,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-a-3",
@@ -7526,7 +13486,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1176,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/A-3"
+                      "url":  "https://spinspor.com.tr/A-3",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-z-3",
@@ -7537,7 +13500,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2964,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/Z-3"
+                      "url":  "https://spinspor.com.tr/Z-3",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-moonlight-dolphin",
@@ -7548,7 +13514,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4380,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/MOONLIGHT-DOLPHIN"
+                      "url":  "https://spinspor.com.tr/MOONLIGHT-DOLPHIN",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-starshine-dolphin",
@@ -7559,7 +13528,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4776,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/STARSHINE-DOLPHIN"
+                      "url":  "https://spinspor.com.tr/STARSHINE-DOLPHIN",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-sunshine-dolphin",
@@ -7570,7 +13542,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/SUNSHINE-DOLPHIN"
+                      "url":  "https://spinspor.com.tr/SUNSHINE-DOLPHIN",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-v-7",
@@ -7581,7 +13556,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2412,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/V-7"
+                      "url":  "https://spinspor.com.tr/V-7",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-timo-boll-caf-off",
@@ -7592,7 +13570,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  10080,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/timo-boll-caf-off"
+                      "url":  "https://spinspor.com.tr/timo-boll-caf-off",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon (5 Katman)",
+                                    "katmanRaw":  "3+2 carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-harimoto-alc-raket-tahtasi",
@@ -7603,7 +13595,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  17988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-harimoto-alc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-harimoto-alc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ALC Karbon",
+                                    "katmanRaw":  "5 + 2 Arylate Carbon",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-harimoto-innerforce-zlc-rake",
@@ -7614,7 +13620,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  26388,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-harimoto-innerforce-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-harimoto-innerforce-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-harimoto-innerforce-super-zlc-raket-ta",
@@ -7625,7 +13638,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  35400,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/harimoto-innerforce-super-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/harimoto-innerforce-super-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-match",
@@ -7636,7 +13656,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1500,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-match-"
+                      "url":  "https://spinspor.com.tr/tibhar-match-",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  90,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-smash",
@@ -7647,7 +13676,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1500,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-smash"
+                      "url":  "https://spinspor.com.tr/tibhar-smash",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "plies":  4,
+                                    "composition":  "4_wood",
+                                    "compositionLabel":  "4 Katman Doğal Ağaç",
+                                    "katmanRaw":  "4",
+                                    "weightG":  85,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-waldner-exclusive-ar",
@@ -7658,7 +13696,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2250,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-waldner-exclusive-ar"
+                      "url":  "https://spinspor.com.tr/donic-waldner-exclusive-ar",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-waldner-offensive",
@@ -7669,7 +13710,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-waldner-offensive"
+                      "url":  "https://spinspor.com.tr/donic-waldner-offensive",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-allround-classic",
@@ -7680,7 +13724,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3060,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-allround-classic"
+                      "url":  "https://spinspor.com.tr/tibhar-allround-classic",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-xiom-allround-s",
@@ -7691,7 +13738,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3420,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-allround-s-"
+                      "url":  "https://spinspor.com.tr/xiom-allround-s-",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-gauzy-hl-co-off",
@@ -7702,7 +13752,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5640,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-gauzy-hl-co-off"
+                      "url":  "https://spinspor.com.tr/andro-gauzy-hl-co-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-gauzy-sl-off",
@@ -7713,7 +13766,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8760,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-gauzy-sl-off"
+                      "url":  "https://spinspor.com.tr/andro-gauzy-sl-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-inizio-off",
@@ -7724,7 +13780,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2160,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-inizio-off"
+                      "url":  "https://spinspor.com.tr/andro-inizio-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-kanter-co-off",
@@ -7735,7 +13794,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-kanter-co-off"
+                      "url":  "https://spinspor.com.tr/andro-kanter-co-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-novacell-all-s",
@@ -7746,7 +13808,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-novacell-alls"
+                      "url":  "https://spinspor.com.tr/andro-novacell-alls",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-novacell-off-s",
@@ -7757,7 +13822,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-novacell-offs"
+                      "url":  "https://spinspor.com.tr/andro-novacell-offs",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-timber-5-off",
@@ -7768,7 +13836,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-timber-5-off"
+                      "url":  "https://spinspor.com.tr/andro-timber-5-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-timber-7-off",
@@ -7779,7 +13850,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-timber-7-off"
+                      "url":  "https://spinspor.com.tr/andro-timber-7-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-timber-7-off-s",
@@ -7790,7 +13864,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-timber-7-offs"
+                      "url":  "https://spinspor.com.tr/andro-timber-7-offs",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-treiber-ci-off",
@@ -7801,7 +13878,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  6840,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-treiber-ci-off"
+                      "url":  "https://spinspor.com.tr/andro-treiber-ci-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-treiber-fi-off",
@@ -7812,7 +13892,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-treiber-fi-off"
+                      "url":  "https://spinspor.com.tr/andro-treiber-fi-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-treiber-fo-off-s",
@@ -7823,7 +13906,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-treiber-fo-offs"
+                      "url":  "https://spinspor.com.tr/andro-treiber-fo-offs",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-dipper-rosewood",
@@ -7834,7 +13920,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-dipper-rosewood"
+                      "url":  "https://spinspor.com.tr/dhs-dipper-rosewood",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-fang-bo-7",
@@ -7845,7 +13934,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4200,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-fang-bo-7"
+                      "url":  "https://spinspor.com.tr/dhs-fang-bo-7",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-fang-bo-carbon",
@@ -7856,7 +13948,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5400,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-fang-bo-carbon"
+                      "url":  "https://spinspor.com.tr/dhs-fang-bo-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-pg7",
@@ -7867,7 +13962,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2820,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-pg7"
+                      "url":  "https://spinspor.com.tr/dhs-pg7",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-magical-touch",
@@ -7878,7 +13976,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5700,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.neubauer-magical-touch"
+                      "url":  "https://spinspor.com.tr/dr.neubauer-magical-touch",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-matador-texa-balsa-carbon",
@@ -7889,7 +13990,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5880,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.neubauer-matador-texa-balsa-carbon"
+                      "url":  "https://spinspor.com.tr/dr.neubauer-matador-texa-balsa-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-sirocco-sr-a",
@@ -7900,7 +14004,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  900,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-sirocco--sr-a"
+                      "url":  "https://spinspor.com.tr/dhs-sirocco--sr-a",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-alligator-combi",
@@ -7911,7 +14018,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3480,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-alligator-combi"
+                      "url":  "https://spinspor.com.tr/donic-alligator-combi",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-appelgren-exclusive-ar",
@@ -7922,7 +14032,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2250,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-appelgren-exclusive-ar"
+                      "url":  "https://spinspor.com.tr/donic-appelgren-exclusive-ar",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-balsa-carbo-fibre",
@@ -7933,7 +14046,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4914,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-balsa-carbo-fibre"
+                      "url":  "https://spinspor.com.tr/donic-balsa-carbo-fibre",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-balsa-carbo-fleece",
@@ -7944,7 +14060,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4914,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-balsa-carbo-fleece"
+                      "url":  "https://spinspor.com.tr/donic-balsa-carbo-fleece",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-clipper-wrb",
@@ -7955,7 +14074,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4794,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/stiga-clipper-wrb"
+                      "url":  "https://spinspor.com.tr/stiga-clipper-wrb",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-cayman",
@@ -7966,7 +14088,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2880,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-cayman"
+                      "url":  "https://spinspor.com.tr/donic-cayman",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-persson-exclusive-off",
@@ -7977,7 +14102,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2250,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-persson-exclusive-off"
+                      "url":  "https://spinspor.com.tr/donic-persson-exclusive-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-waldner-legend-carbon",
@@ -7988,7 +14116,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4200,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-waldner-legend-carbon"
+                      "url":  "https://spinspor.com.tr/donic-waldner-legend-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-bulldog",
@@ -7999,7 +14130,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.-neubauer-bulldog"
+                      "url":  "https://spinspor.com.tr/dr.-neubauer-bulldog",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-jackpot",
@@ -8010,7 +14144,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4380,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.-neubauer-jackpot"
+                      "url":  "https://spinspor.com.tr/dr.-neubauer-jackpot",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-kung-fu",
@@ -8021,7 +14158,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.-neubauer-kung-fu"
+                      "url":  "https://spinspor.com.tr/dr.-neubauer-kung-fu",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-matador",
@@ -8032,7 +14172,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5700,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.-neubauer-matador"
+                      "url":  "https://spinspor.com.tr/dr.-neubauer-matador",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-world-champion",
@@ -8043,7 +14186,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.-neubauer-world-champion"
+                      "url":  "https://spinspor.com.tr/dr.-neubauer-world-champion",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-world-champion-carbon",
@@ -8054,7 +14200,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.-neubauer-world-champion-carbon"
+                      "url":  "https://spinspor.com.tr/dr.-neubauer-world-champion-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-balsa-allround-50",
@@ -8065,7 +14214,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3540,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-balsa-allround-50"
+                      "url":  "https://spinspor.com.tr/tibhar-balsa-allround-50",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-balsa-fibre-off-60",
@@ -8076,7 +14228,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-balsa-fibre-off-60"
+                      "url":  "https://spinspor.com.tr/tibhar-balsa-fibre-off-60",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-balsa-fibre-tec-75",
@@ -8087,7 +14242,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3900,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-balsa-fibre-tec-75"
+                      "url":  "https://spinspor.com.tr/tibhar-balsa-fibre-tec-75",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-balsa-sgs",
@@ -8098,7 +14256,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2820,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-balsa-sgs"
+                      "url":  "https://spinspor.com.tr/tibhar-balsa-sgs",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-chila-off",
@@ -8109,7 +14270,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-chila-off"
+                      "url":  "https://spinspor.com.tr/tibhar-chila-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-drinkhall-allround",
@@ -8120,7 +14284,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4260,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-drinkhall-allround"
+                      "url":  "https://spinspor.com.tr/tibhar-drinkhall-allround",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-drinkhall-offensive",
@@ -8131,7 +14298,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-drinkhall-offensive"
+                      "url":  "https://spinspor.com.tr/tibhar-drinkhall-offensive",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-lebesson",
@@ -8142,7 +14312,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-lebesson"
+                      "url":  "https://spinspor.com.tr/tibhar-lebesson",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-samsonov-premium-contact",
@@ -8153,7 +14326,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2760,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-samsonov-premium-contact"
+                      "url":  "https://spinspor.com.tr/tibhar-samsonov-premium-contact",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-hitit-5",
@@ -8164,7 +14340,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1332,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/hitit-5"
+                      "url":  "https://spinspor.com.tr/hitit-5",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-hitit-7",
@@ -8175,7 +14354,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1500,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/hitit-7"
+                      "url":  "https://spinspor.com.tr/hitit-7",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-hitit-7-c",
@@ -8186,7 +14368,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1740,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/hitit-7-c"
+                      "url":  "https://spinspor.com.tr/hitit-7-c",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-balat-all",
@@ -8197,7 +14382,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1140,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/balat-all"
+                      "url":  "https://spinspor.com.tr/balat-all",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-kbs-balat-pro-alc",
@@ -8208,7 +14396,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2802,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/kbs-balat-pro-alc"
+                      "url":  "https://spinspor.com.tr/kbs-balat-pro-alc",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-balat-cc",
@@ -8219,7 +14410,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1620,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/balat-cc"
+                      "url":  "https://spinspor.com.tr/balat-cc",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-lin-yun-ju-super-zlc-raket-tahtasi",
@@ -8230,7 +14424,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  35160,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/lin-yun-ju-super-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/lin-yun-ju-super-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-franziska-innerforce-zlc-raket-tahtasi",
@@ -8241,7 +14441,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  25188,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/franziska-innerforce-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/franziska-innerforce-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-ovtcharov-innerforce-alc-raket-tahtasi",
@@ -8252,7 +14458,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  18180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/ovtcharov-innerforce-alc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/ovtcharov-innerforce-alc-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-balsa-carbo-x7-raket-tahtasi",
@@ -8263,7 +14475,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5280,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/balsa-carbo-x7-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/balsa-carbo-x7-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5 ağaç + 2 carbo fiber",
+                                    "weightG":  75,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-timo-boll-forte-iii-raket-tahtasi",
@@ -8274,7 +14500,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5028,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/timo-boll-forte-iii-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/timo-boll-forte-iii-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Katman",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-diode-v-defensive-raket-tahtasi",
@@ -8285,7 +14525,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8040,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/diode-v-defensive-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/diode-v-defensive-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Katman",
+                                    "weightG":  95,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-revoldia-cnf-raket-tahtasi",
@@ -8296,7 +14549,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  33180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/revoldia-cnf-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/revoldia-cnf-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış CNF Fiber",
+                                    "katmanRaw":  "5 Katman + 2 Cellulose Nano Fiber",
+                                    "weightG":  88,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-viscaria-super-alc-raket-tahtasi",
@@ -8307,7 +14570,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  21120,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/viscaria-super-alc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/viscaria-super-alc-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-fan-zhendong-zlc-raket-tahtasi",
@@ -8318,7 +14587,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  24180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/fan-zhendong-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/fan-zhendong-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-fan-zhendong-super-alc",
@@ -8329,7 +14604,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  21120,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/fan-zhendong-super-alc-"
+                      "url":  "https://spinspor.com.tr/fan-zhendong-super-alc-",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-fan-zhendong-super-zlc",
@@ -8340,7 +14621,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  35400,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/fan-zhendong-super-zlc"
+                      "url":  "https://spinspor.com.tr/fan-zhendong-super-zlc",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-falcima-raket-tahtasi",
@@ -8351,7 +14638,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8040,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/falcima-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/falcima-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-hadraw-5-raket-tahtasi",
@@ -8362,7 +14652,18 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8040,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/hadraw-5-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/hadraw-5-raket-tahtasi",
+                      "specs":  {
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5,9 mm kalınlığıyla ahşap hissini ve esnek oyun karakterini destekler.",
+                                    "weightG":  87,
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-innerforce-t5000-raket-tahta",
@@ -8373,7 +14674,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2700,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-innerforce-t5000-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-innerforce-t5000-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Karbon",
+                                    "katmanRaw":  "5 ağaç+ 2 carbon",
+                                    "weightG":  92,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-a-mazunov-raket-tahtasi",
@@ -8384,7 +14699,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  6060,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-a.-mazunov-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-a.-mazunov-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  107,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-innerforce-tamca-ulc-raket-t",
@@ -8395,7 +14724,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4140,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-innerforce-tamca-ulc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-innerforce-tamca-ulc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç Tamca Karbon",
+                                    "katmanRaw":  "5 ağaç + 2 tamca ulc",
+                                    "weightG":  87,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-timo-boll-forte-raket-tahtas",
@@ -8406,7 +14749,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2304,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-timo-boll-forte-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-timo-boll-forte-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 ağaç",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-joo-see-hyuk-raket-tahtasi",
@@ -8417,7 +14774,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2652,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-joo-see-hyuk-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-joo-see-hyuk-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 ağaç",
+                                    "weightG":  95,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-carbo-7-6-wrb-raket-tahtasi",
@@ -8428,7 +14798,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3954,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-carbo-7.6-wrb-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/stiga-carbo-7.6-wrb-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "7 Katman Ağaç + Karbon Kristal",
+                                    "katmanRaw":  "7+6",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-ebenholz-nct-vii-raket-tahtasi",
@@ -8439,7 +14823,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  7140,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-ebenholz-nct-vii-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/stiga-ebenholz-nct-vii-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-rosewood-nct-vii-raket-tahtasi",
@@ -8450,7 +14844,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  7140,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-rosewood-nct-vii-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/stiga-rosewood-nct-vii-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  95,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-avalox-p500-raket-tahtasi",
@@ -8461,7 +14865,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1464,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/avalox-p500-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/avalox-p500-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Yumuşak",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-avalox-p700-raket-tahtasi",
@@ -8472,7 +14886,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1561,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/avalox-p700-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/avalox-p700-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-zhang-jike-super-zlc-raket-t",
@@ -8483,7 +14911,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  35400,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-zhang-jike-super-zlc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-zhang-jike-super-zlc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon/Fiber (5 Katman)",
+                                    "katmanRaw":  "3+2",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-zhang-jike-alc-raket-tahtasi",
@@ -8494,7 +14936,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  14640,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-zhang-jike-alc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-zhang-jike-alc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Karbon/Fiber (5 Katman)",
+                                    "katmanRaw":  "3+2",
+                                    "weightG":  84,
+                                    "hardness":  "Orta-Yumuşak",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-rosewood-xo-raket-tahtasi",
@@ -8505,7 +14961,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  6300,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-rosewood-xo-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/stiga-rosewood-xo-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-hybrid-wood-raket-tahtasi",
@@ -8516,7 +14985,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1380,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-hybrid-wood-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/stiga-hybrid-wood-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  9,
+                                    "composition":  "9_wood",
+                                    "compositionLabel":  "9 Katman Doğal Ağaç",
+                                    "katmanRaw":  "9",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-friendship-z-2",
@@ -8527,7 +15006,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  828,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/friendship-z-2"
+                      "url":  "https://spinspor.com.tr/friendship-z-2",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  86,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-friendship-v-6-aramid-carbon",
@@ -8538,7 +15027,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1392,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/friendship-v-6-aramid-carbon"
+                      "url":  "https://spinspor.com.tr/friendship-v-6-aramid-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Aramid Carbon",
+                                    "weightG":  88,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-friendship-l-3-aramid",
@@ -8549,7 +15048,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1248,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/friendship-l-3-aramid"
+                      "url":  "https://spinspor.com.tr/friendship-l-3-aramid",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Aramid",
+                                    "weightG":  82,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-friendship-a-2-termo-tech",
@@ -8560,7 +15069,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  169,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/friendship-a-2-termo-tech"
+                      "url":  "https://spinspor.com.tr/friendship-a-2-termo-tech",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  86,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-carbo-7-6-sense",
@@ -8571,7 +15090,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  954,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-tahtalar-25/carbo-76-sense"
+                      "url":  "https://spinspor.com.tr/stiga-tahtalar-25/carbo-76-sense",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "7 Katman Ağaç + Karbon Kristal",
+                                    "katmanRaw":  "7+6 carbon",
+                                    "weightG":  85,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-intensity-carbon",
@@ -8582,7 +15114,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2280,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-tahtalar-25/intensity-carbon"
+                      "url":  "https://spinspor.com.tr/stiga-tahtalar-25/intensity-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2Carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-infinity-vps-v",
@@ -8593,7 +15139,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4074,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-tahtalar-25/infinity-carbon"
+                      "url":  "https://spinspor.com.tr/stiga-tahtalar-25/infinity-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-friendship-f-1-kevlar-carbon",
@@ -8604,7 +15164,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  225,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/729"
+                      "url":  "https://spinspor.com.tr/729",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Aramid-Karbon",
+                                    "katmanRaw":  "5+2 Kevlar Carbon",
+                                    "weightG":  82,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-giant-dragon-fiberpotance-3k-carbon-of",
@@ -8615,7 +15185,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  490,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/giant-dragon-fiberpotance-3k-carbon-off-"
+                      "url":  "https://spinspor.com.tr/giant-dragon-fiberpotance-3k-carbon-off-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  8,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 3 Dış Karbon",
+                                    "katmanRaw":  "5 AĞAÇ + 3K KARBON",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-hadraw-revolver-r-off-raket-tahtasi",
@@ -8626,7 +15206,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2212,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/hadraw-revolver-r-"
+                      "url":  "https://spinspor.com.tr/hadraw-revolver-r-",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Ağaç",
+                                    "weightG":  65,
+                                    "hardness":  "Orta",
+                                    "handles":  ["PEN"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-timo-boll-allround-all-raket-tahtasi",
@@ -8637,7 +15227,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2520,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/timo-boll-allround-all-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/timo-boll-allround-all-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Ağaç",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-maze-magic-off-raket-tahtasi",
@@ -8648,7 +15252,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2820,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/maze-magic-off-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/maze-magic-off-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Ağaç",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-timo-boll-offensive-off-raket-tahtasi",
@@ -8659,7 +15277,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1410,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/timo-boll-offensive-off-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/timo-boll-offensive-off-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Ağaç",
+                                    "weightG":  90,
+                                    "hardness":  "Orta-Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-garaydia-zlc-off-raket-tahtasi",
@@ -8670,7 +15302,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  16500,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/garaydia-zlc-off-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/garaydia-zlc-off-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 ZLC Karbon (5 Katman)",
+                                    "katmanRaw":  "3 Ağaç + 2 ZYLON CARBON (ZLC)",
+                                    "weightG":  89,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-garaydia-t5000-off-raket-tahtasi",
@@ -8681,7 +15327,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  11700,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/garaydia-t5000-off-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/garaydia-t5000-off-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "3 Ağaç + 2 Tamca Karbon (5 Katman)",
+                                    "katmanRaw":  "3 Ağaç + 2 TAMCA 5000 CARBON (T5000)",
+                                    "weightG":  91,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-hadraw-sr-off-raket-tahtasi",
@@ -8692,7 +15352,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3546,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/hadraw-sr-"
+                      "url":  "https://spinspor.com.tr/hadraw-sr-",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7 Ağaç",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-hadraw-sk-off-raket-tahtasi",
@@ -8703,7 +15377,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2760,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/hadraw-sk-off-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/hadraw-sk-off-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7 Ağaç",
+                                    "weightG":  86,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-clipper-wood",
@@ -8714,7 +15402,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3594,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/clipper-wood-"
+                      "url":  "https://spinspor.com.tr/clipper-wood-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "7_wood",
+                                    "compositionLabel":  "7 Katman Doğal Ağaç",
+                                    "katmanRaw":  "7",
+                                    "weightG":  90,
+                                    "hardness":  "Orta",
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-hadrawsield-def-raket-tahtasi",
@@ -8725,7 +15423,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2827,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/hadrawsield-def-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/hadrawsield-def-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Ağaç",
+                                    "weightG":  94,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-butterfly-defence-iv-raket-tahtasi",
@@ -8736,7 +15447,20 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2760,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-defence-iv-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/butterfly-defence-iv-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "plies":  3,
+                                    "composition":  "3_wood",
+                                    "compositionLabel":  "3 Katman Doğal Ağaç",
+                                    "katmanRaw":  "3 ağaç",
+                                    "weightG":  92,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-innerforce-layer-alc-raket-tahtasi",
@@ -8747,7 +15471,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  13740,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/innerforce-layer-alc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/innerforce-layer-alc-raket-tahtasi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  7,
+                                    "composition":  "inner_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 İç ALC Karbon",
+                                    "katmanRaw":  "5 ağaç+ 2 arylate carbon",
+                                    "weightG":  90,
+                                    "hardness":  "Sert",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-timo-boll-control",
@@ -8758,7 +15496,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2820,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/timo-boll-control"
+                      "url":  "https://spinspor.com.tr/timo-boll-control",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 Ağaç",
+                                    "weightG":  75,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-c-5",
@@ -8769,7 +15521,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  194,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/C-5"
+                      "url":  "https://spinspor.com.tr/C-5",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-z-1",
@@ -8780,7 +15535,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  744,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/Z-1"
+                      "url":  "https://spinspor.com.tr/Z-1",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-maze-performance-off",
@@ -8791,7 +15549,21 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  7320,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/maze-performance-"
+                      "url":  "https://spinspor.com.tr/maze-performance-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5 ağaç",
+                                    "weightG":  85,
+                                    "hardness":  "Orta",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-lin-gaoyuan-alc",
@@ -8802,7 +15574,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  9960,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/lin-gaoyuan-alc"
+                      "url":  "https://spinspor.com.tr/lin-gaoyuan-alc",
+                      "specs":  {
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış ALC Karbon",
+                                    "katmanRaw":  "5 Ağaç + 2 ALC",
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-v1-carbon",
@@ -8813,7 +15595,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1320,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/tibhar-v1-carbon"
+                      "url":  "https://spinspor.com.tr/tibhar-v1-carbon",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "plies":  7,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon",
+                                    "katmanRaw":  "5+2 Carbon",
+                                    "weightG":  75,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-v2",
@@ -8824,7 +15615,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1500,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/tibhar-v2-"
+                      "url":  "https://spinspor.com.tr/tibhar-v2-",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "plies":  5,
+                                    "composition":  "5_wood",
+                                    "compositionLabel":  "5 Katman Doğal Ağaç",
+                                    "katmanRaw":  "5",
+                                    "weightG":  70,
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-avalox-p900",
@@ -8835,7 +15635,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1757,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/avalox-p900"
+                      "url":  "https://spinspor.com.tr/avalox-p900",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-power-wind-7",
@@ -8846,7 +15649,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  839,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/dhs-power-wind-7"
+                      "url":  "https://spinspor.com.tr/dhs-power-wind-7",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-allround-cr-wrb",
@@ -8857,7 +15663,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  834,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-allround-cr-wrb"
+                      "url":  "https://spinspor.com.tr/stiga-allround-cr-wrb",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-allround-nct",
@@ -8868,7 +15677,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  395,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-allround-nct"
+                      "url":  "https://spinspor.com.tr/stiga-allround-nct",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-offensive-cr-wrb",
@@ -8879,13 +15691,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1662,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-offensive-cr-wrb"
+                      "url":  "https://spinspor.com.tr/stiga-offensive-cr-wrb",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-xiom-musa-asia",
                       "name":  "XIOM MUSA ASIA",
                       "brand":  "Xiom",
-                      "category":  "blade",
+                      "category":  "smooth",
                       "storeId":  "spinspor",
                       "storeName":  "Spin Spor",
                       "priceTry":  1152,
@@ -8901,13 +15716,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  398,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/tibhar-carbon-shot-"
+                      "url":  "https://spinspor.com.tr/tibhar-carbon-shot-",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-xiom-musa-euro",
                       "name":  "XIOM MUSA EURO",
                       "brand":  "Xiom",
-                      "category":  "blade",
+                      "category":  "smooth",
                       "storeId":  "spinspor",
                       "storeName":  "Spin Spor",
                       "priceTry":  1152,
@@ -8923,7 +15741,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3120,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/xiom-offensive-s-"
+                      "url":  "https://spinspor.com.tr/xiom-offensive-s-",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-yasaka-ma-lin-carbon",
@@ -8934,7 +15755,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3264,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/yasaka-ma-lin-carbon"
+                      "url":  "https://spinspor.com.tr/yasaka-ma-lin-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-yasaka-max-wood",
@@ -8945,7 +15769,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2280,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/yasaka-max-wood"
+                      "url":  "https://spinspor.com.tr/yasaka-max-wood",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-gauzy-bl5-all",
@@ -8956,7 +15783,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1788,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-gauzy-bl5-all"
+                      "url":  "https://spinspor.com.tr/andro-gauzy-bl5-all",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-gauzy-bl7-off",
@@ -8967,7 +15797,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2640,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-gauzy-bl7-off"
+                      "url":  "https://spinspor.com.tr/andro-gauzy-bl7-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-inizio-all",
@@ -8978,7 +15811,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1980,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-inizio-all"
+                      "url":  "https://spinspor.com.tr/andro-inizio-all",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-kanter-all",
@@ -8989,7 +15825,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  782,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-kanter-all"
+                      "url":  "https://spinspor.com.tr/andro-kanter-all",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-kanter-explorer",
@@ -9000,7 +15839,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  912,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-kanter-explorer"
+                      "url":  "https://spinspor.com.tr/andro-kanter-explorer",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-kanter-off",
@@ -9011,7 +15853,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  462,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-kanter-off"
+                      "url":  "https://spinspor.com.tr/andro-kanter-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-novacell-off",
@@ -9022,7 +15867,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-novacell-off"
+                      "url":  "https://spinspor.com.tr/andro-novacell-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-andro-timber-5-all-s",
@@ -9033,7 +15881,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2580,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-timber-5-alls"
+                      "url":  "https://spinspor.com.tr/andro-timber-5-alls",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-dipper-s80-hinoki-carbon",
@@ -9044,7 +15895,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1032,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/dhs-dipper-s80-hinokicarbon"
+                      "url":  "https://spinspor.com.tr/dhs-dipper-s80-hinokicarbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-pg8",
@@ -9055,7 +15909,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1908,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/dhs-pg8"
+                      "url":  "https://spinspor.com.tr/dhs-pg8",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-pg9",
@@ -9066,7 +15923,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1908,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/dhs-pg9"
+                      "url":  "https://spinspor.com.tr/dhs-pg9",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dhs-power-wind-2",
@@ -9077,7 +15937,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  510,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/dhs-power-wind-2"
+                      "url":  "https://spinspor.com.tr/dhs-power-wind-2",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-sauer-troger-dominate-all",
@@ -9088,7 +15951,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1426,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/sauertroger-dominate-all"
+                      "url":  "https://spinspor.com.tr/sauertroger-dominate-all",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-allround-evolution",
@@ -9099,7 +15965,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2994,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-allround-evolution"
+                      "url":  "https://spinspor.com.tr/stiga-allround-evolution",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-azalea-off",
@@ -9110,7 +15979,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1368,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-azalea-off"
+                      "url":  "https://spinspor.com.tr/stiga-azalea-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-baum-espirit",
@@ -9121,7 +15993,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  936,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-baum-espirit"
+                      "url":  "https://spinspor.com.tr/donic-baum-espirit",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-celero-vps",
@@ -9132,7 +16007,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1074,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-celero-vps"
+                      "url":  "https://spinspor.com.tr/stiga-celero-vps",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-clipper-cc",
@@ -9143,7 +16021,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1188,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-clipper-cc-"
+                      "url":  "https://spinspor.com.tr/stiga-clipper-cc-",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-black-devil",
@@ -9154,7 +16035,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2988,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-black-devil"
+                      "url":  "https://spinspor.com.tr/donic-black-devil",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-blue-feeling",
@@ -9165,7 +16049,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  714,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-blue-feeling"
+                      "url":  "https://spinspor.com.tr/donic-blue-feeling",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-ovtcharov-carbospeed",
@@ -9176,7 +16063,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  959,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-ovtcharov-carbospeed"
+                      "url":  "https://spinspor.com.tr/donic-ovtcharov-carbospeed",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-ovtcharov-no-1",
@@ -9187,7 +16077,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2940,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-ovtcharov-no.1"
+                      "url":  "https://spinspor.com.tr/donic-ovtcharov-no.1",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-ovtcharov-senso-v1",
@@ -9198,7 +16091,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1434,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-ovtcharov-senso-v1"
+                      "url":  "https://spinspor.com.tr/donic-ovtcharov-senso-v1",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-persson-seven",
@@ -9209,7 +16105,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1571,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-persson-seven"
+                      "url":  "https://spinspor.com.tr/donic-persson-seven",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-waldner-diablo-senso",
@@ -9220,7 +16119,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1380,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-waldner-diablo-senso"
+                      "url":  "https://spinspor.com.tr/donic-waldner-diablo-senso",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-waldner-dicon",
@@ -9231,7 +16133,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1056,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-waldner-dicon"
+                      "url":  "https://spinspor.com.tr/donic-waldner-dicon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-waldner-senso-carbon",
@@ -9242,7 +16147,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3546,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-waldner-senso-carbon"
+                      "url":  "https://spinspor.com.tr/donic-waldner-senso-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-ovtcharov-senso-v1",
@@ -9253,7 +16161,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1014,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-ovtcharov-senso-v11"
+                      "url":  "https://spinspor.com.tr/donic-ovtcharov-senso-v11",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-waldner-senso-v2",
@@ -9264,7 +16175,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  816,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-waldner-senso-v2"
+                      "url":  "https://spinspor.com.tr/donic-waldner-senso-v2",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-donic-waldner-ultra-senso-carbon",
@@ -9275,7 +16189,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3546,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-waldner-ultra-senso-carbon"
+                      "url":  "https://spinspor.com.tr/donic-waldner-ultra-senso-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-ebenholz-nct-v",
@@ -9286,7 +16203,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  6300,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-ebenholz-nct-v-"
+                      "url":  "https://spinspor.com.tr/stiga-ebenholz-nct-v-",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-emerald-vps",
@@ -9297,7 +16217,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4074,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-emerald-vps"
+                      "url":  "https://spinspor.com.tr/stiga-emerald-vps",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-phenomenon",
@@ -9308,7 +16231,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3540,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/dr.-neubauer-phenomenon"
+                      "url":  "https://spinspor.com.tr/dr.-neubauer-phenomenon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-eternity-vps-v",
@@ -9319,7 +16245,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1170,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-eternity-vps-v-"
+                      "url":  "https://spinspor.com.tr/stiga-eternity-vps-v-",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-intensity-nct",
@@ -9330,7 +16259,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4500,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-intensity-nct"
+                      "url":  "https://spinspor.com.tr/stiga-intensity-nct",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-dr-neubauer-bloodhound",
@@ -9341,7 +16273,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4140,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/dr.neubauer-bloodhound"
+                      "url":  "https://spinspor.com.tr/dr.neubauer-bloodhound",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-nostalgic-off",
@@ -9352,7 +16287,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2634,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-nostalgic-off"
+                      "url":  "https://spinspor.com.tr/stiga-nostalgic-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-offensive-classic-carbon",
@@ -9363,7 +16301,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2280,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-offensive-classic-carbon"
+                      "url":  "https://spinspor.com.tr/stiga-offensive-classic-carbon",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-offensive-nct",
@@ -9374,7 +16315,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  462,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-offensive-nct"
+                      "url":  "https://spinspor.com.tr/stiga-offensive-nct",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-stiga-rosewood-nct-5",
@@ -9385,7 +16329,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  6300,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-rosewood-nct-5"
+                      "url":  "https://spinspor.com.tr/stiga-rosewood-nct-5",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-nimbus-all",
@@ -9396,7 +16343,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1500,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/tibhar-nimbus-all"
+                      "url":  "https://spinspor.com.tr/tibhar-nimbus-all",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-nimbus-off",
@@ -9407,7 +16357,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1500,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/tibhar-nimbus-off"
+                      "url":  "https://spinspor.com.tr/tibhar-nimbus-off",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-tibhar-ronin-6",
@@ -9418,7 +16371,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2220,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/tibhar-ronin-6-"
+                      "url":  "https://spinspor.com.tr/tibhar-ronin-6-",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-omar-assar-raket-tahtasi",
@@ -9429,7 +16385,18 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  7620,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/omar-assar-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/omar-assar-raket-tahtasi",
+                      "specs":  {
+                                    "plies":  5,
+                                    "composition":  "outer_carbon",
+                                    "compositionLabel":  "5 Ağaç + 2 Dış Karbon/Fiber",
+                                    "katmanRaw":  "5-Ağaç+ 2 Kevlar carbon",
+                                    "handles":  [
+                                                    "FL",
+                                                    "AN",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-timo-boll-tj-raket-tahtasi",
@@ -9440,7 +16407,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  9120,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/timo-boll-tj-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/timo-boll-tj-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-fan-zhendong-alc-raket-tahtasi",
@@ -9451,7 +16421,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  16500,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/fan-zhendong-alc-raket-tahtasi"
+                      "url":  "https://spinspor.com.tr/fan-zhendong-alc-raket-tahtasi",
+                      "specs":  {
+                                    "handles":  [
+                                                    "FL",
+                                                    "ST"
+                                                ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-blade-timo-boll-30th-anniversary-edition",
@@ -9462,7 +16438,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  40200,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/timo-boll-30th-anniversary-edition-"
+                      "url":  "https://spinspor.com.tr/timo-boll-30th-anniversary-edition-",
+                      "specs":  {
+                                    "handles":  ["FL"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-donic-blue-fire-m3",
@@ -9473,18 +16452,39 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-blue-fire-m3"
+                      "url":  "https://spinspor.com.tr/donic-blue-fire-m3",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-feint-long-iii-raket-lastigi",
                       "name":  "BUTTERFLY FEINT LONG III RAKET LASTİĞİ",
                       "brand":  "Butterfly",
-                      "category":  "smooth",
+                      "category":  "long_pips",
                       "storeId":  "spinspor",
                       "storeName":  "Spin Spor",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-feint-long-iii-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-feint-long-iii-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm",
+                                                        "1–1 mm",
+                                                        "1.1 mm",
+                                                        "1.3 mm",
+                                                        "1.5 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tenergy-05-raket-lastigi",
@@ -9495,7 +16495,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tenergy-05-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tenergy-05-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tenergy-05-fx-raket-lastigi",
@@ -9506,7 +16515,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tenergy-05-fx-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tenergy-05-fx-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tenergy-25-raket-lastigi",
@@ -9517,7 +16535,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tenergy-25-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tenergy-25-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tenergy-25-fx-raket-lastigi",
@@ -9528,7 +16555,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tenergy-25-fx-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tenergy-25-fx-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tenergy-64-raket-lastigi",
@@ -9539,7 +16575,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tenergy-64-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tenergy-64-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-flextra-raket-lastigi",
@@ -9550,7 +16595,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2160,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-flextra-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-flextra-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-roundell-raket-lastigi",
@@ -9561,7 +16611,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3744,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/roundell-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/roundell-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-roundell-soft-raket-lastigi",
@@ -9572,7 +16630,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3744,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/roundell-soft-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/roundell-soft-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-sriver-fx-raket-lastigi",
@@ -9583,7 +16646,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3456,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-sriver-fx-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-sriver-fx-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tackiness-chop-raket-lastigi",
@@ -9594,7 +16666,18 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tackiness-chop-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tackiness-chop-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.1 mm",
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "1.7 mm",
+                                                        "1.9 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tackiness-chop-ii-raket-last",
@@ -9605,18 +16688,41 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3744,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tackiness-chop-ii-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tackiness-chop-ii-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.1 mm",
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "1.7 mm",
+                                                        "1.9 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-feint-long-ii-raket-lastigi",
                       "name":  "BUTTERFLY FEINT LONG II RAKET LASTİĞİ",
                       "brand":  "Butterfly",
-                      "category":  "smooth",
+                      "category":  "long_pips",
                       "storeId":  "spinspor",
                       "storeName":  "Spin Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-feint-long-ii-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-feint-long-ii-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm",
+                                                        "1–1 mm",
+                                                        "1.1 mm",
+                                                        "1.3 mm",
+                                                        "1.5 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-feint-ag-raket-lastigi",
@@ -9627,7 +16733,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-feint-ag-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-feint-ag-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-flarestorm-ii-raket-lastigi",
@@ -9638,7 +16752,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4740,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-flarestorm-ii-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-flarestorm-ii-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-challenger-attack-raket-last",
@@ -9649,7 +16772,18 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2880,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-challenger-attack-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-challenger-attack-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.0 mm",
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "9–2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tenergy-64-fx-raket-lastigi",
@@ -9660,7 +16794,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tenergy-64-fx-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tenergy-64-fx-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-musa",
@@ -9671,7 +16814,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1980,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-musa"
+                      "url":  "https://spinspor.com.tr/xiom-musa",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tenergy-80-raket-lastigi",
@@ -9682,7 +16830,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tenergy-80-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tenergy-80-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-omega-v-tour-raket-lastigi",
@@ -9693,7 +16850,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-omega-v-tour-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/xiom-omega-v-tour-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tibhar-evolution-mx-p-raket-lastigi",
@@ -9704,7 +16869,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-evolution-mx-p-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/tibhar-evolution-mx-p-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tibhar-evolution-fx-p-raket-lastigi",
@@ -9715,7 +16888,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-evolution-fx-p-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/tibhar-evolution-fx-p-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tibhar-evolution-el-p-raket-lastigi",
@@ -9726,7 +16907,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-evolution-el-p-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/tibhar-evolution-el-p-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-vega-elite-raket-lastigi",
@@ -9737,7 +16926,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2388,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-vega-elite-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/xiom-vega-elite-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-vega-europe-raket-lastigi",
@@ -9748,7 +16945,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2388,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-vega-europe-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/xiom-vega-europe-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-vega-asia-raket-lastigi",
@@ -9759,7 +16965,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2388,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-vega-asia-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/xiom-vega-asia-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-omega-iv-elite-raket-lastigi",
@@ -9770,7 +16985,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2760,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-omega-iv-elite-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/xiom-omega-iv-elite-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-hexer-raket-lastigi",
@@ -9781,7 +17004,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-hexer-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/andro-hexer-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-hexer-duro-raket-lastigi",
@@ -9792,7 +17023,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-hexer-duro-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/andro-hexer-duro-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dhs-hurricane-ii-neo-raket-lastigi",
@@ -9803,7 +17039,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-hurricane-ii-neo-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/dhs-hurricane-ii-neo-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dhs-hurricane-iii-neo-raket-lastigi",
@@ -9814,7 +17058,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-hurricane-iii-neo-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/dhs-hurricane-iii-neo-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dhs-skyline-tg-2-neo-raket-lastigi",
@@ -9825,7 +17077,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-skyline-tg-2-neo-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/dhs-skyline-tg-2-neo-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dhs-skyline-tg-3-neo-raket-lastigi",
@@ -9836,7 +17096,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2340,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dhs-skyline-tg-3-neo-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/dhs-skyline-tg-3-neo-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-omega-v-pro-raket-lastigi",
@@ -9847,7 +17112,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-omega-v-pro-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/xiom-omega-v-pro-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-omega-v-euro-raket-lastigi",
@@ -9858,7 +17131,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-omega-v-euro-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/xiom-omega-v-euro-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-tenergy-80-fx-raket-lastigi",
@@ -9869,7 +17149,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-tenergy-80-fx-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-tenergy-80-fx-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-killer",
@@ -9880,7 +17169,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/killer"
+                      "url":  "https://spinspor.com.tr/killer",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-evolution-mx-s",
@@ -9891,7 +17189,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/evolution-mx-s"
+                      "url":  "https://spinspor.com.tr/evolution-mx-s",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-vega-europe-df",
@@ -9902,7 +17208,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/vega-europe-df1"
+                      "url":  "https://spinspor.com.tr/vega-europe-df1",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-evolution-fx-s",
@@ -9913,7 +17228,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/evolation-fx-s"
+                      "url":  "https://spinspor.com.tr/evolation-fx-s",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-evolution-el-s",
@@ -9924,7 +17247,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/evolution-el-s"
+                      "url":  "https://spinspor.com.tr/evolution-el-s",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-sriver-el-raket-lastigi",
@@ -9935,7 +17266,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3456,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-sriver-el-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-sriver-el-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.0 mm",
+                                                        "2.1 mm",
+                                                        "9–2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-impertial-xb-raket-lastigi",
@@ -9946,7 +17286,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4740,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/impertial-xb"
+                      "url":  "https://spinspor.com.tr/impertial-xb",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.0 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-rozena-raket-lastigi",
@@ -9957,7 +17306,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/rozena-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/rozena-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "thicknesses":  [
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-vega-asia-df-raket-lastigi",
@@ -9968,7 +17325,17 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2700,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/vega-asia-df-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/vega-asia-df-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm",
+                                                        "2.2 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-aggressor",
@@ -9979,7 +17346,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/AGGRESSOR"
+                      "url":  "https://spinspor.com.tr/AGGRESSOR",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.3 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tenergy-05-hard",
@@ -9990,7 +17362,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tenergy-05-hard"
+                      "url":  "https://spinspor.com.tr/tenergy-05-hard",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dignics-05",
@@ -10001,7 +17378,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dignics-05"
+                      "url":  "https://spinspor.com.tr/dignics-05",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dignics-80",
@@ -10012,7 +17392,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dignics-80"
+                      "url":  "https://spinspor.com.tr/dignics-80",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dignics-64",
@@ -10023,7 +17406,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dignics-64"
+                      "url":  "https://spinspor.com.tr/dignics-64",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tibhar-speedy-soft-d-tecs",
@@ -10034,7 +17420,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-speedy-soft-d-tecs"
+                      "url":  "https://spinspor.com.tr/tibhar-speedy-soft-d-tecs",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dignics-09c",
@@ -10045,7 +17438,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  8100,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dignics-09c-"
+                      "url":  "https://spinspor.com.tr/dignics-09c-",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tibhar-volcano",
@@ -10056,7 +17453,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1068,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-volcano"
+                      "url":  "https://spinspor.com.tr/tibhar-volcano",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tibhar-evolution-mx-p-50",
@@ -10067,7 +17468,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3960,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-evolution-mx-p-50"
+                      "url":  "https://spinspor.com.tr/tibhar-evolution-mx-p-50",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-donic-bluestorm-z2",
@@ -10078,7 +17483,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-bluestorm-z2"
+                      "url":  "https://spinspor.com.tr/donic-bluestorm-z2",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-omega-vii-euro",
@@ -10089,7 +17497,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3420,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-omega-vii-euro-1"
+                      "url":  "https://spinspor.com.tr/xiom-omega-vii-euro-1",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-omega-vii-tour",
@@ -10100,7 +17511,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4140,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/xiom-omega-vii-tour1"
+                      "url":  "https://spinspor.com.tr/xiom-omega-vii-tour1",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-hexer-grip",
@@ -10111,7 +17525,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-hexer-grip"
+                      "url":  "https://spinspor.com.tr/andro-hexer-grip",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-hexer-grip-sfx",
@@ -10122,7 +17539,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-hexer-grip-sfx"
+                      "url":  "https://spinspor.com.tr/andro-hexer-grip-sfx",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-hexer-powergrip",
@@ -10133,7 +17553,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-hexer-powergrip"
+                      "url":  "https://spinspor.com.tr/andro-hexer-powergrip",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-hexer-powergrip-sfx",
@@ -10144,7 +17567,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-hexer-powergrip-sfx"
+                      "url":  "https://spinspor.com.tr/andro-hexer-powergrip-sfx",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-hexer-powersponge",
@@ -10155,7 +17581,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3300,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-hexer-powersponge"
+                      "url":  "https://spinspor.com.tr/andro-hexer-powersponge",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasanter-r-37",
@@ -10166,7 +17595,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-rasanter-r-37"
+                      "url":  "https://spinspor.com.tr/andro-rasanter-r-37",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasanter-r-42",
@@ -10177,7 +17609,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-rasanter-r-42"
+                      "url":  "https://spinspor.com.tr/andro-rasanter-r-42",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasanter-r-47",
@@ -10188,7 +17623,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-rasanter-r-47"
+                      "url":  "https://spinspor.com.tr/andro-rasanter-r-47",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasanter-r-50",
@@ -10199,7 +17637,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-rasanter-r-50"
+                      "url":  "https://spinspor.com.tr/andro-rasanter-r-50",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasanter-r53",
@@ -10210,7 +17651,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4320,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-rasanter-r53"
+                      "url":  "https://spinspor.com.tr/andro-rasanter-r53",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasanter-v-42",
@@ -10221,7 +17665,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-rasanter-v-42"
+                      "url":  "https://spinspor.com.tr/andro-rasanter-v-42",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasanter-v-47",
@@ -10232,7 +17679,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3720,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/andro-rasanter-v-47"
+                      "url":  "https://spinspor.com.tr/andro-rasanter-v-47",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dr-neubauer-killer-pro",
@@ -10243,7 +17693,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.neubauer-killer-pro"
+                      "url":  "https://spinspor.com.tr/dr.neubauer-killer-pro",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-dr-neubauer-killer-pro-evo",
@@ -10254,7 +17710,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.neubauer-killer-pro-evo"
+                      "url":  "https://spinspor.com.tr/dr.neubauer-killer-pro-evo",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-donic-blue-fire-m1",
@@ -10265,7 +17727,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-blue-fire-m1"
+                      "url":  "https://spinspor.com.tr/donic-blue-fire-m1",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-donic-blue-fire-m2",
@@ -10276,7 +17741,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3180,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-blue-fire-m2"
+                      "url":  "https://spinspor.com.tr/donic-blue-fire-m2",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-donic-bluestorm-z1",
@@ -10287,7 +17755,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-bluestorm-z1"
+                      "url":  "https://spinspor.com.tr/donic-bluestorm-z1",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-donic-bluestorm-z3",
@@ -10298,7 +17769,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3354,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/donic-bluestorm-z3"
+                      "url":  "https://spinspor.com.tr/donic-bluestorm-z3",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-aibiss-raket-lastigi",
@@ -10309,7 +17783,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4560,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/aibiss-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/aibiss-raket-lastigi",
+                      "specs":  {
+                                    "hardness":  "Sert",
+                                    "hardnessDeg":  50,
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tenergy-19-raket-lastigi",
@@ -10320,7 +17799,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  5988,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tenergy-19--raket-lastigi"
+                      "url":  "https://spinspor.com.tr/tenergy-19--raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tackiness-drive-raket-lastigi",
@@ -10331,7 +17815,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3456,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tackiness-drive-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/tackiness-drive-raket-lastigi",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-roundell-hard-raket-lastigi",
@@ -10342,7 +17829,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3744,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/roundell-hard-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/roundell-hard-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-glayzer-raket-lastigi",
@@ -10353,7 +17845,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4788,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/glayzer-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/glayzer-raket-lastigi",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-glayzer-09c-raket-lastigi",
@@ -10364,7 +17859,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4788,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/glayzer-09c-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/glayzer-09c-raket-lastigi",
+                      "specs":  {
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-zyre-03-raket-lastigi",
@@ -10375,7 +17873,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  9588,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/zyre-03-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/zyre-03-raket-lastigi",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "2.5 mm",
+                                                        "2.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-sigma-euro-raket-lastigi",
@@ -10386,7 +17890,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  240,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/ofansif-medium-111/butterfly-sigma-euro-raket-lastigi-209/"
+                      "url":  "https://spinspor.com.tr/ofansif-medium-111/butterfly-sigma-euro-raket-lastigi-209/",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasant-raket-lastigi",
@@ -10397,7 +17909,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  251,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/ofansif-medium-93/andro-rasant-raket-lastigi-242/"
+                      "url":  "https://spinspor.com.tr/ofansif-medium-93/andro-rasant-raket-lastigi-242/",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-vega-china-raket-lastigi",
@@ -10408,7 +17925,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2520,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/xiom-vega-china-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/xiom-vega-china-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-super-anti-raket-lastigi",
@@ -10419,7 +17941,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2220,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/butterfly-super-anti-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-super-anti-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "1.9 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-stiga-calibra-lt-sound-raket-lastigi",
@@ -10430,7 +17959,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3305,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-calibra-lt-sound-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/stiga-calibra-lt-sound-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-stiga-calibra-lt-raket-lastigi",
@@ -10441,7 +17978,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2754,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-calibra-lt-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/stiga-calibra-lt-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Sert",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-stiga-calibra-lt-spin-raket-lastigi",
@@ -10452,7 +17997,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2754,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-calibra-lt-spin-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/stiga-calibra-lt-spin-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-hexer-hd-raket-lastigi",
@@ -10463,7 +18016,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  347,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/ofansif-medium-93/andro-hexer-hd-raket-lastigi-320/"
+                      "url":  "https://spinspor.com.tr/ofansif-medium-93/andro-hexer-hd-raket-lastigi-320/",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-joola-maxxx-400-raket-lastigi",
@@ -10474,7 +18032,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  407,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/ofansif-soft-143/joola-maxxx-400-raket-lastigi-358/"
+                      "url":  "https://spinspor.com.tr/ofansif-soft-143/joola-maxxx-400-raket-lastigi-358/",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-joola-maxxx-450-raket-lastigi",
@@ -10485,7 +18051,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  407,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/ofansif-hard-145/joola-maxxx-450-raket-lastigi-359/"
+                      "url":  "https://spinspor.com.tr/ofansif-hard-145/joola-maxxx-450-raket-lastigi-359/",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-butterfly-raystorm-raket-lastigi",
@@ -10496,18 +18070,31 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2580,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/puturlu-60/butterfly-raystorm-raket-lastigi-373/"
+                      "url":  "https://spinspor.com.tr/puturlu-60/butterfly-raystorm-raket-lastigi-373/",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-friendship-802-1-mystery-ii",
                       "name":  "FRIENDSHIP 802-1 MYSTERY II",
                       "brand":  "Friendship",
-                      "category":  "smooth",
+                      "category":  "short_pips",
                       "storeId":  "spinspor",
                       "storeName":  "Spin Spor",
                       "priceTry":  189,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-802-1-mystery-ii-412/"
+                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-802-1-mystery-ii-412/",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-friendship-729-2-new",
@@ -10518,7 +18105,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  612,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/friendship-729-2-new"
+                      "url":  "https://spinspor.com.tr/friendship-729-2-new",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-friendship-729-5",
@@ -10529,29 +18121,50 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  169,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/ofansif-medium-117/friendship-729-5-415/"
+                      "url":  "https://spinspor.com.tr/ofansif-medium-117/friendship-729-5-415/",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-friendship-563-mystery-iii",
                       "name":  "FRIENDSHIP 563 MYSTERY III",
                       "brand":  "Friendship",
-                      "category":  "smooth",
+                      "category":  "short_pips",
                       "storeId":  "spinspor",
                       "storeName":  "Spin Spor",
                       "priceTry":  223,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-563-mystery-iii-421/"
+                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-563-mystery-iii-421/",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "1.2 mm",
+                                                        "1.5 mm",
+                                                        "1.8 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-friendship-837-mystery-iii",
                       "name":  "FRIENDSHIP 837 MYSTERY III",
                       "brand":  "Friendship",
-                      "category":  "smooth",
+                      "category":  "long_pips",
                       "storeId":  "spinspor",
                       "storeName":  "Spin Spor",
                       "priceTry":  358,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-837-mystery-iii-422/"
+                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-837-mystery-iii-422/",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "0.5 mm",
+                                                        "0.8 mm",
+                                                        "1.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-friendship-729-40-s",
@@ -10562,7 +18175,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  612,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/friendship-729-40-s"
+                      "url":  "https://spinspor.com.tr/friendship-729-40-s",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-andro-rasant-grip",
@@ -10573,7 +18190,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  251,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/andro-rasant-grip"
+                      "url":  "https://spinspor.com.tr/andro-rasant-grip",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-joola-maxxx-p-raket-lastigi",
@@ -10584,7 +18209,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  546,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/joola-maxxx-p-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/joola-maxxx-p-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-hurricane-3-50",
@@ -10595,7 +18225,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  346,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/hurricane-3-50"
+                      "url":  "https://spinspor.com.tr/hurricane-3-50",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-skyline-3-60",
@@ -10606,7 +18241,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  684,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/skyline-3-60"
+                      "url":  "https://spinspor.com.tr/skyline-3-60",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-hurricane-8",
@@ -10617,7 +18257,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  289,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/hurricane-8"
+                      "url":  "https://spinspor.com.tr/hurricane-8",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-rasant-beat",
@@ -10628,7 +18273,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  251,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/rasant-beat"
+                      "url":  "https://spinspor.com.tr/rasant-beat",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  ["2.1 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-rakza-9-raket-lastigi",
@@ -10639,7 +18289,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2640,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/rakza-9-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/rakza-9-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-rakza-x-raket-lastigi",
@@ -10650,7 +18308,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2640,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/rakza-x-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/rakza-x-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-rakza-x-soft-raket-lastigi",
@@ -10661,7 +18327,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2640,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/rakza-x-soft-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/rakza-x-soft-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-cross-general",
@@ -10672,7 +18346,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  152,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/CROSS-GENERAL"
+                      "url":  "https://spinspor.com.tr/CROSS-GENERAL",
+                      "specs":  {
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-729-fx",
@@ -10683,7 +18360,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  174,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/729-FX"
+                      "url":  "https://spinspor.com.tr/729-FX",
+                      "specs":  {
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-cross-729-2",
@@ -10694,7 +18374,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  572,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/CROSS-729-2"
+                      "url":  "https://spinspor.com.tr/CROSS-729-2",
+                      "specs":  {
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-transcend",
@@ -10705,7 +18388,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  182,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/TRANSCEND"
+                      "url":  "https://spinspor.com.tr/TRANSCEND",
+                      "specs":  {
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-transcend-cream",
@@ -10716,7 +18402,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  290,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/TRANSCEND-CREAM"
+                      "url":  "https://spinspor.com.tr/TRANSCEND-CREAM",
+                      "specs":  {
+                                    "thicknesses":  ["2.2 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-sky-wing",
@@ -10727,7 +18416,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  504,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/SKY-WING"
+                      "url":  "https://spinspor.com.tr/SKY-WING",
+                      "specs":  {
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-bloom-control",
@@ -10738,7 +18430,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  798,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/BLOOM-CONTROL"
+                      "url":  "https://spinspor.com.tr/BLOOM-CONTROL",
+                      "specs":  {
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tibhar-rapid-soft",
@@ -10749,7 +18444,11 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1800,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/tibhar-rapid-soft"
+                      "url":  "https://spinspor.com.tr/tibhar-rapid-soft",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-donic-twingo-plus",
@@ -10760,7 +18459,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  155,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-twingo-plus"
+                      "url":  "https://spinspor.com.tr/donic-twingo-plus",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-stiga-dna-pro-m",
@@ -10771,7 +18473,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2231,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-dna-pro-m"
+                      "url":  "https://spinspor.com.tr/stiga-dna-pro-m",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-stiga-dna-pro-s",
@@ -10782,7 +18487,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2231,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-dna-pro-s"
+                      "url":  "https://spinspor.com.tr/stiga-dna-pro-s",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-tibhar-aurus-select",
@@ -10793,7 +18501,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1188,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/tibhar-aurus-select"
+                      "url":  "https://spinspor.com.tr/tibhar-aurus-select",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-xiom-vega-x",
@@ -10804,7 +18515,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2388,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/xiom-vega-x-1"
+                      "url":  "https://spinspor.com.tr/xiom-vega-x-1",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-yasaka-rakza-7-soft",
@@ -10815,7 +18529,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2640,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/yasaka-rakza-7-soft"
+                      "url":  "https://spinspor.com.tr/yasaka-rakza-7-soft",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-stiga-dna-future-m",
@@ -10826,7 +18543,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  1548,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-dna-future-m"
+                      "url":  "https://spinspor.com.tr/stiga-dna-future-m",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-stiga-dna-pro-h",
@@ -10837,7 +18557,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2231,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/stiga-dna-pro-h"
+                      "url":  "https://spinspor.com.tr/stiga-dna-pro-h",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-smooth-donic-blue-fire-big-slam",
@@ -10848,7 +18571,10 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2754,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/donic-blue-fire-big-slam"
+                      "url":  "https://spinspor.com.tr/donic-blue-fire-big-slam",
+                      "specs":  {
+                                    "thicknesses":  ["Max"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-butterfly-flarestorm-ii-raket-lastigi",
@@ -10859,7 +18585,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4740,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-flarestorm-ii-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-flarestorm-ii-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-butterfly-challenger-attack-raket-last",
@@ -10870,7 +18605,18 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2880,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-challenger-attack-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-challenger-attack-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.0 mm",
+                                                        "1.7 mm",
+                                                        "1.9 mm",
+                                                        "2.1 mm",
+                                                        "9–2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-killer",
@@ -10881,7 +18627,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/killer"
+                      "url":  "https://spinspor.com.tr/killer",
+                      "specs":  {
+                                    "speedClass":  "OFF-",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-impertial-xb-raket-lastigi",
@@ -10892,7 +18647,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4740,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/impertial-xb"
+                      "url":  "https://spinspor.com.tr/impertial-xb",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.0 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-aggressor",
@@ -10903,7 +18667,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/AGGRESSOR"
+                      "url":  "https://spinspor.com.tr/AGGRESSOR",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["1.3 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-tibhar-speedy-soft-d-tecs",
@@ -10914,7 +18683,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3780,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/tibhar-speedy-soft-d-tecs"
+                      "url":  "https://spinspor.com.tr/tibhar-speedy-soft-d-tecs",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "2.0 mm",
+                                                        "Max"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-dr-neubauer-killer-pro",
@@ -10925,7 +18701,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.neubauer-killer-pro"
+                      "url":  "https://spinspor.com.tr/dr.neubauer-killer-pro",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "1.5 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-dr-neubauer-killer-pro-evo",
@@ -10936,7 +18718,13 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3360,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/dr.neubauer-killer-pro-evo"
+                      "url":  "https://spinspor.com.tr/dr.neubauer-killer-pro-evo",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "1.8 mm",
+                                                        "2.0 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-butterfly-raystorm-raket-lastigi",
@@ -10947,7 +18735,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  2580,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/puturlu-60/butterfly-raystorm-raket-lastigi-373/"
+                      "url":  "https://spinspor.com.tr/puturlu-60/butterfly-raystorm-raket-lastigi-373/",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.9 mm",
+                                                        "2.1 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-friendship-802-1-mystery-ii",
@@ -10958,7 +18754,12 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  189,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-802-1-mystery-ii-412/"
+                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-802-1-mystery-ii-412/",
+                      "specs":  {
+                                    "speedClass":  "OFF",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  ["2.0 mm"]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-short_pips-friendship-563-mystery-iii",
@@ -10969,7 +18770,14 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  223,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-563-mystery-iii-421/"
+                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-563-mystery-iii-421/",
+                      "specs":  {
+                                    "thicknesses":  [
+                                                        "1.2 mm",
+                                                        "1.5 mm",
+                                                        "1.8 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-long_pips-butterfly-feint-long-iii-raket-lastigi",
@@ -10980,7 +18788,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3240,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-feint-long-iii-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-feint-long-iii-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm",
+                                                        "1–1 mm",
+                                                        "1.1 mm",
+                                                        "1.3 mm",
+                                                        "1.5 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-long_pips-butterfly-feint-long-ii-raket-lastigi",
@@ -10991,7 +18811,19 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  3000,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-feint-long-ii-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-feint-long-ii-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "DEF",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "OX (Süngersiz)",
+                                                        "0.5 mm",
+                                                        "1–1 mm",
+                                                        "1.1 mm",
+                                                        "1.3 mm",
+                                                        "1.5 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-long_pips-butterfly-feint-ag-raket-lastigi",
@@ -11002,7 +18834,15 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  4500,
                       "inStock":  true,
-                      "url":  "https://spinspor.com.tr/butterfly-feint-ag-raket-lastigi"
+                      "url":  "https://spinspor.com.tr/butterfly-feint-ag-raket-lastigi",
+                      "specs":  {
+                                    "speedClass":  "ALL",
+                                    "hardness":  "Yumuşak",
+                                    "thicknesses":  [
+                                                        "1.3 mm",
+                                                        "1.7 mm"
+                                                    ]
+                                }
                   },
                   {
                       "id":  "mt-spinspor-long_pips-friendship-837-mystery-iii",
@@ -11013,7 +18853,16 @@ window.RaketPusula.SYNCED_CATALOG = {
                       "storeName":  "Spin Spor",
                       "priceTry":  358,
                       "inStock":  false,
-                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-837-mystery-iii-422/"
+                      "url":  "https://spinspor.com.tr/puturlu-121/friendship-837-mystery-iii-422/",
+                      "specs":  {
+                                    "speedClass":  "ALL+",
+                                    "hardness":  "Orta",
+                                    "thicknesses":  [
+                                                        "0.5 mm",
+                                                        "0.8 mm",
+                                                        "1.0 mm"
+                                                    ]
+                                }
                   }
               ]
 };

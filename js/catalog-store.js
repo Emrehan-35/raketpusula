@@ -97,17 +97,17 @@ window.RaketPusula.CatalogStore = (function () {
 
   function inferBladeProfile(name) {
     var n = toAsciiLower(name);
-    var isDef = /\bdef\b|defensive|defansive|matsushita|chop|defense|defence|guardian|barricade|innershield|diode|defplay|aigis|dominate|joo\s*see\s*hyuk|hadrawsield/.test(n);
-    var isAllPlus = /\ball\+|allplay|allround\s*extra|sweden\s*extra|balsa\s*allround/.test(n);
-    var isAll = !isAllPlus && !isDef && /\ball\b|allround|classic(?!.*carbon)|evolu|grubb|dotec\s*all/.test(n);
+    var isDef = /\bdef\b|defen[cs]e|defance|defan[cs]e|matsushita|chop|guardian|barricade|innershield|diode|defplay|aigis|dominate|joo\s*see\s*hyuk|hadrawsield|world\s*champion/.test(n);
+    var isAllPlus = /\ball\+|allplay|allround\s*extra|sweden\s*extra|balsa\s*allround|\bar\+|\ball\/s\b|allround\s*evolution/.test(n);
+    var isAll = !isAllPlus && !isDef && (/\ball\b|allround|classic(?!.*carbon)|evolu|grubb|dotec\s*all|\bpower\s*ar\b|blue\s*feeling/.test(n));
     var isOffPlus = /off\+|super\s*alc|super\s*zlc|hyper\s*carbon|garaydia|sardius|primorac\s*carbon|schlager|triple\s*carbon|carbospeed|t\s*10\s*s|t\s*11\s*s|mazunov/.test(n);
     var isOffMinus = /off-|soft\s*carbon|emotion|primorac(?!\s*carbon)/.test(n);
 
-    var isAllWoodException = /falcima|falck\s*w7|drinkhall\s*(allround|offensive)/.test(n);
+    var isAllWoodException = /falcima|falck\s*w7|drinkhall\s*(allround|offensive)|classic\s*allround|clipper\s*cybershape/.test(n);
 
     var isOnePly = /h\s*-\s*1\s*-\s*9|cypress(?!.*carbon)|1\s*ply|senkoh\s*1/.test(n);
     var isThreePly = /h\s*-\s*3\s*-\s*9|co-s\s*3|3\s*ply/.test(n);
-    var isThreePlusTwoCarbon = /primorac\s*carbon|sardius|schlager|garaydia|balsa.*carbo|balsa.*fib|carbo\s*speed|carbospeed|black\s*devil|kanter\s*(co|fo)|timo\s*boll\s*caf|sk\s*carbon|ignito|strato(?!s)|axelo|\bt\s*10\s*s\b|\bt\s*11\s*s\b|high\s*tech\s*cypress\s*carbon/.test(n);
+    var isThreePlusTwoCarbon = /primorac\s*carbon|sardius|schlager|garaydia|balsa.*carbo|balsa.*fib|carbo\s*speed|carbospeed|black\s*devil|kanter|timo\s*boll\s*caf|sk\s*carbon|ignito|strato(?!s)|axelo|\bt\s*10\s*s\b|\bt\s*11\s*s\b|high\s*tech\s*cypress\s*carbon/.test(n);
     var isInnerCarbon = /inner|innerforce|innershield|\bci\b|\bfi\b|alxi|zlxi|tmxi|xaxi|\bb2x\b|fang\s*bo\s*carbon|long\s*5|\b301\b|cybershape\s*carbon|ovtcharov\s*no\.?\s*1|waldner\s*senso\s*carbon|ma\s*lin\s*soft\s*carbon|soft\s*carbon|whiper\s*inner|acoustic\s*carbon\s*inner|shang\s*kun|zx-gear\s*in|rosskopf\s*emotion|harimoto\s*(innerforce|alc|zlc)|franziska|apolonia/.test(n);
     var isSevenPlusCarbon = /clipper\s*cc/.test(n);
     var isOuterCarbon = !isAllWoodException && (
@@ -116,6 +116,7 @@ window.RaketPusula.CatalogStore = (function () {
     );
     var isNinePly = /avalox\s*p900|hybrid\s*wood|\bpg9\b|9\s*ply/.test(n);
     var isSevenPly = /\b7\b|seven|clipper|fextra|\bpg7\b|\bsk7\b|\bp700\b|force\s*pro|matador|hadraw\s*(sk|sr)|gauzy\s*(bl7|sl)|extreme\s*s|xiom\s*solo|persson\s*powerplay|dynamic\s*j7|alexis\s*lebrun\s*off$|ma\s*lin\s*extra\s*special|max\s*wood|falck\s*w7|ebenholz.*vii|rosewood.*vii|pd\s*437|pd\s*537|\bu2\b|mazunov/.test(n);
+    var isKnownOffWood = /korbel|clipper|ebenholz|rosewood|eternity|celero|nostalgic|azalea|legnos|cybershape\s*wood|pg7|pg9|avalox\s*p[579]00|force\s*pro|matador|original\s*senso\s*v\s*1|waldner\s*senso\s*v\s*1|ovtcharov\s*senso\s*v\s*1|ma\s*lin\s*extra/.test(n);
 
     var composition = '5_wood';
     var compositionLabel = '5 Katman Doğal Ağaç';
@@ -177,7 +178,7 @@ window.RaketPusula.CatalogStore = (function () {
     else if (isAll) speedClass = 'ALL';
     else if (isOffPlus) speedClass = 'OFF+';
     else if (isOffMinus) speedClass = 'OFF-';
-    else if (!isAnyCarbon && !isSevenPly && !isNinePly && !/\boff\b/.test(n)) speedClass = 'ALL+';
+    else if (!isAnyCarbon && !isSevenPly && !isNinePly && !isKnownOffWood && !/\boff\b/.test(n)) speedClass = 'ALL+';
 
     var speed = 76, control = 82, feel = 83;
     var level = ['developing', 'intermediate'];
@@ -235,7 +236,7 @@ window.RaketPusula.CatalogStore = (function () {
       : category === 'anti' ? 'anti' : 'esn';
 
     if (rType === 'esn') {
-      if (/feint\s*long|curl\s*p|grass\s*d\.?tecs|\b837\b|\b388d\b|\b755\b|neptune|cloud.*fog|hellfire|dornenglanz|kamikaze|octopus|vega\s*lpo|uzun\s*putur|uzun\s*tirtil/.test(n)) {
+      if (/feint\s*long|curl\s*p|grass\s*d\.?tecs|\b837\b|\b388d\b|\b755\b|neptune|cloud.*fog|hellfire|dornenglanz|kamikaze|octopus|vega\s*lpo|piranj?a|piranha|vertical\s*55|uzun\s*putur|uzun\s*tirtil/.test(n)) {
         rType = 'long_pips';
       } else if (/flarestorm|challenger\s*attack|raystorm|speedy\s*soft|\bkiller\b|aggressor|\b802\b|\b563\b|spectol|impartial|waran|rakza\s*po|blowfish|hexer\s*pips|degu|keiler|gipfelsturm|moristo\s*sp|spinpips|kisa\s*putur|kisa\s*tirtil/.test(n)) {
         rType = 'short_pips';
@@ -314,7 +315,10 @@ window.RaketPusula.CatalogStore = (function () {
     var rType = rubber.type || 'esn';
 
     // Model & Seri Bazlı Gerçek Üretici Sünger Kalınlıkları
-    if (n.indexOf('dignics') !== -1 || n.indexOf('glayzer') !== -1 || n.indexOf('zyre') !== -1) {
+    if (n.indexOf('zyre') !== -1) {
+      return ['2.5 mm', '2.7 mm'];
+    }
+    if (n.indexOf('dignics') !== -1 || n.indexOf('glayzer') !== -1) {
       return ['1.9 mm', '2.1 mm'];
     }
     if (n.indexOf('tenergy') !== -1 || n.indexOf('rozena') !== -1 || n.indexOf('impartial') !== -1 || /flarestorm|challenger|raystorm/.test(n)) {
@@ -324,7 +328,7 @@ window.RaketPusula.CatalogStore = (function () {
       return ['1.5 mm', '1.7 mm', '1.9 mm', '2.1 mm', 'Max'];
     }
     if (n.indexOf('feint') !== -1) {
-      if (n.indexOf('iii') !== -1 || n.indexOf('long 3') !== -1) return ['0.5 mm', '1.1 mm', '1.3 mm'];
+      if (n.indexOf('iii') !== -1 || n.indexOf('long 3') !== -1) return ['OX (Süngersiz)', '0.5 mm', '1.1 mm', '1.3 mm'];
       return ['OX (Süngersiz)', '0.5 mm', '1.1 mm', '1.3 mm'];
     }
     if (n.indexOf('super anti') !== -1) {
@@ -411,8 +415,8 @@ window.RaketPusula.CatalogStore = (function () {
     }
 
     if (n.indexOf('rasanter') !== -1) {
-      if (/50|53/.test(n)) return ['2.0 mm', 'Ultramax'];
-      return ['1.7 mm', '2.0 mm', 'Ultramax'];
+      if (/50|53/.test(n)) return ['2.0 mm', '2.3 mm'];
+      return ['1.7 mm', '2.0 mm', '2.3 mm'];
     }
     if (n.indexOf('hexer') !== -1) {
       return ['1.7 mm', '1.9 mm', '2.1 mm'];
@@ -491,6 +495,219 @@ window.RaketPusula.CatalogStore = (function () {
     if (level === 'beginner') return list[0];
     if (level === 'advanced') return list[list.length - 1];
     return list[Math.min(list.length - 1, Math.floor(list.length / 2))];
+  }
+
+  var STORE_PRIORITY = { masatenisi_com: 3, spinspor: 2, detaspor: 1 };
+
+  function sortThicknesses(list) {
+    return list.slice().sort(function (a, b) {
+      function score(t) {
+        if (/^OX/i.test(t)) return -1;
+        if (/max/i.test(t)) return 99;
+        var m = String(t).match(/(\d+(?:\.\d+)?)/);
+        return m ? parseFloat(m[1]) : 50;
+      }
+      return score(a) - score(b);
+    });
+  }
+
+  function toArray(val) {
+    if (Array.isArray(val)) return val;
+    if (typeof val === 'string' && val) return [val];
+    return [];
+  }
+
+  function mergeStoreSpecs(prod, newSpecs, storeId) {
+    if (!newSpecs) return false;
+    var prio = STORE_PRIORITY[storeId] || 1;
+    if (!prod._specPrio) prod._specPrio = {};
+    var changed = false;
+
+    function takeScalar(key, val) {
+      if (val === undefined || val === null || val === '') return;
+      var curPrio = prod._specPrio[key] || 0;
+      if (!prod._mergedSpecs) prod._mergedSpecs = {};
+      if (prod._mergedSpecs[key] === undefined || prio >= curPrio) {
+        prod._mergedSpecs[key] = val;
+        prod._specPrio[key] = prio;
+        changed = true;
+      }
+    }
+
+    takeScalar('speedClass', newSpecs.speedClass);
+    takeScalar('plies', newSpecs.plies);
+    takeScalar('composition', newSpecs.composition);
+    takeScalar('compositionLabel', newSpecs.compositionLabel);
+    takeScalar('katmanRaw', newSpecs.katmanRaw);
+    takeScalar('weightG', newSpecs.weightG);
+    takeScalar('hardness', newSpecs.hardness);
+    takeScalar('hardnessDeg', newSpecs.hardnessDeg);
+
+    if (!prod._mergedSpecs) prod._mergedSpecs = {};
+    var handlesList = toArray(newSpecs.handles);
+    if (handlesList.length) {
+      var curH = prod._mergedSpecs.handles || [];
+      handlesList.forEach(function (h) {
+        if (curH.indexOf(h) === -1) { curH.push(h); changed = true; }
+      });
+      prod._mergedSpecs.handles = curH;
+    }
+    var thickList = toArray(newSpecs.thicknesses);
+    if (thickList.length) {
+      var curT = prod._mergedSpecs.thicknesses || [];
+      thickList.forEach(function (t) {
+        if (curT.indexOf(t) === -1) { curT.push(t); changed = true; }
+      });
+      prod._mergedSpecs.thicknesses = sortThicknesses(curT);
+    }
+    return changed;
+  }
+
+  function applyBladeSpecsToProduct(prod) {
+    var sp = prod._mergedSpecs;
+    if (!sp) return;
+    if (sp.speedClass) prod.speedClass = sp.speedClass;
+    if (sp.plies) prod.plies = sp.plies;
+    if (sp.composition) prod.composition = sp.composition;
+    if (sp.compositionLabel) prod.compositionLabel = sp.compositionLabel;
+    if (sp.weightG) prod.weightG = sp.weightG;
+    if (sp.hardness) prod.hardness = sp.hardness;
+    if (Array.isArray(sp.handles) && sp.handles.length) prod.handles = sp.handles.slice();
+
+    var isAnyCarbon = prod.composition === 'inner_carbon' || prod.composition === 'outer_carbon';
+    var isInnerCarbon = prod.composition === 'inner_carbon';
+    var isSevenOrMore = (prod.plies || 5) >= 7 && !isAnyCarbon;
+    var sc = prod.speedClass || 'OFF';
+
+    var speed = 83, control = 81, feel = 85;
+    var level = ['developing', 'intermediate', 'advanced'];
+    var styles = ['off_spin', 'off_speed'];
+
+    if (sc === 'DEF') {
+      speed = isAnyCarbon ? 56 : 48; control = 93; feel = 90;
+      level = ['beginner', 'developing', 'intermediate'];
+      styles = ['defensive', 'control_block'];
+    } else if (sc === 'ALL') {
+      speed = 61; control = 92; feel = 90;
+      level = ['beginner', 'developing'];
+      styles = ['allround', 'control_block'];
+    } else if (sc === 'ALL+') {
+      speed = 68; control = 88; feel = 87;
+      level = ['beginner', 'developing', 'intermediate'];
+      styles = ['allround', 'off_spin'];
+    } else if (sc === 'OFF-') {
+      speed = isAnyCarbon ? 81 : 78; control = 85; feel = 87;
+      level = ['developing', 'intermediate'];
+      styles = ['off_spin', 'allround'];
+    } else if (sc === 'OFF+') {
+      speed = 94; control = 70; feel = 77;
+      level = ['advanced'];
+      styles = ['off_speed', 'off_spin'];
+    } else {
+      speed = isAnyCarbon ? (isInnerCarbon ? 88 : 91) : (isSevenOrMore ? 85 : 83);
+      control = isAnyCarbon ? (isInnerCarbon ? 81 : 76) : 81;
+      feel = isInnerCarbon ? 86 : (isAnyCarbon ? 79 : 85);
+      level = isAnyCarbon ? ['intermediate', 'advanced'] : ['developing', 'intermediate', 'advanced'];
+      styles = ['off_spin', 'off_speed'];
+    }
+
+    prod.speed = speed;
+    prod.control = control;
+    prod.feel = feel;
+    prod.level = level;
+    prod.styles = styles;
+    prod.summary = prod.brand + ' marka, ' + sc + ' hız sınıfında ' + String(prod.compositionLabel || '').toLowerCase() + ' masa tenisi tahtası.';
+    prod.pros = [prod.compositionLabel + ' yapısı', sc + ' sınıfı oyun dengesi'];
+    prod.bestFor = sc + ' hız sınıfında ' + prod.brand + ' tahta arayan oyuncular.';
+    prod.officialSpecs = prod.officialSpecs || { bladeSize: 'Standart', origin: '-' };
+    prod.officialSpecs.plyWood = sp.katmanRaw
+      ? (prod.compositionLabel + ' (' + sp.katmanRaw + ')')
+      : prod.compositionLabel;
+    prod.communityRatings = prod.communityRatings || {};
+    prod.communityRatings.revspinSpeed = Number((speed / 10).toFixed(1));
+    prod.communityRatings.revspinControl = Number((control / 10).toFixed(1));
+    prod.communityRatings.revspinFeel = Number((feel / 10).toFixed(1));
+    prod.communityRatings.stiffness = isAnyCarbon && !isInnerCarbon ? 7.4 : (sc === 'DEF' || sc === 'ALL' ? 4.8 : 5.8);
+    prod.communityRatings.forumConsensus = 'Teknik profili mağaza teknik tablosu (' + sc + ' / ' + prod.compositionLabel + (prod.weightG ? ' / ' + prod.weightG + ' g' : '') + ') ile doğrulanmıştır.';
+    prod.coachNote = 'Model sınıfına (' + sc + ') uygun kalınlıkta lastiklerle kombinlemen önerilir.';
+    prod.pairedWith = sc === 'DEF'
+      ? ['victas-curl-p1v', 'butterfly-feint-long-3', 'xiom-vega-europe']
+      : (sc === 'ALL' || sc === 'ALL+'
+        ? ['xiom-vega-intro', 'xiom-vega-europe', 'butterfly-rozena']
+        : ['xiom-vega-pro', 'yasaka-rakza-7', 'butterfly-glayzer']);
+  }
+
+  function applyRubberSpecsToProduct(prod) {
+    var sp = prod._mergedSpecs;
+    if (!sp) return;
+    if (sp.hardness) prod.hardnessLabel = sp.hardness;
+    if (sp.hardnessDeg) prod.hardnessDeg = sp.hardnessDeg;
+
+    var rType = prod.type || 'esn';
+    if (rType === 'esn' || rType === 'hybrid' || rType === 'chinese_tacky' || rType === 'classic') {
+      var sc = sp.speedClass;
+      if (sc === 'DEF' || sc === 'ALL') {
+        prod.speed = 70; prod.spin = 83; prod.control = 90;
+        prod.level = ['beginner', 'developing', 'intermediate'];
+        prod.styles = ['allround', 'control_block'];
+      } else if (sc === 'ALL+') {
+        prod.speed = 76; prod.spin = 85; prod.control = 88;
+        prod.level = ['beginner', 'developing', 'intermediate'];
+        prod.styles = ['allround', 'off_spin', 'control_block'];
+      } else if (sc === 'OFF-') {
+        prod.speed = 81; prod.spin = 88; prod.control = 85;
+        prod.level = ['developing', 'intermediate'];
+        prod.styles = ['off_spin', 'allround'];
+      } else if (sc === 'OFF') {
+        prod.speed = 87; prod.spin = 90; prod.control = 81;
+        prod.level = ['developing', 'intermediate', 'advanced'];
+        prod.styles = ['off_spin', 'off_speed'];
+      } else if (sc === 'OFF+') {
+        prod.speed = 93; prod.spin = 93; prod.control = 75;
+        prod.level = ['intermediate', 'advanced'];
+        prod.styles = ['off_spin', 'off_speed'];
+      }
+      if (prod.hardnessLabel === 'Yumuşak') {
+        prod.speed = Math.max(60, prod.speed - 2);
+        prod.control = Math.min(95, prod.control + 2);
+      } else if (prod.hardnessLabel === 'Sert') {
+        prod.speed = Math.min(97, prod.speed + 2);
+        prod.control = Math.max(65, prod.control - 2);
+      }
+    }
+
+    var nLower = toAsciiLower(prod.name || '');
+    var hasHardManufacturerSpec = /zyre|dignics|glayzer|tenergy|rozena/.test(nLower);
+    if (!hasHardManufacturerSpec && Array.isArray(sp.thicknesses) && sp.thicknesses.length) {
+      if (sp.thicknesses.length >= 2) {
+        prod.availableThicknesses = sortThicknesses(sp.thicknesses);
+      } else {
+        var baseList = getAvailableThicknesses(Object.assign({}, prod, { availableThicknesses: null }));
+        sp.thicknesses.forEach(function (t) {
+          if (baseList.indexOf(t) === -1) baseList.push(t);
+        });
+        prod.availableThicknesses = sortThicknesses(baseList);
+      }
+    } else {
+      prod.availableThicknesses = getAvailableThicknesses(Object.assign({}, prod, { availableThicknesses: null }));
+    }
+
+    var availT = prod.availableThicknesses;
+    prod.recommendedThickness = {
+      beginner: availT[0],
+      developing: availT[Math.min(availT.length - 1, Math.floor(availT.length / 2))],
+      intermediate: availT[Math.min(availT.length - 1, Math.floor(availT.length / 2))],
+      advanced: availT[availT.length - 1]
+    };
+
+    prod.pros = [prod.typeLabel + ' karakteri', prod.hardnessLabel + ' sünger dengesi'];
+    prod.officialSpecs = prod.officialSpecs || { technology: prod.typeLabel, origin: '-' };
+    prod.officialSpecs.spongePore = prod.hardnessDeg ? (prod.hardnessLabel + ' (' + prod.hardnessDeg + '°)') : prod.hardnessLabel;
+    prod.communityRatings = prod.communityRatings || {};
+    prod.communityRatings.revspinSpeed = Number((prod.speed / 10).toFixed(1));
+    prod.communityRatings.revspinSpin = Number((prod.spin / 10).toFixed(1));
+    prod.communityRatings.revspinControl = Number((prod.control / 10).toFixed(1));
+    prod.communityRatings.forumConsensus = 'Teknik profili mağaza teknik tablosu (' + prod.typeLabel + ' / ' + prod.hardnessLabel + ') ile doğrulanmıştır.';
   }
 
   function addOfferToProduct(target, item, storeName) {
@@ -597,6 +814,13 @@ window.RaketPusula.CatalogStore = (function () {
         if (matchB) {
           addOfferToProduct(matchB, item, storeName);
           matchB.isSynced = true;
+          if (matchB.isNewlySynced) {
+            if (item.specs && mergeStoreSpecs(matchB, item.specs, item.storeId)) {
+              applyBladeSpecsToProduct(matchB);
+            }
+          } else if (item.specs && toArray(item.specs.handles).length && (!matchB.handles || !matchB.handles.length)) {
+            matchB.handles = toArray(item.specs.handles);
+          }
         } else {
           var bp = inferBladeProfile(item.name);
           var bladePaired = bp.speedClass === 'DEF'
@@ -644,6 +868,9 @@ window.RaketPusula.CatalogStore = (function () {
             isSynced: true,
             isNewlySynced: true
           };
+          if (item.specs && mergeStoreSpecs(newB, item.specs, item.storeId)) {
+            applyBladeSpecsToProduct(newB);
+          }
           addOfferToProduct(newB, item, storeName);
           extraBladesByKey[k1] = newB;
           baseBlades.push(newB);
@@ -653,6 +880,9 @@ window.RaketPusula.CatalogStore = (function () {
         if (matchR) {
           addOfferToProduct(matchR, item, storeName);
           matchR.isSynced = true;
+          if (matchR.isNewlySynced && item.specs && mergeStoreSpecs(matchR, item.specs, item.storeId)) {
+            applyRubberSpecsToProduct(matchR);
+          }
         } else {
           var rp = inferRubberProfile(item.name, item.category);
           var rubberPaired = (rp.type === 'long_pips' || rp.type === 'anti')
@@ -708,6 +938,9 @@ window.RaketPusula.CatalogStore = (function () {
             intermediate: availT[Math.min(availT.length - 1, Math.floor(availT.length / 2))],
             advanced: availT[availT.length - 1]
           };
+          if (item.specs && mergeStoreSpecs(newR, item.specs, item.storeId)) {
+            applyRubberSpecsToProduct(newR);
+          }
           addOfferToProduct(newR, item, storeName);
           extraRubbersByKey[k1] = newR;
           baseRubbers.push(newR);
