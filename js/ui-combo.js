@@ -33,8 +33,6 @@ window.RaketPusula.UICombo = (function () {
   };
 
   var state = Object.assign({}, EMPTY_SETUP, {
-    bladeFilter: '',
-    rubberFilter: '',
     undoStack: []
   });
 
@@ -352,23 +350,14 @@ window.RaketPusula.UICombo = (function () {
             '</div>' +
 
             '<div class="form-group">' +
-              '<label class="form-label" for="cmb-blade-filter">Tahta Ara (İsteğe Bağlı)</label>' +
-              '<input type="search" class="input-control" id="cmb-blade-filter" placeholder="Tahta adı veya marka..." value="' + V.escapeHtml(state.bladeFilter) + '">' +
-            '</div>' +
-            '<div class="form-group">' +
               '<label class="form-label" for="cmb-blade">1. Tahta (' + blades.length + ' model)</label>' +
-              '<select class="select-control" id="cmb-blade">' + renderGroupedOptions(blades, state.bladeId, state.bladeFilter, '— Tahta Seç —') + '</select>' +
+              '<div id="cmb-blade-host"></div>' +
               bladeHint +
             '</div>' +
 
             '<div class="form-group">' +
-              '<label class="form-label" for="cmb-rubber-filter">Lastik Ara (İsteğe Bağlı)</label>' +
-              '<input type="search" class="input-control" id="cmb-rubber-filter" placeholder="Lastik adı veya marka..." value="' + V.escapeHtml(state.rubberFilter) + '">' +
-            '</div>' +
-
-            '<div class="form-group">' +
               '<label class="form-label" for="cmb-fh">2. Forehand Lastiği (' + rubbers.length + ' model)</label>' +
-              '<select class="select-control" id="cmb-fh">' + renderGroupedOptions(rubbers, state.fhId, state.rubberFilter, '— Forehand Lastiği Seç —') + '</select>' +
+              '<div id="cmb-fh-host"></div>' +
               fhHint +
             '</div>' +
             '<div class="form-group">' +
@@ -378,7 +367,7 @@ window.RaketPusula.UICombo = (function () {
 
             '<div class="form-group">' +
               '<label class="form-label" for="cmb-bh">3. Backhand Lastiği</label>' +
-              '<select class="select-control" id="cmb-bh">' + renderGroupedOptions(rubbers, state.bhId, state.rubberFilter, '— Backhand Lastiği Seç —') + '</select>' +
+              '<div id="cmb-bh-host"></div>' +
               bhHint +
             '</div>' +
             '<div class="form-group">' +
@@ -405,12 +394,13 @@ window.RaketPusula.UICombo = (function () {
         '</div>' +
       '</div>';
 
-    bindEvents(container, a);
+    bindEvents(container, a, blades, rubbers);
   }
 
-  function bindEvents(container, analysis) {
+  function bindEvents(container, analysis, blades, rubbers) {
     var Engine = window.RaketPusula.Engine;
     var Storage = window.RaketPusula.Storage;
+    var Picker = window.RaketPusula.EquipPicker;
 
     container.querySelectorAll('[data-combo-preset]').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -435,40 +425,36 @@ window.RaketPusula.UICombo = (function () {
       resetBtn.addEventListener('click', function () {
         pushUndo();
         Object.assign(state, EMPTY_SETUP);
-        state.bladeFilter = '';
-        state.rubberFilter = '';
         render(container);
       });
     }
 
-    var bFilter = container.querySelector('#cmb-blade-filter');
-    if (bFilter) {
-      bFilter.addEventListener('input', function () {
-        state.bladeFilter = bFilter.value;
-        render(container);
-        var nextEl = container.querySelector('#cmb-blade-filter');
-        if (nextEl) { nextEl.focus(); nextEl.setSelectionRange(nextEl.value.length, nextEl.value.length); }
+    if (Picker) {
+      Picker.mount(container.querySelector('#cmb-blade-host'), {
+        id: 'cmb-blade',
+        items: blades,
+        kind: 'blades',
+        selectedId: state.bladeId,
+        placeholder: 'Tahta ara veya seç (ör. Viscaria, Sweden Extra)...',
+        onSelect: function (val) { pushUndo(); state.bladeId = val; render(container); }
+      });
+      Picker.mount(container.querySelector('#cmb-fh-host'), {
+        id: 'cmb-fh',
+        items: rubbers,
+        kind: 'rubbers',
+        selectedId: state.fhId,
+        placeholder: 'Forehand lastiği ara veya seç...',
+        onSelect: function (val) { pushUndo(); state.fhId = val; render(container); }
+      });
+      Picker.mount(container.querySelector('#cmb-bh-host'), {
+        id: 'cmb-bh',
+        items: rubbers,
+        kind: 'rubbers',
+        selectedId: state.bhId,
+        placeholder: 'Backhand lastiği ara veya seç...',
+        onSelect: function (val) { pushUndo(); state.bhId = val; render(container); }
       });
     }
-
-    var rFilter = container.querySelector('#cmb-rubber-filter');
-    if (rFilter) {
-      rFilter.addEventListener('input', function () {
-        state.rubberFilter = rFilter.value;
-        render(container);
-        var nextEl = container.querySelector('#cmb-rubber-filter');
-        if (nextEl) { nextEl.focus(); nextEl.setSelectionRange(nextEl.value.length, nextEl.value.length); }
-      });
-    }
-
-    var bSel = container.querySelector('#cmb-blade');
-    if (bSel) bSel.addEventListener('change', function () { pushUndo(); state.bladeId = bSel.value; render(container); });
-
-    var fSel = container.querySelector('#cmb-fh');
-    if (fSel) fSel.addEventListener('change', function () { pushUndo(); state.fhId = fSel.value; render(container); });
-
-    var bhSel = container.querySelector('#cmb-bh');
-    if (bhSel) bhSel.addEventListener('change', function () { pushUndo(); state.bhId = bhSel.value; render(container); });
 
     var ftSel = container.querySelector('#cmb-fh-t');
     if (ftSel) ftSel.addEventListener('change', function () { pushUndo(); state.fhThickness = ftSel.value; render(container); });

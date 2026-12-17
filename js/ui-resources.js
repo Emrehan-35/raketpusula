@@ -13,7 +13,9 @@ window.RaketPusula.UIResources = (function () {
     var V = window.RaketPusula.Visuals;
     var Store = window.RaketPusula.CatalogStore;
     var Stores = window.RaketPusula.Stores;
-    var q = String(query || '').trim().toLowerCase();
+    var Picker = window.RaketPusula.EquipPicker;
+    var q = Picker ? Picker.normalizeSearch(query) : String(query || '').trim().toLowerCase();
+    var qComp = Picker ? Picker.compactSearch(query) : '';
 
     if (q.length < 2) {
       return '<p style="font-size:0.88rem;color:var(--color-slate-muted);margin-top:10px;">Bir tahta veya lastik adı yaz (ör. <strong>Viscaria</strong>, <strong>Vega Europe</strong>, <strong>Zyre 03</strong>); yalnızca gerçekten satıldığı mağazaların doğrudan ürün sayfalarını listeleyelim.</p>';
@@ -21,6 +23,11 @@ window.RaketPusula.UIResources = (function () {
 
     var all = Store.getBlades().concat(Store.getRubbers());
     var matches = all.filter(function (item) {
+      if (Picker) {
+        var hay = Picker.normalizeSearch(item.name + ' ' + item.brand);
+        var tokMatch = q.split(' ').every(function (tk) { return hay.indexOf(tk) !== -1; });
+        return tokMatch || (qComp && Picker.compactSearch(item.brand + item.name).indexOf(qComp) !== -1);
+      }
       return (item.name + ' ' + item.brand).toLowerCase().indexOf(q) !== -1;
     }).slice(0, 8);
 

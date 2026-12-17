@@ -45,12 +45,19 @@ window.RaketPusula.UICatalog = (function () {
   }
 
   function filterAndSort(items) {
-    var q = state.search.trim().toLowerCase();
+    var Picker = window.RaketPusula.EquipPicker;
+    var q = Picker ? Picker.normalizeSearch(state.search) : state.search.trim().toLowerCase();
+    var qComp = Picker ? Picker.compactSearch(state.search) : '';
     var filtered = items.filter(function (item) {
       if (state.onlyCurated && item.isNewlySynced) return false;
       if (q) {
-        var hay = (item.name + ' ' + item.brand + ' ' + item.summary).toLowerCase();
-        if (hay.indexOf(q) === -1) return false;
+        var hay = Picker
+          ? Picker.normalizeSearch(item.name + ' ' + item.brand + ' ' + item.summary)
+          : (item.name + ' ' + item.brand + ' ' + item.summary).toLowerCase();
+        var tokens = q.split(' ');
+        var tokMatch = tokens.every(function (tk) { return hay.indexOf(tk) !== -1; });
+        var compMatch = qComp && Picker && Picker.compactSearch(item.brand + item.name).indexOf(qComp) !== -1;
+        if (!tokMatch && !compMatch) return false;
       }
       if (state.brand !== 'all' && item.brand !== state.brand) return false;
       if (state.level !== 'all' && item.level.indexOf(state.level) === -1) return false;

@@ -2278,6 +2278,206 @@ main#app-root {
   border-top: 1px solid var(--color-border);
 }
 
+/* ==========================================================================
+   Aranabilir Ekipman Seçici (EquipPicker Combobox)
+   ========================================================================== */
+.ep-picker {
+  position: relative;
+  width: 100%;
+}
+
+.ep-picker.open {
+  z-index: 60;
+}
+
+.ep-control {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.ep-input {
+  width: 100%;
+  padding: 10px 58px 10px 12px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-slate-deep);
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.4;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.ep-input.has-value {
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.ep-input:focus {
+  outline: none;
+  border-color: var(--color-amber);
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.16);
+}
+
+.ep-clear,
+.ep-chevron {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: var(--color-slate-muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  padding: 4px 6px;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.ep-clear {
+  right: 30px;
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+
+.ep-clear:hover {
+  color: var(--color-crimson);
+  background: var(--color-crimson-soft);
+}
+
+.ep-chevron {
+  right: 6px;
+  font-size: 0.85rem;
+}
+
+.ep-chevron:hover {
+  color: var(--color-navy);
+  background: var(--color-surface-subtle);
+}
+
+.ep-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 320px;
+  overflow-y: auto;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  z-index: 65;
+  padding: 4px;
+}
+
+.ep-menu.open {
+  display: block;
+}
+
+.ep-group-label {
+  padding: 7px 10px 4px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-slate-muted);
+  background: var(--color-bg-canvas);
+  border-radius: var(--radius-sm);
+  margin: 4px 2px 2px;
+}
+
+.ep-option {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: var(--color-slate-deep);
+}
+
+.ep-option:hover:not(:disabled),
+.ep-option.highlighted:not(:disabled) {
+  background: var(--color-amber-soft);
+}
+
+.ep-option.selected {
+  background: var(--color-emerald-soft);
+}
+
+.ep-option:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ep-opt-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ep-opt-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ep-opt-meta {
+  font-size: 0.75rem;
+  color: var(--color-slate-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ep-opt-price {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ep-opt-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-subtle);
+  color: var(--color-slate-muted);
+  flex-shrink: 0;
+}
+
+.ep-menu-foot {
+  padding: 7px 10px;
+  font-size: 0.74rem;
+  color: var(--color-slate-muted);
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+  margin-top: 4px;
+}
+
+.ep-empty {
+  padding: 18px 12px;
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--color-slate-muted);
+}
+
 
 
 

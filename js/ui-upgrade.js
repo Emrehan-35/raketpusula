@@ -239,15 +239,15 @@ window.RaketPusula.UIUpgrade = (function () {
             '</div>' +
             '<div class="form-group">' +
               '<label class="form-label" for="upg-blade">Mevcut Tahtan</label>' +
-              '<select class="select-control" id="upg-blade">' + renderGroupedOptions(blades, Engine.VIRTUAL_BLADES, state.currentBladeId, '— Mevcut Tahtanı Seç —') + '</select>' +
+              '<div id="upg-blade-host"></div>' +
             '</div>' +
             '<div class="form-group">' +
               '<label class="form-label" for="upg-fh">Mevcut Forehand Lastiğin</label>' +
-              '<select class="select-control" id="upg-fh">' + renderGroupedOptions(rubbers, Engine.VIRTUAL_RUBBERS, state.currentFhId, '— Mevcut Forehand Lastiğini Seç —') + '</select>' +
+              '<div id="upg-fh-host"></div>' +
             '</div>' +
             '<div class="form-group">' +
               '<label class="form-label" for="upg-bh">Mevcut Backhand Lastiğin</label>' +
-              '<select class="select-control" id="upg-bh">' + renderGroupedOptions(rubbers, Engine.VIRTUAL_RUBBERS, state.currentBhId, '— Mevcut Backhand Lastiğini Seç —') + '</select>' +
+              '<div id="upg-bh-host"></div>' +
             '</div>' +
 
             '<h3 style="margin-top:6px;">2. Neyi Geliştirmek İstiyorsun?</h3>' +
@@ -288,11 +288,12 @@ window.RaketPusula.UIUpgrade = (function () {
         '</div>' +
       '</div>';
 
-    bindEvents(container, result);
+    bindEvents(container, result, blades, rubbers);
   }
 
-  function bindEvents(container, result) {
+  function bindEvents(container, result, blades, rubbers) {
     var Engine = window.RaketPusula.Engine;
+    var Picker = window.RaketPusula.EquipPicker;
 
     var resetBtn = container.querySelector('#upg-reset');
     if (resetBtn) {
@@ -304,14 +305,35 @@ window.RaketPusula.UIUpgrade = (function () {
       });
     }
 
-    var bladeEl = container.querySelector('#upg-blade');
-    if (bladeEl) bladeEl.addEventListener('change', function () { state.currentBladeId = bladeEl.value; render(container); });
-
-    var fhEl = container.querySelector('#upg-fh');
-    if (fhEl) fhEl.addEventListener('change', function () { state.currentFhId = fhEl.value; render(container); });
-
-    var bhEl = container.querySelector('#upg-bh');
-    if (bhEl) bhEl.addEventListener('change', function () { state.currentBhId = bhEl.value; render(container); });
+    if (Picker) {
+      Picker.mount(container.querySelector('#upg-blade-host'), {
+        id: 'upg-blade',
+        items: blades,
+        virtualItems: Engine.VIRTUAL_BLADES,
+        kind: 'blades',
+        selectedId: state.currentBladeId,
+        placeholder: 'Mevcut tahtanı ara veya seç...',
+        onSelect: function (val) { state.currentBladeId = val; render(container); }
+      });
+      Picker.mount(container.querySelector('#upg-fh-host'), {
+        id: 'upg-fh',
+        items: rubbers,
+        virtualItems: Engine.VIRTUAL_RUBBERS,
+        kind: 'rubbers',
+        selectedId: state.currentFhId,
+        placeholder: 'Mevcut forehand lastiğini ara veya seç...',
+        onSelect: function (val) { state.currentFhId = val; render(container); }
+      });
+      Picker.mount(container.querySelector('#upg-bh-host'), {
+        id: 'upg-bh',
+        items: rubbers,
+        virtualItems: Engine.VIRTUAL_RUBBERS,
+        kind: 'rubbers',
+        selectedId: state.currentBhId,
+        placeholder: 'Mevcut backhand lastiğini ara veya seç...',
+        onSelect: function (val) { state.currentBhId = val; render(container); }
+      });
+    }
 
     var scopeEl = container.querySelector('#upg-scope');
     if (scopeEl) scopeEl.addEventListener('change', function () { state.scope = scopeEl.value; render(container); });

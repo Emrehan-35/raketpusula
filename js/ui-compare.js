@@ -213,22 +213,18 @@ window.RaketPusula.UICompare = (function () {
     }).join('');
 
     var slotMeta = [
-      { label: '1. Seçenek', placeholder: '— 1. ' + noun + ' Seç —' },
-      { label: '2. Seçenek', placeholder: '— 2. ' + noun + ' Seç —' },
-      { label: '3. Seçenek (Opsiyonel)', placeholder: '— 3. ' + noun + ' Ekle (İsteğe Bağlı) —' },
-      { label: '4. Seçenek (Opsiyonel)', placeholder: '— 4. ' + noun + ' Ekle (İsteğe Bağlı) —' }
+      { label: '1. Seçenek', placeholder: '1. ' + noun + ' ara veya seç...' },
+      { label: '2. Seçenek', placeholder: '2. ' + noun + ' ara veya seç...' },
+      { label: '3. Seçenek (Opsiyonel)', placeholder: '3. ' + noun + ' ara veya ekle...' },
+      { label: '4. Seçenek (Opsiyonel)', placeholder: '4. ' + noun + ' ara veya ekle...' }
     ];
 
     var selectorsHtml = '';
     for (var sIdx = 0; sIdx < visibleCount; sIdx++) {
-      var curId = validSelected[sIdx] || '';
-      var otherIds = validSelected.filter(function (id, j) { return id && j !== sIdx; });
       selectorsHtml +=
         '<div class="form-group">' +
           '<label class="form-label" for="vs-sel-' + sIdx + '">' + slotMeta[sIdx].label + '</label>' +
-          '<select class="select-control" id="vs-sel-' + sIdx + '">' +
-            renderSelectOptions(pool, curId, slotMeta[sIdx].placeholder, otherIds) +
-          '</select>' +
+          '<div id="vs-sel-host-' + sIdx + '"></div>' +
         '</div>';
     }
 
@@ -305,10 +301,12 @@ window.RaketPusula.UICompare = (function () {
         comparisonBodyHtml +
       '</div>';
 
-    bindEvents(container, presets, visibleCount);
+    bindEvents(container, presets, visibleCount, pool, validSelected, slotMeta);
   }
 
-  function bindEvents(container, presets, visibleCount) {
+  function bindEvents(container, presets, visibleCount, pool, validSelected, slotMeta) {
+    var Picker = window.RaketPusula.EquipPicker;
+
     container.querySelectorAll('[data-vs-kind]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var nk = btn.getAttribute('data-vs-kind');
@@ -338,31 +336,41 @@ window.RaketPusula.UICompare = (function () {
       });
     }
 
-    for (var i = 0; i < visibleCount; i++) {
-      (function (idx) {
-        var el = container.querySelector('#vs-sel-' + idx);
-        if (!el) return;
-        el.addEventListener('change', function () {
-          var val = el.value;
-          state.selectedIds[idx] = val;
-          if (!val) {
-            if (idx === 2 && state.selectedIds[3]) {
-              state.selectedIds[2] = state.selectedIds[3];
-              state.selectedIds[3] = '';
-            } else if ((idx === 0 || idx === 1) && (state.selectedIds[2] || state.selectedIds[3])) {
-              if (state.selectedIds[2]) {
-                state.selectedIds[idx] = state.selectedIds[2];
-                state.selectedIds[2] = state.selectedIds[3];
-                state.selectedIds[3] = '';
-              } else {
-                state.selectedIds[idx] = state.selectedIds[3];
-                state.selectedIds[3] = '';
+    if (Picker) {
+      for (var i = 0; i < visibleCount; i++) {
+        (function (idx) {
+          var host = container.querySelector('#vs-sel-host-' + idx);
+          if (!host) return;
+          var otherIds = validSelected.filter(function (id, j) { return id && j !== idx; });
+          Picker.mount(host, {
+            id: 'vs-sel-' + idx,
+            items: pool,
+            kind: state.kind,
+            selectedId: validSelected[idx] || '',
+            disabledIds: otherIds,
+            placeholder: slotMeta[idx].placeholder,
+            onSelect: function (val) {
+              state.selectedIds[idx] = val;
+              if (!val) {
+                if (idx === 2 && state.selectedIds[3]) {
+                  state.selectedIds[2] = state.selectedIds[3];
+                  state.selectedIds[3] = '';
+                } else if ((idx === 0 || idx === 1) && (state.selectedIds[2] || state.selectedIds[3])) {
+                  if (state.selectedIds[2]) {
+                    state.selectedIds[idx] = state.selectedIds[2];
+                    state.selectedIds[2] = state.selectedIds[3];
+                    state.selectedIds[3] = '';
+                  } else {
+                    state.selectedIds[idx] = state.selectedIds[3];
+                    state.selectedIds[3] = '';
+                  }
+                }
               }
+              render(container);
             }
-          }
-          render(container);
-        });
-      })(i);
+          });
+        })(i);
+      }
     }
 
     container.querySelectorAll('[data-inspect-pair]').forEach(function (btn) {
