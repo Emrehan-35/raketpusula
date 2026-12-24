@@ -1,17 +1,17 @@
 /* ==========================================================================
    RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
-   Güncelleme: 2026-12-23 | Toplam Kayıt: 990 | Doğrulanmış Teknik Özellikli: 962
+   Güncelleme: 2026-12-24 | Toplam Kayıt: 991 | Doğrulanmış Teknik Özellikli: 963
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.SYNCED_CATALOG = {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "source": "Masatenisi.com, Deta Spor, Spin Spor",
-  "totalSynced": 990,
+  "totalSynced": 991,
   "storeCounts": {
     "masatenisi_com": 531,
-    "detaspor": 120,
+    "detaspor": 121,
     "spinspor": 339
   },
   "items": [
@@ -2916,7 +2916,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2970,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/stiga-allround-classic",
       "specs": {
         "speedClass": "ALL",
@@ -9149,7 +9149,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3000,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/xiom-26",
       "specs": {
         "speedClass": "OFF",
@@ -11262,6 +11262,21 @@ window.RaketPusula.SYNCED_CATALOG = {
         "composition": "outer_carbon",
         "compositionLabel": "6 Ağaç + 3 Dış Karbon/Fiber",
         "katmanRaw": "6+3 SYNTHETIC Katmanlı Fiber",
+        "weightG": 80
+      }
+    },
+    {
+      "id": "mt-detaspor-blade-waldner-all-play",
+      "name": "WALDNER ALL PLAY",
+      "brand": "Donic",
+      "category": "blade",
+      "storeId": "detaspor",
+      "storeName": "Deta Spor",
+      "priceTry": 2274,
+      "inStock": true,
+      "url": "https://www.masatenisi-market.com/urun/waldner-all-play",
+      "specs": {
+        "speedClass": "ALL+",
         "weightG": 80
       }
     },
