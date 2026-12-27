@@ -1,16 +1,16 @@
 /* ==========================================================================
    RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
-   Güncelleme: 2026-12-26 | Toplam Kayıt: 990 | Doğrulanmış Teknik Özellikli: 900
+   Güncelleme: 2026-12-27 | Toplam Kayıt: 988 | Doğrulanmış Teknik Özellikli: 928
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.SYNCED_CATALOG = {
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "source": "Masatenisi.com, Deta Spor, Spin Spor",
-  "totalSynced": 990,
+  "totalSynced": 988,
   "storeCounts": {
-    "masatenisi_com": 531,
+    "masatenisi_com": 529,
     "detaspor": 120,
     "spinspor": 339
   },
@@ -4459,7 +4459,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 4380,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-",
       "specs": {
         "speedClass": "DEF",
@@ -4650,7 +4650,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3360,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-diva1",
       "specs": {
         "speedClass": "OFF-",
@@ -4697,7 +4697,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3780,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-fuga",
       "specs": {
         "speedClass": "OFF-",
@@ -4793,7 +4793,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 6720,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-hayabusa-zl-pro",
       "specs": {
         "speedClass": "OFF",
@@ -4882,30 +4882,6 @@ window.RaketPusula.SYNCED_CATALOG = {
       }
     },
     {
-      "id": "mt-masatenisi_com-blade-xiom-hugo-tmxi-pro",
-      "name": "Xiom Hugo TMXİ PRO",
-      "brand": "Xiom",
-      "category": "blade",
-      "storeId": "masatenisi_com",
-      "storeName": "Masatenisi.com",
-      "priceTry": 14388,
-      "inStock": false,
-      "url": "https://www.masatenisi.com/xiom-hugo-tmxi-pro",
-      "specs": {
-        "speedClass": "OFF+",
-        "plies": 7,
-        "composition": "inner_carbon",
-        "compositionLabel": "5 Ağaç + 2 İç Karbon",
-        "katmanRaw": "5+2 Axylium / Zephylium / X-Carbon",
-        "weightG": 85,
-        "hardness": "Orta",
-        "handles": [
-          "FL",
-          "ST"
-        ]
-      }
-    },
-    {
       "id": "mt-masatenisi_com-blade-xiom-ignito",
       "name": "Xiom Ignito",
       "brand": "Xiom",
@@ -4913,7 +4889,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 5988,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-12",
       "specs": {
         "speedClass": "OFF",
@@ -4985,7 +4961,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3540,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-offensive-s1",
       "specs": {
         "speedClass": "OFF",
@@ -5056,7 +5032,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 5988,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-15",
       "specs": {
         "speedClass": "OFF+",
@@ -5080,7 +5056,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 6300,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-stradivarius-super-axl",
       "specs": {
         "speedClass": "OFF+",
@@ -5100,7 +5076,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 6300,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-stradivarius-super-zxl",
       "specs": {
         "speedClass": "OFF+",
@@ -9093,7 +9069,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 1980,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-20",
       "specs": {
         "speedClass": "OFF-",
@@ -9149,7 +9125,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3000,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-26",
       "specs": {
         "speedClass": "OFF",
@@ -9167,7 +9143,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3000,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-27",
       "specs": {
         "speedClass": "OFF+",
@@ -9297,7 +9273,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3780,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-omega-viii-china",
       "specs": {
         "speedClass": "OFF+",
@@ -9315,7 +9291,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3780,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-omega-viii-euro",
       "specs": {
         "speedClass": "OFF",
@@ -9369,7 +9345,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3588,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-opera-euro",
       "specs": {
         "speedClass": "OFF",
@@ -9384,7 +9360,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3588,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-opera-pro",
       "specs": {
         "speedClass": "OFF+",
@@ -9399,7 +9375,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3000,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-tau-c-575",
       "specs": {
         "speedClass": "OFF+",
@@ -9414,7 +9390,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2388,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-31",
       "specs": {
         "speedClass": "OFF+",
@@ -9434,7 +9410,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2700,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-32",
       "specs": {
         "speedClass": "OFF+",
@@ -9453,7 +9429,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2700,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-vega-asia-hybrid",
       "specs": {
         "speedClass": "OFF+",
@@ -9472,7 +9448,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2388,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-33",
       "specs": {
         "speedClass": "OFF",
@@ -9492,7 +9468,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2388,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-34",
       "specs": {
         "speedClass": "OFF",
@@ -9512,7 +9488,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2700,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-35",
       "specs": {
         "speedClass": "OFF",
@@ -9550,7 +9526,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2220,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/XIOM-VEGA-INTRO",
       "specs": {
         "speedClass": "OFF-",
@@ -9588,7 +9564,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2700,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-vega-korea",
       "specs": {
         "speedClass": "OFF+",
@@ -9606,7 +9582,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2388,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-37",
       "specs": {
         "speedClass": "OFF+",
@@ -9663,7 +9639,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2580,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-vega-x",
       "specs": {
         "speedClass": "OFF+",
@@ -10145,22 +10121,6 @@ window.RaketPusula.SYNCED_CATALOG = {
         "hardness": "Orta",
         "thicknesses": [
           "2.15 mm"
-        ]
-      }
-    },
-    {
-      "id": "mt-masatenisi_com-smooth-kbs-tarsus-spin-hard",
-      "name": "Kbs Tarsus Spin Hard",
-      "brand": "KBS",
-      "category": "smooth",
-      "storeId": "masatenisi_com",
-      "storeName": "Masatenisi.com",
-      "priceTry": 3000,
-      "inStock": false,
-      "url": "https://www.masatenisi.com/kbs-tarsus-spin-hard",
-      "specs": {
-        "thicknesses": [
-          "Max"
         ]
       }
     },
@@ -10928,7 +10888,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2640,
-      "inStock": false,
+      "inStock": true,
       "url": "https://www.masatenisi.com/xiom-vega-lpo",
       "specs": {
         "speedClass": "ALL",
@@ -11875,7 +11835,16 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3600,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/epox-topspeed"
+      "url": "https://www.masatenisi-market.com/urun/epox-topspeed",
+      "specs": {
+        "speedClass": "OFF+",
+        "plies": 5,
+        "composition": "5_wood",
+        "compositionLabel": "5 Katman Doğal Ağaç",
+        "katmanRaw": "5 KAT",
+        "weightG": 85,
+        "hardness": "Sert"
+      }
     },
     {
       "id": "mt-detaspor-blade-waldner-ultra-senso-carbon",
@@ -11886,7 +11855,16 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 5190,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/waldner-ultra-senso-carbon"
+      "url": "https://www.masatenisi-market.com/urun/waldner-ultra-senso-carbon",
+      "specs": {
+        "speedClass": "OFF+",
+        "plies": 7,
+        "composition": "7_wood",
+        "compositionLabel": "7 Katman Doğal Ağaç",
+        "katmanRaw": "7 Kat",
+        "weightG": 80,
+        "hardness": "Orta-Sert"
+      }
     },
     {
       "id": "mt-detaspor-blade-persson-power-carbon-senso-v1",
@@ -11897,7 +11875,16 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4914,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/persson-senso-carbon"
+      "url": "https://www.masatenisi-market.com/urun/persson-senso-carbon",
+      "specs": {
+        "speedClass": "OFF+",
+        "plies": 7,
+        "composition": "outer_carbon",
+        "compositionLabel": "5 Ağaç + 2 Dış Karbon/Fiber",
+        "katmanRaw": "5+2 Carbon",
+        "weightG": 90,
+        "hardness": "Sert"
+      }
     },
     {
       "id": "mt-detaspor-blade-original-carbospeed",
@@ -11908,7 +11895,16 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4140,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/original-carbospeed"
+      "url": "https://www.masatenisi-market.com/urun/original-carbospeed",
+      "specs": {
+        "speedClass": "OFF+",
+        "plies": 7,
+        "composition": "outer_carbon",
+        "compositionLabel": "5 Ağaç + 2 Dış Karbon/Fiber",
+        "katmanRaw": "5 + 2 CARBON",
+        "weightG": 85,
+        "hardness": "Sert"
+      }
     },
     {
       "id": "mt-detaspor-blade-clipper-wood",
@@ -11919,7 +11915,15 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4554,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/clipper-wood"
+      "url": "https://www.masatenisi-market.com/urun/clipper-wood",
+      "specs": {
+        "speedClass": "OFF+",
+        "plies": 7,
+        "composition": "7_wood",
+        "compositionLabel": "7 Katman Doğal Ağaç",
+        "katmanRaw": "7",
+        "weightG": 85
+      }
     },
     {
       "id": "mt-detaspor-blade-whiper-inner-carbon",
@@ -11930,7 +11934,16 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3900,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/whiper-inner-carbon"
+      "url": "https://www.masatenisi-market.com/urun/whiper-inner-carbon",
+      "specs": {
+        "speedClass": "ALL+",
+        "plies": 7,
+        "composition": "inner_carbon",
+        "compositionLabel": "5 Ağaç + 2 İç Karbon/Fiber",
+        "katmanRaw": "5+2 KAT / Sentetik fiberli katman",
+        "weightG": 80,
+        "hardness": "Orta"
+      }
     },
     {
       "id": "mt-detaspor-blade-energy-wood-v2",
@@ -11941,7 +11954,15 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 5754,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/energy-wood-v2"
+      "url": "https://www.masatenisi-market.com/urun/energy-wood-v2",
+      "specs": {
+        "speedClass": "ALL+",
+        "plies": 5,
+        "composition": "5_wood",
+        "compositionLabel": "5 Katman Doğal Ağaç",
+        "katmanRaw": "5 KAT",
+        "weightG": 85
+      }
     },
     {
       "id": "mt-detaspor-blade-burn-off",
@@ -11952,7 +11973,16 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3600,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/burn-off"
+      "url": "https://www.masatenisi-market.com/urun/burn-off",
+      "specs": {
+        "speedClass": "OFF-",
+        "plies": 5,
+        "composition": "5_wood",
+        "compositionLabel": "5 Katman Doğal Ağaç",
+        "katmanRaw": "5 KAT",
+        "weightG": 82,
+        "hardness": "Orta"
+      }
     },
     {
       "id": "mt-detaspor-blade-offensive-classic",
@@ -11963,7 +11993,15 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4314,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/offensive-classic"
+      "url": "https://www.masatenisi-market.com/urun/offensive-classic",
+      "specs": {
+        "speedClass": "OFF-",
+        "plies": 5,
+        "composition": "5_wood",
+        "compositionLabel": "5 Katman Doğal Ağaç",
+        "katmanRaw": "5",
+        "weightG": 80
+      }
     },
     {
       "id": "mt-detaspor-smooth-calibra-lt-sound",
@@ -11974,7 +12012,10 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3180,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/calibra-lt-sound"
+      "url": "https://www.masatenisi-market.com/urun/calibra-lt-sound",
+      "specs": {
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-tenergy-05-fx",
@@ -11985,7 +12026,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 5988,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/tenergy-05-fx"
+      "url": "https://www.masatenisi-market.com/urun/tenergy-05-fx",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-tenergy-05",
@@ -11996,7 +12041,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 5988,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/tenergy-05"
+      "url": "https://www.masatenisi-market.com/urun/tenergy-05",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Sert"
+      }
     },
     {
       "id": "mt-detaspor-smooth-dna-platinum-xh",
@@ -12007,7 +12056,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4194,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/dna-platinum-xh"
+      "url": "https://www.masatenisi-market.com/urun/dna-platinum-xh",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Sert"
+      }
     },
     {
       "id": "mt-detaspor-smooth-tibhar-k3-hybrid",
@@ -12018,7 +12071,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4620,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/tibhar-k3-hybrid"
+      "url": "https://www.masatenisi-market.com/urun/tibhar-k3-hybrid",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Sert"
+      }
     },
     {
       "id": "mt-detaspor-smooth-mantra-sound",
@@ -12029,7 +12086,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2154,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/mantra-sound"
+      "url": "https://www.masatenisi-market.com/urun/mantra-sound",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-dna-platinum-s",
@@ -12040,7 +12101,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4194,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/dna-platinum-s"
+      "url": "https://www.masatenisi-market.com/urun/dna-platinum-s",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-dignics-64",
@@ -12051,7 +12116,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 8100,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/dignics-64"
+      "url": "https://www.masatenisi-market.com/urun/dignics-64",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-bluestorm-big-slam",
@@ -12062,7 +12131,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3354,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/bluestorm-big-slam"
+      "url": "https://www.masatenisi-market.com/urun/bluestorm-big-slam",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-bluestorm-z3",
@@ -12073,7 +12146,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3354,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/bluestorm-z3"
+      "url": "https://www.masatenisi-market.com/urun/bluestorm-z3",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-mantra-s",
@@ -12084,7 +12161,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2874,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/mantra-s"
+      "url": "https://www.masatenisi-market.com/urun/mantra-s",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-desto-f-3-big-slam",
@@ -12095,7 +12176,10 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2790,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/desto-f-3-big-slam"
+      "url": "https://www.masatenisi-market.com/urun/desto-f-3-big-slam",
+      "specs": {
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-desto-f2",
@@ -12128,7 +12212,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4434,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/helix-hybrid-m"
+      "url": "https://www.masatenisi-market.com/urun/helix-hybrid-m",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Orta-Sert"
+      }
     },
     {
       "id": "mt-detaspor-smooth-bluegrip-j3",
@@ -12139,7 +12227,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3510,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/bluegrip-j3"
+      "url": "https://www.masatenisi-market.com/urun/bluegrip-j3",
+      "specs": {
+        "speedClass": "OFF-",
+        "hardness": "Orta"
+      }
     },
     {
       "id": "mt-detaspor-smooth-bluegrip-j2",
@@ -12150,7 +12242,10 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3510,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/bluegrip-j2"
+      "url": "https://www.masatenisi-market.com/urun/bluegrip-j2",
+      "specs": {
+        "speedClass": "OFF+"
+      }
     },
     {
       "id": "mt-detaspor-smooth-dynaryz-acc",
@@ -12161,7 +12256,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3300,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/dynaryz-acc-1"
+      "url": "https://www.masatenisi-market.com/urun/dynaryz-acc-1",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Orta"
+      }
     },
     {
       "id": "mt-detaspor-smooth-mantra-control",
@@ -12172,7 +12271,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 1398,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/mantra-control"
+      "url": "https://www.masatenisi-market.com/urun/mantra-control",
+      "specs": {
+        "speedClass": "ALL",
+        "hardness": "Orta-Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-bluestar-a3",
@@ -12183,7 +12286,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4140,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/bluestar-a3"
+      "url": "https://www.masatenisi-market.com/urun/bluestar-a3",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Orta"
+      }
     },
     {
       "id": "mt-detaspor-smooth-dna-hybrid-m",
@@ -12194,7 +12301,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 4194,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/dna-hybrid-m"
+      "url": "https://www.masatenisi-market.com/urun/dna-hybrid-m",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Sert"
+      }
     },
     {
       "id": "mt-detaspor-smooth-mantra-pro-m",
@@ -12205,7 +12316,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2874,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/mantra-pro-m"
+      "url": "https://www.masatenisi-market.com/urun/mantra-pro-m",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Orta"
+      }
     },
     {
       "id": "mt-detaspor-smooth-bluestorm-pro-am",
@@ -12216,7 +12331,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3354,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/bluestorm-pro-am"
+      "url": "https://www.masatenisi-market.com/urun/bluestorm-pro-am",
+      "specs": {
+        "speedClass": "OFF+",
+        "hardness": "Orta"
+      }
     },
     {
       "id": "mt-detaspor-smooth-rasanter-r45",
