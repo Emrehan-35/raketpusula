@@ -1,12 +1,12 @@
 /* ==========================================================================
    RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
-   Güncelleme: 2026-12-28 | Toplam Kayıt: 988 | Doğrulanmış Teknik Özellikli: 954
+   Güncelleme: 2026-12-29 | Toplam Kayıt: 988 | Doğrulanmış Teknik Özellikli: 961
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.SYNCED_CATALOG = {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "source": "Masatenisi.com, Deta Spor, Spin Spor",
   "totalSynced": 988,
   "storeCounts": {
@@ -1951,7 +1951,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 4752,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/donic-original-true-carbon-inner",
       "specs": {
         "speedClass": "OFF",
@@ -6852,7 +6852,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2100,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/dhs-hurricane-2",
       "specs": {
         "speedClass": "OFF",
@@ -12786,7 +12786,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2868,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/moristo-sp"
+      "url": "https://www.masatenisi-market.com/urun/moristo-sp",
+      "specs": {
+        "speedClass": "OFF",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-impartial-xb",
@@ -12808,7 +12812,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2394,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/symmetry"
+      "url": "https://www.masatenisi-market.com/urun/symmetry",
+      "specs": {
+        "speedClass": "OFF",
+        "hardness": "Orta-Sert"
+      }
     },
     {
       "id": "mt-detaspor-smooth-baxster-f1-a",
@@ -12830,7 +12838,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2514,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/slice-cd"
+      "url": "https://www.masatenisi-market.com/urun/slice-cd",
+      "specs": {
+        "speedClass": "DEF",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-alligator-anti",
@@ -12874,7 +12886,10 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3240,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/feint-long-3"
+      "url": "https://www.masatenisi-market.com/urun/feint-long-3",
+      "specs": {
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-piranja-formula-tec",
@@ -12885,7 +12900,10 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 3234,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/piranja-formula-tec"
+      "url": "https://www.masatenisi-market.com/urun/piranja-formula-tec",
+      "specs": {
+        "hardness": "Orta-Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-smooth-feint-long-2",
@@ -12907,7 +12925,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2868,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/moristo-sp"
+      "url": "https://www.masatenisi-market.com/urun/moristo-sp",
+      "specs": {
+        "speedClass": "OFF",
+        "hardness": "Yumuşak"
+      }
     },
     {
       "id": "mt-detaspor-short_pips-impartial-xb",
@@ -12929,7 +12951,11 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeName": "Deta Spor",
       "priceTry": 2394,
       "inStock": true,
-      "url": "https://www.masatenisi-market.com/urun/symmetry"
+      "url": "https://www.masatenisi-market.com/urun/symmetry",
+      "specs": {
+        "speedClass": "OFF",
+        "hardness": "Orta-Sert"
+      }
     },
     {
       "id": "mt-detaspor-short_pips-baxster-f1-a",
