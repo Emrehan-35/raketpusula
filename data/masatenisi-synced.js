@@ -1,17 +1,17 @@
 /* ==========================================================================
    RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
-   Güncelleme: 2026-12-29 | Toplam Kayıt: 988 | Doğrulanmış Teknik Özellikli: 961
+   Güncelleme: 2026-12-30 | Toplam Kayıt: 990 | Doğrulanmış Teknik Özellikli: 962
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.SYNCED_CATALOG = {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "source": "Masatenisi.com, Deta Spor, Spin Spor",
-  "totalSynced": 988,
+  "totalSynced": 990,
   "storeCounts": {
     "masatenisi_com": 529,
-    "detaspor": 120,
+    "detaspor": 122,
     "spinspor": 339
   },
   "items": [
@@ -6906,7 +6906,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2340,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/dhs-5",
       "specs": {
         "speedClass": "OFF",
@@ -7965,7 +7965,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 3300,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/joola-dynaryz-agr",
       "specs": {
         "speedClass": "OFF+",
@@ -11642,6 +11642,17 @@ window.RaketPusula.SYNCED_CATALOG = {
       }
     },
     {
+      "id": "mt-detaspor-blade-joola-hugo-calderano-ary-c",
+      "name": "JOOLA HUGO CALDERANO ARY-C",
+      "brand": "Joola",
+      "category": "blade",
+      "storeId": "detaspor",
+      "storeName": "Deta Spor",
+      "priceTry": 11496,
+      "inStock": true,
+      "url": "https://www.masatenisi-market.com/urun/joola-hugo-calderano-ary-c"
+    },
+    {
       "id": "mt-detaspor-blade-zhang-jike-original-carbon",
       "name": "ZHANG JIKE ORIGINAL CARBON",
       "brand": "Donic",
@@ -12776,6 +12787,20 @@ window.RaketPusula.SYNCED_CATALOG = {
       "priceTry": 3780,
       "inStock": true,
       "url": "https://www.masatenisi-market.com/urun/evolution-mx-s"
+    },
+    {
+      "id": "mt-detaspor-smooth-evolution-mx-p",
+      "name": "EVOLUTION MX-P",
+      "brand": "Tibhar",
+      "category": "smooth",
+      "storeId": "detaspor",
+      "storeName": "Deta Spor",
+      "priceTry": 3780,
+      "inStock": true,
+      "url": "https://www.masatenisi-market.com/urun/evolution-mx-p-1",
+      "specs": {
+        "hardness": "Sert"
+      }
     },
     {
       "id": "mt-detaspor-smooth-moristo-sp",
