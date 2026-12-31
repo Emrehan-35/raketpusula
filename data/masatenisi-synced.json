@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "source": "Masatenisi.com, Deta Spor, Spin Spor",
   "totalSynced": 990,
   "storeCounts": {
@@ -1614,7 +1614,7 @@
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2820,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/dhs-1",
       "specs": {
         "speedClass": "OFF+",
@@ -2217,7 +2217,7 @@
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 5100,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/dr-neubauer-",
       "specs": {
         "speedClass": "ALL+",
@@ -2433,7 +2433,7 @@
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 5100,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/dr-neubauer-world-champion-",
       "specs": {
         "speedClass": "OFF-",

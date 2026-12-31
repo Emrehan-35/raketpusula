@@ -1,12 +1,12 @@
 /* ==========================================================================
    RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
-   Güncelleme: 2026-12-30 | Toplam Kayıt: 990 | Doğrulanmış Teknik Özellikli: 962
+   Güncelleme: 2026-12-31 | Toplam Kayıt: 990 | Doğrulanmış Teknik Özellikli: 962
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.SYNCED_CATALOG = {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "source": "Masatenisi.com, Deta Spor, Spin Spor",
   "totalSynced": 990,
   "storeCounts": {
@@ -1621,7 +1621,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 2820,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/dhs-1",
       "specs": {
         "speedClass": "OFF+",
@@ -2224,7 +2224,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 5100,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/dr-neubauer-",
       "specs": {
         "speedClass": "ALL+",
@@ -2440,7 +2440,7 @@ window.RaketPusula.SYNCED_CATALOG = {
       "storeId": "masatenisi_com",
       "storeName": "Masatenisi.com",
       "priceTry": 5100,
-      "inStock": true,
+      "inStock": false,
       "url": "https://www.masatenisi.com/dr-neubauer-world-champion-",
       "specs": {
         "speedClass": "OFF-",
