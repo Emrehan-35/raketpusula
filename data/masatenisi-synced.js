@@ -1,17 +1,17 @@
 /* ==========================================================================
    RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
-   Güncelleme: 2026-12-31 | Toplam Kayıt: 990 | Doğrulanmış Teknik Özellikli: 962
+   Güncelleme: 2027-01-01 | Toplam Kayıt: 991 | Doğrulanmış Teknik Özellikli: 962
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.SYNCED_CATALOG = {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "source": "Masatenisi.com, Deta Spor, Spin Spor",
-  "totalSynced": 990,
+  "totalSynced": 991,
   "storeCounts": {
     "masatenisi_com": 529,
-    "detaspor": 122,
+    "detaspor": 123,
     "spinspor": 339
   },
   "items": [
@@ -12478,6 +12478,17 @@ window.RaketPusula.SYNCED_CATALOG = {
       "specs": {
         "hardness": "Orta"
       }
+    },
+    {
+      "id": "mt-detaspor-smooth-trinity-hugo-calderano-charged",
+      "name": "TRINITY HUGO CALDERANO CHARGED",
+      "brand": "Joola",
+      "category": "smooth",
+      "storeId": "detaspor",
+      "storeName": "Deta Spor",
+      "priceTry": 4000,
+      "inStock": true,
+      "url": "https://www.masatenisi-market.com/urun/trinity-hugo-calderano-charged"
     },
     {
       "id": "mt-detaspor-smooth-hybrid-mk-pro",
