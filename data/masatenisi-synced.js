@@ -1,12 +1,12 @@
 /* ==========================================================================
    RaketPusula — 3 Güvenilir Mağaza Otomatik Senkronizasyon Verisi
-   Güncelleme: 2027-01-01 | Toplam Kayıt: 991 | Doğrulanmış Teknik Özellikli: 962
+   Güncelleme: 2027-01-02 | Toplam Kayıt: 991 | Doğrulanmış Teknik Özellikli: 962
    ========================================================================== */
 
 window.RaketPusula = window.RaketPusula || {};
 
 window.RaketPusula.SYNCED_CATALOG = {
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "source": "Masatenisi.com, Deta Spor, Spin Spor",
   "totalSynced": 991,
   "storeCounts": {
